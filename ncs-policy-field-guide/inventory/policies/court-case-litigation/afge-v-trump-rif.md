@@ -1,6 +1,8 @@
 # AFGE v. Trump (RIFs)
 **American Federation of Government Employees v. Trump (N.D. Cal.) — challenge to EO 14210 reductions in force; Trump v. AFGE (S. Ct. stay)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** District court's May 2025 injunction against RIF planning was stayed by the Supreme Court on July 8, 2025 (No. 24A1174), allowing agency RIF plans including USDA's to proceed; litigation continues on specific RIFs.
+**Status (as of December 8, 2026):** District court's May 2025 injunction against RIF planning was stayed by the Supreme Court on July 8, 2025 (No. 24A1174), allowing agency RIF plans including USDA's to proceed; litigation continues on specific RIFs.
 
 ## What it is
 Unions, NGOs and local governments sued to block EO 14210 workforce restructuring as ultra vires. The Supreme Court's stay let agencies proceed with reorganization and RIF planning, after which the separate AFGE v. USDA case targeted USDA's reorganization specifically.

@@ -1,6 +1,8 @@
 # Secure Rural Schools
 **Secure Rural Schools and Community Self-Determination Act of 2000 (P.L. 106-393), reauthorized by the Secure Rural Schools Reauthorization Act of 2025 (P.L. 119-58)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Workforce & capacity, Planning & environmental review |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Reauthorized Dec 18, 2025 (P.L. 119-58, from S. 356) with back payments for FY2024 and payments through FY2026; final payments come in 2027 and Title II/III funds may be obligated through FY2029.
+**Status (as of December 8, 2026):** Reauthorized Dec 18, 2025 (P.L. 119-58, from S. 356) with back payments for FY2024 and payments through FY2026; final payments come in 2027 and Title II/III funds may be obligated through FY2029.
 
 ## What it is
 SRS makes payments to counties with national forests (and O&C lands) instead of a share of declining timber receipts. Title II funds restoration projects on federal land recommended by Resource Advisory Committees, and Title III funds county wildfire planning (CWPPs) and Firewise work. The program lapsed after FY2023 until reauthorized in December 2025.

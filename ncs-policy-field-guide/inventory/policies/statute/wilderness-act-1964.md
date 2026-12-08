@@ -1,6 +1,8 @@
 # Wilderness Act
 **Wilderness Act of 1964 (P.L. 88-577, 16 U.S.C. 1131-1136)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Mature & old-growth carbon, Avoided conversion & land protection, Fire & fuels |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** In force as of Dec 6, 2026; Congress designates individual wilderness areas through later acts.
+**Status (as of December 8, 2026):** In force as of Dec 6, 2026; Congress designates individual wilderness areas through later acts.
 
 ## What it is
 The Wilderness Act created the National Wilderness Preservation System. Only Congress can designate wilderness, and inside it commercial enterprise, permanent roads, motor vehicles and structures are generally barred. The Forest Service manages the largest number of wilderness areas.

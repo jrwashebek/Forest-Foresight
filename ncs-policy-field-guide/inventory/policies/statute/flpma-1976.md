@@ -1,6 +1,8 @@
 # FLPMA
 **Federal Land Policy and Management Act of 1976 (43 U.S.C. 1701 et seq.)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Planning & environmental review, Grasslands & rangelands |
 | Lands | Other federal, National Forest System |
 
-**Status (as of Dec 6, 2026):** In force. 2025-2026 changes came through BLM's Public Lands Rule rescission (effective June 11, 2026) and CRA disapprovals of BLM RMPs (Dec 11, 2025), not amendments to the Act. Proposals to sell federal land (dropped from OBBBA in 2025) recur.
+**Status (as of December 8, 2026):** In force. 2025-2026 changes came through BLM's Public Lands Rule rescission (effective June 11, 2026) and CRA disapprovals of BLM RMPs (Dec 11, 2025), not amendments to the Act. Proposals to sell federal land (dropped from OBBBA in 2025) recur.
 
 ## What it is
 FLPMA declared a policy of retaining public lands in federal ownership and set BLM's multiple-use, sustained-yield mandate and resource management planning. It also sets rules for exchanges, sales, withdrawals (§204) and rights-of-way (Title V) that apply to the Forest Service too.

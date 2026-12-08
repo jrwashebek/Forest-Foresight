@@ -1,6 +1,8 @@
 # FY2026 Interior-Environment approps
 **Interior, Environment, and Related Agencies Appropriations Act, 2026 (in H.R. 6938, P.L. 119-74, the CJS-Energy & Water-Interior minibus)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Measurement & inventory, Workforce & capacity, Avoided conversion & land protection, Urban & community forests, Private & family forests, Reforestation |
 | Lands | National Forest System, Other federal, State, Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Enacted Jan 2026 (House passed 397-28 the week of Jan 8; Senate passed 82-15 on Jan 15; signed late Jan 2026 as P.L. 119-74); it funded FY2026 through Sept 30, 2026, and its levels now carry forward under the FY2027 CR through Dec 11, 2026.
+**Status (as of December 8, 2026):** Enacted Jan 2026 (House passed 397-28 the week of Jan 8; Senate passed 82-15 on Jan 15; signed late Jan 2026 as P.L. 119-74); it funded FY2026 through Sept 30, 2026, and its levels now carry forward under the FY2027 CR through Dec 11, 2026.
 
 ## What it is
 The bipartisan FY2026 Interior bill rejected the Administration's proposed elimination of Forest Service research and State & Private Forestry and its move of wildland fire to Interior. It provided about $8.61B for the Forest Service and declined to fund the new US Wildland Fire Service, ordering an independent study of consolidation instead.

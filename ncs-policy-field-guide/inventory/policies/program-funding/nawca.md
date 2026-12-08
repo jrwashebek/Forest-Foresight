@@ -1,6 +1,8 @@
 # NAWCA grants
 **North American Wetlands Conservation Act (NAWCA) of 1989**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,13 +18,13 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Avoided conversion & land protection |
 | Lands | Private, State, Other federal, Tribal |
 
-**Status (as of Dec 6, 2026):** Active; on May 19, 2026 the Migratory Bird Conservation Commission approved $44.79M in NAWCA grants for 16 projects (185,203 acres) matched by $88.98M; appropriations authorization lapsed after FY2024 though annual funding continues.
+**Status (as of December 8, 2026):** Active; on May 19, 2026 the Migratory Bird Conservation Commission approved $44.79M in NAWCA grants for 16 projects (185,203 acres) matched by $88.98M; appropriations authorization lapsed after FY2024 though annual funding continues.
 
 ## What it is
 NAWCA provides matching grants (at least 1:1 non-federal match) to protect, restore and enhance wetlands for migratory birds in the US, Canada and Mexico. Grants are approved by the Migratory Bird Conservation Commission and funded through appropriations plus Pittman-Robertson interest and fines.
 
 ## Why it matters for NCS and the Forest Service
-NAWCA is the most consistent federal funder of wetland acquisition and restoration and leverages roughly $2-3 of partner money per federal dollar, protecting carbon-rich marshes and prairie potholes. It continued through 2025-26 budget turmoil.
+NAWCA is the most consistent federal funder of wetland acquisition and restoration and draws roughly $2-3 of partner money per federal dollar, protecting carbon-rich marshes and prairie potholes. It continued through 2025-26 budget turmoil.
 
 ## Key provisions
 - Standard and Small grant programs; 1:1 minimum non-federal match

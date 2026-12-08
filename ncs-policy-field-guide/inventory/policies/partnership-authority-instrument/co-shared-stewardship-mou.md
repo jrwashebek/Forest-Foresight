@@ -1,6 +1,8 @@
 # Colorado shared stewardship MOU
 **Colorado Shared Stewardship Memorandum of Understanding (USDA Forest Service, Colorado DNR, Colorado State Forest Service)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Planning & environmental review |
 | Lands | National Forest System, State, Private, All lands |
 
-**Status (as of Dec 6, 2026):** The 2019 MOU (signed by Gov. Polis) was extended in May 2024 for 10 more years, to about 2034; no new 2025-26 'state-led' 20-year agreement with Colorado was found.
+**Status (as of December 8, 2026):** The 2019 MOU (signed by Gov. Polis) was extended in May 2024 for 10 more years, to about 2034; no new 2025-26 'state-led' 20-year agreement with Colorado was found.
 
 ## What it is
 An MOU that applies the Forest Service's 2018 shared stewardship strategy in Colorado. It sets cross-boundary priorities with state and tribal foresters and pairs federal funding with state programs such as COSWAP and Wildfire Ready Watersheds.

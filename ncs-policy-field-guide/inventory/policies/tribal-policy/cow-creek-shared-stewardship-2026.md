@@ -1,6 +1,8 @@
 # Cow Creek tribal stewardship pact
 **Shared Stewardship Agreement between the USDA Forest Service and the Cow Creek Band of Umpqua Tribe of Indians**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Tribal policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Tribal & co-stewardship, Fire & fuels, Improved forest management |
 | Lands | National Forest System, Tribal |
 
-**Status (as of Dec 6, 2026):** Signed Feb 12, 2026 at Forest Service HQ (announced Feb 17, 2026); covers about 155,000 focus acres on the Umpqua and Rogue River-Siskiyou NFs, with rolling multi-year plans.
+**Status (as of December 8, 2026):** Signed Feb 12, 2026 at Forest Service HQ (announced Feb 17, 2026); covers about 155,000 focus acres on the Umpqua and Rogue River-Siskiyou NFs, with rolling multi-year plans.
 
 ## What it is
 A government-to-government shared stewardship agreement to prioritize and speed up fuel reduction, forest health and watershed projects on two southwest Oregon national forests. It protects cultural resources and public access, and projects remain subject to NEPA and public comment.

@@ -1,6 +1,8 @@
 # Montana & Utah NFS agreements
 **State-led national forest management agreements: Montana 2025 Shared Stewardship Agreement and Utah-Forest Service long-term stewardship agreement (Jan 2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Wood products & biomass, Improved forest management, Planning & environmental review |
 | Lands | National Forest System, State |
 
-**Status (as of Dec 6, 2026):** Montana signed a 2025 shared stewardship agreement with Chief Schultz placing nearly 1 million acres under shared forest management landscapes, and Utah signed a long-term stewardship agreement on Jan 8, 2026; detailed targets were not independently verified.
+**Status (as of December 8, 2026):** Montana signed a 2025 shared stewardship agreement with Chief Schultz placing nearly 1 million acres under shared forest management landscapes, and Utah signed a long-term stewardship agreement on Jan 8, 2026; detailed targets were not independently verified.
 
 ## What it is
 Under the administration's push to give states more control of national forests, Montana and Utah signed new agreements with the Forest Service giving states a larger role in planning and doing NFS treatments and timber sales, building on Good Neighbor Authority. Montana designated shared management landscapes covering nearly a million acres, and a Tri-Forest plan was announced.

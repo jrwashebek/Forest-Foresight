@@ -1,6 +1,8 @@
 # Growing Climate Solutions Act
 **Growing Climate Solutions Act of 2022 (enacted in the Consolidated Appropriations Act, 2023, P.L. 117-328)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Private & family forests, Agricultural soils & practices, Grasslands & rangelands, Measurement & inventory |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** In force as of Dec 6, 2026; USDA announced initial protocol and appointment steps in Jan 2025, and 2025-2026 implementation under the current administration could not be verified.
+**Status (as of December 8, 2026):** In force as of Dec 6, 2026; USDA announced initial protocol and appointment steps in Jan 2025, and 2025-2026 implementation under the current administration could not be verified.
 
 ## What it is
 The Act created a voluntary USDA Greenhouse Gas Technical Assistance Provider and Third-Party Verifier Program. AMS lists protocols and qualified technical assistance providers and verifiers that help farmers, ranchers and private forest landowners enter voluntary carbon markets. It also created an advisory council.

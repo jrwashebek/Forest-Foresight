@@ -1,6 +1,8 @@
 # EO 14210 RIFs / DOGE
 **Executive Order 14210, Implementing the President's 'Department of Government Efficiency' Workforce Optimization Initiative (RIFs, deferred resignation)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Signed Feb 11, 2025; Supreme Court stayed an injunction against RIF planning on July 8, 2025 (Trump v. AFGE), and USFS lost ~20% of its workforce in 2025 (GAO-26-107993).
+**Status (as of December 8, 2026):** Signed Feb 11, 2025; Supreme Court stayed an injunction against RIF planning on July 8, 2025 (Trump v. AFGE), and USFS lost ~20% of its workforce in 2025 (GAO-26-107993).
 
 ## What it is
 Directs agencies to plan large-scale reductions in force, limit hiring (one hire per four departures), and reorganize, working with DOGE teams. Combined with the deferred resignation program, it drove major federal staffing cuts.

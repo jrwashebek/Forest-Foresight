@@ -1,6 +1,8 @@
 # Washington wildfire funding (HB 1168)
 **Washington wildfire and forest health funding (HB 1168, 2021 commitment; 2025 cuts and 2026 supplemental restoration)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Workforce & capacity |
 | Lands | State, Private, National Forest System, All lands |
 
-**Status (as of Dec 6, 2026):** The 2025-27 budget (May 2025) roughly halved HB 1168 wildfire and forest health funding. The 2026 supplemental budget (April 2026) restored part of it, and Commissioner Upthegrove praised the restoration while urging lawmakers to reconsider the remaining cuts.
+**Status (as of December 8, 2026):** The 2025-27 budget (May 2025) roughly halved HB 1168 wildfire and forest health funding. The 2026 supplemental budget (April 2026) restored part of it, and Commissioner Upthegrove praised the restoration while urging lawmakers to reconsider the remaining cuts.
 
 ## What it is
 HB 1168 (2021) committed Washington to about $125M per biennium for wildfire response, forest restoration and community resilience under DNR's 20-year Forest Health Strategic Plan. The 2025 budget crisis cut that funding by about half. The 2026 supplemental budget restored part of it.

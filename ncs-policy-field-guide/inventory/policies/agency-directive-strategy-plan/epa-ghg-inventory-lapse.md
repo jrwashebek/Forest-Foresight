@@ -1,6 +1,8 @@
 # US GHG Inventory lapse
 **Inventory of U.S. Greenhouse Gas Emissions and Sinks (EPA) — lapse in publication; independent University of Maryland inventory**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** EPA did not post the 2025 inventory (released only via EDF FOIA) and, per EDF (Apr 15, 2026), had not begun the 2026 edition; the University of Maryland Center for Global Sustainability published an independent 1990-2024 inventory in 2026.
+**Status (as of December 8, 2026):** EPA did not post the 2025 inventory (released only via EDF FOIA) and, per EDF (Apr 15, 2026), had not begun the 2026 edition; the University of Maryland Center for Global Sustainability published an independent 1990-2024 inventory in 2026.
 
 ## What it is
 EPA's annual national GHG inventory, prepared for UNFCCC reporting, includes the LULUCF chapter where the USFS (FIA-based) forest carbon sink estimates are published. With Paris withdrawal and staff cuts, EPA stopped publishing it; outside groups have filled the gap.

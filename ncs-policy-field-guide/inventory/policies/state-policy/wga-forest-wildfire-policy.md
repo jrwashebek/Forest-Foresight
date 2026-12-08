@@ -1,6 +1,8 @@
 # Western Governors' forest/fire policy
 **Western Governors' Association forest and wildfire policy (Policy Resolution 2024-02 National Forest and Rangeland Management, and 2025-2026 positions)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Planning & environmental review, Workforce & capacity, Wood products & biomass |
 | Lands | National Forest System, Other federal, All lands |
 
-**Status (as of Dec 6, 2026):** Active; WGA wrote to USDA on the USFS restructuring, to Senate Agriculture on Fix Our Forests, and adopted 2026 resolutions (e.g., WGA PR 2026-05 on disaster preparedness), with governors pushing stronger wildfire coordination in June 2026.
+**Status (as of December 8, 2026):** Active; WGA wrote to USDA on the USFS restructuring, to Senate Agriculture on Fix Our Forests, and adopted 2026 resolutions (e.g., WGA PR 2026-05 on disaster preparedness), with governors pushing stronger wildfire coordination in June 2026.
 
 ## What it is
 WGA's bipartisan policy resolutions call for more active management of national forests, expanded Good Neighbor and shared stewardship authorities, faster environmental review, and a greater state role. Governors have commented on the USDA reorganization, Fix Our Forests, and federal wildfire restructuring.

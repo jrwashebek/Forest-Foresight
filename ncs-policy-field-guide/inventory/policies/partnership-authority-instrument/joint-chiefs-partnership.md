@@ -1,6 +1,8 @@
 # Joint Chiefs' Partnership
 **Joint Chiefs' Landscape Restoration Partnership (NRCS-Forest Service)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Private & family forests |
 | Lands | All lands, National Forest System, Private |
 
-**Status (as of Dec 6, 2026):** Active; Sep 3, 2025 USDA rebranded new awards as 'Forest Health Resilience Projects to Improve Timber Production' with >$8M for 5 new projects plus $32M for 24 continuing projects.
+**Status (as of December 8, 2026):** Active; Sep 3, 2025 USDA rebranded new awards as 'Forest Health Resilience Projects to Improve Timber Production' with >$8M for 5 new projects plus $32M for 24 continuing projects.
 
 ## What it is
 Since 2014 the Chiefs of NRCS and USFS jointly fund 3-year cross-boundary projects where national forests meet private lands, combining NRCS EQIP/CSP practices with USFS treatments to reduce wildfire risk, protect water and improve habitat.

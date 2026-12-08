@@ -1,6 +1,8 @@
 # Job Corps Civilian Conservation Centers
 **Job Corps Civilian Conservation Centers operated by the Forest Service**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity, Fire & fuels |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Still operating: a May 2025 plan to close the ~25 USDA-run centers was halted by court order; Congress funded Job Corps ($1.76B) through June 2027 in the Feb 2026 omnibus, and an Aug 2026 settlement covered DOL contractor centers (not directly USDA centers).
+**Status (as of December 8, 2026):** Still operating: a May 2025 plan to close the ~25 USDA-run centers was halted by court order; Congress funded Job Corps ($1.76B) through June 2027 in the Feb 2026 omnibus, and an Aug 2026 settlement covered DOL contractor centers (not directly USDA centers).
 
 ## What it is
 The Forest Service runs about two dozen Job Corps Civilian Conservation Centers that train low-income youth aged 16-24 in conservation, forestry and wildland firefighting trades, with DOL funding.

@@ -1,6 +1,8 @@
 # GHGRP repeal proposal
 **Reconsideration of the Greenhouse Gas Reporting Program (40 CFR part 98)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Proposed Sept 16, 2025 to remove 46 source categories and suspend most of subpart W; not finalized as of Feb 27, 2026, when EPA instead extended the RY2025 reporting deadline to Oct 30, 2026 — later final action not verified.
+**Status (as of December 8, 2026):** Proposed Sept 16, 2025 to remove 46 source categories and suspend most of subpart W; not finalized as of Feb 27, 2026, when EPA instead extended the RY2025 reporting deadline to Oct 30, 2026 — later final action not verified.
 
 ## What it is
 Would end facility-level GHG reporting for most sectors, keeping only oil and gas subpart W (and suspending most of it until 2034). EPA delayed 2025 reporting while it reconsiders.

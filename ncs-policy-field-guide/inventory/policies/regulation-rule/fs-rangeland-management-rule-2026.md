@@ -1,6 +1,8 @@
 # FS grazing (36 CFR 222) rule
 **Forest Service proposed rule: Rangeland Management (36 CFR part 222), RIN 0596-AD75**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands, Fire & fuels, Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Proposed rule announced Nov 10, 2026 and published Nov 12, 2026 (FR doc. 2026-23033); comments due Dec 14, 2026; it is the first substantive rewrite of Forest Service grazing rules since 1977.
+**Status (as of December 8, 2026):** Proposed rule announced Nov 10, 2026 and published Nov 12, 2026 (FR doc. 2026-23033); comments due Dec 14, 2026; it is the first substantive rewrite of Forest Service grazing rules since 1977.
 
 ## What it is
 The proposal overhauls how the Forest Service issues grazing permits: who qualifies, how base property and leased livestock count, and how fees are set across western national forests and grasslands. It adds 'livestock use permits' of up to five years for stewardship work such as targeted and outcome-based grazing, and a framework for responding to drought and wildfire.

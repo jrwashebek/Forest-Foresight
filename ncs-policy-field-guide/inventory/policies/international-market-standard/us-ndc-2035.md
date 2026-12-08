@@ -1,6 +1,8 @@
 # US 2035 NDC (abandoned)
 **United States 2035 Nationally Determined Contribution (61-66% below 2005, economy-wide incl. LULUCF)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Mature & old-growth carbon, Reforestation |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Submitted Dec 19, 2024; effectively abandoned with the Paris exit (effective Jan 27, 2026); Climate Action Tracker's Oct 2026 assessment treats it as having no federal implementation.
+**Status (as of December 8, 2026):** Submitted Dec 19, 2024; effectively abandoned with the Paris exit (effective Jan 27, 2026); Climate Action Tracker's Oct 2026 assessment treats it as having no federal implementation.
 
 ## What it is
 The Biden administration's 2035 NDC pledged a 61-66% net greenhouse gas cut from 2005 levels, including land use, land-use change and forestry, and highlighted forest conservation and reforestation. The current administration has disavowed it.

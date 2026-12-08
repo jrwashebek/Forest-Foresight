@@ -1,6 +1,8 @@
 # REPLANT Act
 **Repairing Existing Public Land by Adding Necessary Trees (REPLANT) Act (IIJA §70302, amending 16 U.S.C. 1606a, Reforestation Trust Fund)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Workforce & capacity |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** In force as of Dec 6, 2026; the Forest Service's FY2025 REPLANT report (2026) shows 286,641 acres reforested in FY2025, total reforestation needs of 3,660,617 acres at the close of FY2025, of which 3,036,958 acres are backlog needs (the remaining 623,659 are new needs), and RTF transfers continue without the former $30M cap.
+**Status (as of December 8, 2026):** In force as of Dec 6, 2026; the Forest Service's FY2025 REPLANT report (2026) shows 286,641 acres reforested in FY2025, total reforestation needs of 3,660,617 acres at the close of FY2025, of which 3,036,958 acres are backlog needs (the remaining 623,659 are new needs), and RTF transfers continue without the former $30M cap.
 
 ## What it is
 REPLANT removed the long-standing $30 million annual cap on transfers of tariff receipts on imported wood products into the Reforestation Trust Fund, so all such receipts flow to Forest Service reforestation. That is expected to be about $120+ million a year. It directed the Forest Service to address the reforestation backlog with annual reporting to Congress.

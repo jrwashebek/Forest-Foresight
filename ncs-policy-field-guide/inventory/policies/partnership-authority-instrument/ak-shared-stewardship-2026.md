@@ -1,6 +1,8 @@
 # Alaska-USFS stewardship (Tongass GNA)
 **20-Year Shared Stewardship Agreement between the USDA Forest Service and the State of Alaska (Tongass)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Wood products & biomass, Mature & old-growth carbon, Workforce & capacity |
 | Lands | National Forest System, State, Private |
 
-**Status (as of Dec 6, 2026):** Signed Feb 24, 2026 at Forest Service headquarters for 20 years; a Tongass timber action plan is due by the end of 2026.
+**Status (as of December 8, 2026):** Signed Feb 24, 2026 at Forest Service headquarters for 20 years; a Tongass timber action plan is due by the end of 2026.
 
 ## What it is
 A 20-year agreement that lets the State of Alaska carry out projects on up to 300,000 acres of the Tongass National Forest through Good Neighbor Authority. It commits the parties to a timber action plan by the end of 2026, reliable timber offerings and evaluation of longer-term contracts. It also covers wildfire, insects and disease, infrastructure, workforce and milling investment.

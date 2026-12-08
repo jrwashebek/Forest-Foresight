@@ -1,6 +1,8 @@
 # National Prescribed Fire Act
 **National Prescribed Fire Act of 2025 (Wyden-Budd / Schrier-Valadao)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Workforce & capacity, Mature & old-growth carbon |
 | Lands | National Forest System, Other federal, State, Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Reintroduced Jun 12, 2025 (Wyden-Budd; Schrier-Valadao); approved by Senate Energy and Natural Resources Committee Dec 17, 2025; no Senate floor vote as of Dec 2026 (Senate bill number not confirmed; S. 2015 is a possible match).
+**Status (as of December 8, 2026):** Reintroduced Jun 12, 2025 (Wyden-Budd; Schrier-Valadao); approved by Senate Energy and Natural Resources Committee Dec 17, 2025; no Senate floor vote as of Dec 2026 (Senate bill number not confirmed; S. 2015 is a possible match).
 
 ## What it is
 The bill would scale up prescribed burning with dedicated funding accounts for USFS and Interior, a prescribed fire workforce and training program, state cooperative grants, and liability and air-quality flexibility for burners.

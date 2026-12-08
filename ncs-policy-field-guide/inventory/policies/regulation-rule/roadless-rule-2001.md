@@ -1,6 +1,8 @@
 # 2001 Roadless Rule
 **Roadless Area Conservation Rule (2001), 36 CFR part 294 subpart B**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Mature & old-growth carbon |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Still in force as of Dec 6, 2026 but proposed for rescission (91 FR 53827, Aug 20, 2026); comment period closed in October 2026 and a final rule is pending.
+**Status (as of December 8, 2026):** Still in force as of Dec 6, 2026 but proposed for rescission (91 FR 53827, Aug 20, 2026); comment period closed in October 2026 and a final rule is pending.
 
 ## What it is
 Generally prohibits road construction and commercial timber harvest in ~44.7-58.5M acres of inventoried roadless areas on national forests, with exceptions for fuels and stewardship. Idaho (2008) and Colorado (2012) operate under state-specific roadless rules.

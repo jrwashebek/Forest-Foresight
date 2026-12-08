@@ -1,6 +1,8 @@
 # Wyoming stewardship update
 **Updated Wyoming-USDA Forest Service Shared Stewardship Agreement (2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Wood products & biomass |
 | Lands | National Forest System, State, All lands |
 
-**Status (as of Dec 6, 2026):** Gov. Mark Gordon and Chief Tom Schultz signed an updated agreement, reported Jan 22, 2026; it extends the 2020 Wyoming shared stewardship framework, and no term was stated publicly.
+**Status (as of December 8, 2026):** Gov. Mark Gordon and Chief Tom Schultz signed an updated agreement, reported Jan 22, 2026; it extends the 2020 Wyoming shared stewardship framework, and no term was stated publicly.
 
 ## What it is
 The update keeps Wyoming's 2020 shared stewardship framework, recognizes progress made under it, and sets a path for joint planning and implementation. It opens project co-development to more federal, state and local partners and covers timber, energy, wildlife habitat, recreation and grazing.

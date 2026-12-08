@@ -1,6 +1,8 @@
 # New Mexico 20-yr stewardship pact
 **20-Year Shared Stewardship Agreement between the USDA Forest Service and the State of New Mexico (2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Wood products & biomass, Planning & environmental review |
 | Lands | National Forest System, State, All lands |
 
-**Status (as of Dec 6, 2026):** Signed in Washington, D.C. by Chief Tom Schultz and Gov. Michelle Lujan Grisham around July 22, 2026; runs 20 years, to 2046, and builds on the 2019 New Mexico shared stewardship agreement.
+**Status (as of December 8, 2026):** Signed in Washington, D.C. by Chief Tom Schultz and Gov. Michelle Lujan Grisham around July 22, 2026; runs 20 years, to 2046, and builds on the 2019 New Mexico shared stewardship agreement.
 
 ## What it is
 A 20-year agreement that aligns Forest Service and New Mexico resources across priority firesheds to expand fuel treatments, watershed protection, timber production and new wood uses. It replaces and strengthens the 2019 shared stewardship MOU signed by the same governor.

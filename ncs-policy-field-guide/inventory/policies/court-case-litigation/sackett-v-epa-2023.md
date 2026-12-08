@@ -1,6 +1,8 @@
 # Sackett v. EPA (WOTUS)
 **Sackett v. Environmental Protection Agency, 598 U.S. 651 (2023)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Planning & environmental review |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Binding precedent since May 25, 2023; it governs CWA jurisdiction everywhere. As of the Sept 9, 2026 EPA update, the 2023 conforming rule applies in 24 states plus DC and the territories, and the pre-2015 regime read consistent with Sackett applies in the other 26.
+**Status (as of December 8, 2026):** Binding precedent since May 25, 2023; it governs CWA jurisdiction everywhere. As of the Sept 9, 2026 EPA update, the 2023 conforming rule applies in 24 states plus DC and the territories, and the pre-2015 regime read consistent with Sackett applies in the other 26.
 
 ## What it is
 The Supreme Court held that the Clean Water Act reaches only 'relatively permanent' waters connected to traditional navigable waters, and wetlands with a 'continuous surface connection' to them. That rejected the 'significant nexus' test. The ruling removed federal permitting protection from a large share of the nation's wetlands, especially isolated and ephemeral-adjacent ones.

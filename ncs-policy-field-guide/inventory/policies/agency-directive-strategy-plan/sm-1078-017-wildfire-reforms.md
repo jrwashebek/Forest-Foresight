@@ -1,6 +1,8 @@
 # SM 1078-017 wildfire reforms
 **Secretary's Memorandum 1078-017, Improving the Performance of the National Wildland Fire System with Targeted Federal Reforms**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Workforce & capacity, Reforestation |
 | Lands | National Forest System, All lands |
 
-**Status (as of Dec 6, 2026):** Issued Sept 15, 2025, effective immediately; deadlines ran 30-270 days, with USFS fire leadership consolidated under a Deputy Chief by April 1, 2026.
+**Status (as of December 8, 2026):** Issued Sept 15, 2025, effective immediately; deadlines ran 30-270 days, with USFS fire leadership consolidated under a Deputy Chief by April 1, 2026.
 
 ## What it is
 USDA's companion to Interior's USWFS order: keeps USFS fire in USDA but directs joint aviation, procurement, predictive services, hiring/pay, research and IT with Interior, and a 5-year emergency stabilization and rehabilitation framework. Also directs work with EPA to reduce barriers to prescribed fire.

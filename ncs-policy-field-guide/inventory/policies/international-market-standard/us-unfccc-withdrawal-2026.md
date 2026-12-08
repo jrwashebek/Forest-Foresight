@@ -1,6 +1,8 @@
 # US withdrawal from UNFCCC & IPCC
 **Presidential Memorandum of January 7, 2026 withdrawing the US from the UNFCCC, IPCC and 64 other international organizations**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Memorandum signed Jan 7, 2026 (91 FR, Jan 16, 2026); under UNFCCC Art. 25, withdrawal takes effect one year after notice to the UN depositary, so around early 2027, and its legality without Senate consent is contested.
+**Status (as of December 8, 2026):** Memorandum signed Jan 7, 2026 (91 FR, Jan 16, 2026); under UNFCCC Art. 25, withdrawal takes effect one year after notice to the UN depositary, so around early 2027, and its legality without Senate consent is contested.
 
 ## What it is
 The memo directs US withdrawal from the UN Framework Convention on Climate Change, the IPCC and dozens of other bodies. It ends US participation in the treaty that underpins national greenhouse gas inventory reporting, including the land-use and forestry sector built from Forest Service FIA data.

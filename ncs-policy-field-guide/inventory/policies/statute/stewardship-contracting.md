@@ -1,6 +1,8 @@
 # Stewardship contracting
 **Stewardship End Result Contracting Projects (16 U.S.C. 6591c), made permanent by the Agricultural Act of 2014 §8205**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,13 +18,13 @@
 | NCS pathways | Fire & fuels, Improved forest management, Wood products & biomass, Workforce & capacity |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Permanent authority in force as of Dec 6, 2026.
+**Status (as of December 8, 2026):** Permanent authority in force as of Dec 6, 2026.
 
 ## What it is
 Stewardship contracting lets the Forest Service and BLM enter contracts or agreements of up to 10 years that trade goods (timber) for restoration services ('goods for services') and keep receipts for further stewardship work. It began as a 1998 appropriations pilot, was extended in 2003 and was made permanent in 2014.
 
 ## Why it matters for NCS and the Forest Service
-Long-term stewardship contracts, together with OBBBA's 20-year contracts, are a main tool for large-scale fuels and restoration work that gives industry the supply certainty to invest in processing small-diameter wood. That supports wood utilization and avoided wildfire emissions, but the carbon results depend on prescriptions.
+Long-term stewardship contracts, together with OBBBA's 20-year contracts, are a main tool for large-scale fuels and restoration work that gives industry the supply certainty to invest in processing small-diameter wood. That supports wood use and avoided wildfire emissions, but the carbon results depend on prescriptions.
 
 ## Key provisions
 - Contracts and agreements up to 10 years

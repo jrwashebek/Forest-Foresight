@@ -1,6 +1,8 @@
 # RCPP
 **Regional Conservation Partnership Program (RCPP)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Grasslands & rangelands, Private & family forests, Avoided conversion & land protection |
 | Lands | Private, Tribal, State |
 
-**Status (as of Dec 6, 2026):** Active; NRCS announced ~$325M for 42 FY2026 partner projects on Oct 27, 2026; current law provides $425M (FY2026) and $450M/yr (FY2027-31), and P.L. 119-21 gave RCPP a smaller share of former IRA funds.
+**Status (as of December 8, 2026):** Active; NRCS announced ~$325M for 42 FY2026 partner projects on Oct 27, 2026; current law provides $425M (FY2026) and $450M/yr (FY2027-31), and P.L. 119-21 gave RCPP a smaller share of former IRA funds.
 
 ## What it is
 RCPP pools NRCS program dollars with partner contributions (states, NGOs, companies, tribes) for landscape projects addressing soil, water, habitat and climate concerns. It includes the Classic and Alternative Funding Arrangement tracks.

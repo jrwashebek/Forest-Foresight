@@ -1,6 +1,8 @@
 # Organic Act 1897
 **Organic Administration Act of 1897 (Act of June 4, 1897, 16 U.S.C. 473-482, 551)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Wood products & biomass, Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** In force and unamended in its core purposes as of Dec 6, 2026; it remains the base authority for managing and protecting the national forests.
+**Status (as of December 8, 2026):** In force and unamended in its core purposes as of Dec 6, 2026; it remains the base authority for managing and protecting the national forests.
 
 ## What it is
 The founding management statute for the forest reserves, now the national forests. It says the reserves exist 'to improve and protect the forest', to secure 'favorable conditions of water flows' and to furnish 'a continuous supply of timber'. Section 551 gives the Secretary of Agriculture broad authority to regulate the occupancy and use of the forests and to 'preserve the forests thereon from destruction'.

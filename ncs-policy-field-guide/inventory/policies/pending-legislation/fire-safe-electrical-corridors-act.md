@@ -1,6 +1,8 @@
 # Fire-Safe Electrical Corridors Act
 **Fire-Safe Electrical Corridors Act of 2025 (S. 349 and House companion)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** S. 349 (Daines, bipartisan) was introduced Feb 2025; the House passed its version (reported by RCRC); a version appears in the Senate committee record, and similar hazard-tree and right-of-way provisions are in FOFA and both farm bills; it is not enacted.
+**Status (as of December 8, 2026):** S. 349 (Daines, bipartisan) was introduced Feb 2025; the House passed its version (reported by RCRC); a version appears in the Senate committee record, and similar hazard-tree and right-of-way provisions are in FOFA and both farm bills; it is not enacted.
 
 ## What it is
 The bill lets utilities cut and remove hazard trees within and near power-line rights-of-way on federal land without a separate timber sale, and lets USFS and BLM sell the wood.

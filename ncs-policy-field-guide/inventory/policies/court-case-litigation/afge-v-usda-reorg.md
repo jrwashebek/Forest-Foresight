@@ -1,6 +1,8 @@
 # AFGE v. USDA (reorg stay)
 **American Federation of Government Employees, AFL-CIO v. U.S. Department of Agriculture (N.D. Cal.) — challenge to USDA/Forest Service reorganization**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity, Measurement & inventory |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Judge Chhabria issued an administrative stay Sept 14, 2026 and on Oct 13, 2026 granted a stay under APA §705 halting relocations, office closures and spending appropriated funds on them; the government has appealed to the Ninth Circuit.
+**Status (as of December 8, 2026):** Judge Chhabria issued an administrative stay Sept 14, 2026 and on Oct 13, 2026 granted a stay under APA §705 halting relocations, office closures and spending appropriated funds on them; the government has appealed to the Ninth Circuit.
 
 ## What it is
 Federal unions, environmental groups and local governments challenge USDA's reorganization, arguing Congress did not authorize closing offices or relocating staff and that USDA is spending appropriations for unapproved purposes. The court found the administration 'almost certainly' violated congressional spending limits.

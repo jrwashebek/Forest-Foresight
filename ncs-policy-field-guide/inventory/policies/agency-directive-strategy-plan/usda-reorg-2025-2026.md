@@ -1,6 +1,8 @@
 # USDA/USFS reorganization
 **USDA reorganization (Secretary's Memorandum 1078-015, July 24, 2025) and Forest Service restructuring (HQ to Salt Lake County, 15 state directors, single research organization)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,13 +18,13 @@
 | NCS pathways | Workforce & capacity, Measurement & inventory, Planning & environmental review |
 | Lands | National Forest System, All lands |
 
-**Status (as of Dec 6, 2026):** Announced July 24, 2025 (SM 1078-015) with USFS details Mar 31, 2026; largely stayed by Judge Chhabria (N.D. Cal.) in mid-October 2026 in AFGE v. USDA, with the order under appeal and USDA saying it is 'full-bore ahead.'
+**Status (as of December 8, 2026):** Announced July 24, 2025 (SM 1078-015) with USFS details Mar 31, 2026; largely stayed by Judge Chhabria (N.D. Cal.) in mid-October 2026 in AFGE v. USDA, with the order under appeal and USDA saying it is 'full-bore ahead.'
 
 ## What it is
 Relocates most USDA DC staff to five hubs, and for the Forest Service closes the nine regional offices in favor of 15 state directors and six Operations Service Centers, moves HQ and the Chief to Salt Lake County, Utah, and consolidates R&D stations under one organization in Larimer County (Fort Collins), Colorado, initially keeping 20 R&D facilities.
 
 ## Why it matters for NCS and the Forest Service
-Research stations produce FIA, carbon science and reforestation science; regional offices coordinate plan revisions and reforestation programs. The restructuring disrupts institutional capacity central to measuring and scaling forest NCS.
+Research stations produce FIA, carbon science and reforestation science; regional offices coordinate plan revisions and reforestation programs. The restructuring breaks up institutional capacity central to measuring and scaling forest NCS.
 
 ## Key provisions
 - SM 1078-015 (July 24, 2025) department-wide relocation to hubs

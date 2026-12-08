@@ -1,6 +1,8 @@
 # Grassland CRP
 **Conservation Reserve Program – Grassland CRP (16 U.S.C. 3831(d)) and CRP enrollment authority lapse**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands, Avoided conversion & land protection, Agricultural soils & practices |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** Enrollment authority expired Sep 30, 2026, so no new Grassland CRP or other CRP contracts can be signed until Congress reauthorizes; the last signup ran May 4-29, 2026 with ~10.3M acres already in Grassland CRP.
+**Status (as of December 8, 2026):** Enrollment authority expired Sep 30, 2026, so no new Grassland CRP or other CRP contracts can be signed until Congress reauthorizes; the last signup ran May 4-29, 2026 with ~10.3M acres already in Grassland CRP.
 
 ## What it is
 Grassland CRP pays ranchers to keep grassland in grass while still grazing it, for 10-15 years, with priority on grassland most at risk of being plowed. It sits within CRP's 27-million-acre cap and must hold at least 2 million acres.

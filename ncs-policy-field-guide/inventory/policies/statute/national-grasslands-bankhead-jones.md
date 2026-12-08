@@ -1,6 +1,8 @@
 # National Grasslands (Bankhead-Jones)
 **National Grasslands under Title III of the Bankhead-Jones Farm Tenant Act of 1937 (Forest Service National Grasslands)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands, Avoided conversion & land protection |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** In force; the 20 national grasslands are managed under Bankhead-Jones Title III and NFS plans, and in 2026 they are covered by the Forest Service grazing proposed rule (Nov 12, 2026), the Grasslands Grazing Act (S. 2787 reported Jul 23, 2026) and the Thunder Basin ruling (Jun 26, 2026).
+**Status (as of December 8, 2026):** In force; the 20 national grasslands are managed under Bankhead-Jones Title III and NFS plans, and in 2026 they are covered by the Forest Service grazing proposed rule (Nov 12, 2026), the Grasslands Grazing Act (S. 2787 reported Jul 23, 2026) and the Thunder Basin ruling (Jun 26, 2026).
 
 ## What it is
 Title III of Bankhead-Jones authorized federal purchase of failed Dust Bowl farmland, later designated national grasslands (1960) and managed by the Forest Service for soil conservation, grazing and other uses, often through grazing associations. There are 20 national grasslands, mainly in the Great Plains.

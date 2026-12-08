@@ -1,6 +1,8 @@
 # Wildfire 'fire funding fix' reserve fund
 **Wildfire Suppression Operations Reserve Fund / wildfire suppression cap adjustment (Consolidated Appropriations Act, 2018, Div. O; BBEDCA sec. 251(b)(2)(F))**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,13 +18,13 @@
 | NCS pathways | Fire & fuels, Improved forest management, Reforestation, Workforce & capacity |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** In force: funded at its $2.85B cap in FY2026 and $2.95B proposed for FY2027 in the request and both chambers' bills, but the cap adjustment authority expires after FY2027, and Congress had not agreed on an extension as of Dec 2026.
+**Status (as of December 8, 2026):** In force: funded at its $2.85B cap in FY2026 and $2.95B proposed for FY2027 in the request and both chambers' bills, but the cap adjustment authority expires after FY2027, and Congress had not agreed on an extension as of Dec 2026.
 
 ## What it is
 The 2018 'fire funding fix' created a budget cap adjustment that lets Congress fund wildfire suppression above the 10-year average without cutting other programs, accessible once base suppression ($1.011B USFS, $383.7M DOI) is spent. It ended 'fire borrowing' from non-fire accounts beginning FY2020, and the cap grows $100M per year through FY2027.
 
 ## Why it matters for NCS and the Forest Service
-Without an extension, severe fire years from FY2028 would again drain planting, restoration, FIA and other NCS-relevant accounts through fire borrowing. Extending it is a high-leverage, low-visibility NCS priority for 2027.
+Without an extension, severe fire years from FY2028 would again drain planting, restoration, FIA and other NCS-relevant accounts through fire borrowing. Extending it is a high-return, low-visibility NCS priority for 2027.
 
 ## Key provisions
 - FY2026 cap $2.85B; FY2027 $2.95B; rises $100M/yr

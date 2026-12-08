@@ -1,6 +1,8 @@
 # California SB 253 / SB 261 disclosure
 **California Climate Corporate Data Accountability Act (SB 253) and Climate-Related Financial Risk Act (SB 261), as amended by SB 219**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** On Nov 9, 2026 the Ninth Circuit (US Chamber of Commerce v. Sanchez) upheld SB 253 Scope 1-2 reporting (first reports due Nov 10, 2026) but ordered preliminary injunctions against Scope 3 reporting and SB 261.
+**Status (as of December 8, 2026):** On Nov 9, 2026 the Ninth Circuit (US Chamber of Commerce v. Sanchez) upheld SB 253 Scope 1-2 reporting (first reports due Nov 10, 2026) but ordered preliminary injunctions against Scope 3 reporting and SB 261.
 
 ## What it is
 SB 253 requires large companies doing business in California to report Scope 1, 2 and later Scope 3 emissions; SB 261 requires climate financial-risk reports. Following litigation, only Scope 1 and 2 reporting is proceeding.

@@ -1,6 +1,8 @@
 # Emergency Forest Restoration Program
 **Emergency Forest Restoration Program (EFRP)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Private & family forests |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** Active: FSA continued approving EFRP assistance in 2025-2026 (e.g., Georgia counties after Hurricane Helene, June 2025; Honolulu, Hawaii, July 9, 2026), supported by American Relief Act 2025 disaster supplemental funds.
+**Status (as of December 8, 2026):** Active: FSA continued approving EFRP assistance in 2025-2026 (e.g., Georgia counties after Hurricane Helene, June 2025; Honolulu, Hawaii, July 9, 2026), supported by American Relief Act 2025 disaster supplemental funds.
 
 ## What it is
 EFRP cost-shares (up to 75%) restoration of non-industrial private forest land damaged by natural disasters such as hurricanes, wildfire and ice storms, including debris removal and replanting.

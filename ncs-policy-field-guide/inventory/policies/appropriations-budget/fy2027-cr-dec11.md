@@ -1,6 +1,8 @@
 # FY2027 CR through Dec 11, 2026
 **Continuing Appropriations and Extensions Act, 2027 (H.R. 6500, P.L. 119-103)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Workforce & capacity |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Signed Sept 2, 2026; it funds Interior-Environment (Division A) and most of government at generally FY2026 levels through Dec 11, 2026, with an exception for wildfire management, and expires Dec 11 unless extended.
+**Status (as of December 8, 2026):** Signed Sept 2, 2026; it funds Interior-Environment (Division A) and most of government at generally FY2026 levels through Dec 11, 2026, with an exception for wildfire management, and expires Dec 11 unless extended.
 
 ## What it is
 The stopgap keeps the Forest Service running at FY2026 rates for the first ten weeks of FY2027, with a wildfire management anomaly. It does not broadly extend expired 2018 farm bill authorities.

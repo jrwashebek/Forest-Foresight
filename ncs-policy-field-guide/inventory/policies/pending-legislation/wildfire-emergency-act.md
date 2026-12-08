@@ -1,6 +1,8 @@
 # Wildfire Emergency Act
 **Wildfire Emergency Act of 2025 (S. 350)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Carbon markets & finance, Workforce & capacity, Improved forest management |
 | Lands | National Forest System, All lands |
 
-**Status (as of Dec 6, 2026):** S. 350 (Padilla, bipartisan with Daines) introduced early Feb 2025; a re-referred committee print exists, but no floor action was found as of Dec 2026, and it lapses with the 119th Congress.
+**Status (as of December 8, 2026):** S. 350 (Padilla, bipartisan with Daines) introduced early Feb 2025; a re-referred committee print exists, but no floor action was found as of Dec 2026, and it lapses with the 119th Congress.
 
 ## What it is
 The Wildfire Emergency Act would let up to 20 existing collaborative forest restoration projects scale up through a Forest Service private-financing pilot. It would also create a western prescribed-fire training center, fund forestry and firefighting workforce training, and add DOE programs for energy resilience and home wildfire hardening.

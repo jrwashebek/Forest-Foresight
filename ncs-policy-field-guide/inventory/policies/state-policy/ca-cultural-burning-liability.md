@@ -1,6 +1,8 @@
 # CA cultural burning (SB 332/SB 310)
 **California prescribed and cultural burning liability laws: SB 332 (2021) and SB 310 (2024) cultural burn agreements**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Tribal & co-stewardship |
 | Lands | State, Private, Tribal, All lands |
 
-**Status (as of Dec 6, 2026):** SB 332 (2021, Civil Code 3333.8) and SB 310 (2024) are in force; CNRA's Tribal Stewardship toolkit implements SB 310 cultural burn agreements. Newsom signed additional wildfire-prevention bills on Sept 29, 2026, but whether they amend these laws was not confirmed.
+**Status (as of December 8, 2026):** SB 332 (2021, Civil Code 3333.8) and SB 310 (2024) are in force; CNRA's Tribal Stewardship toolkit implements SB 310 cultural burn agreements. Newsom signed additional wildfire-prevention bills on Sept 29, 2026, but whether they amend these laws was not confirmed.
 
 ## What it is
 SB 332 limits civil liability for fire-suppression costs from prescribed burns, including cultural burns, to cases of gross negligence when a certified burn boss or cultural fire practitioner leads the burn. SB 310 lets tribes enter cultural burn agreements with the state to clarify that cultural burning is recognized without the normal permit structure.

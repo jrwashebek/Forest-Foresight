@@ -1,6 +1,8 @@
 # Seven County v. Eagle County
 **Seven County Infrastructure Coalition v. Eagle County, Colorado, 605 U.S. ___ (2025)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Fire & fuels, Mature & old-growth carbon |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Decided May 29, 2025 (8-0, Kavanaugh opinion); binding precedent applied in 2025-2026 NEPA cases.
+**Status (as of December 8, 2026):** Decided May 29, 2025 (8-0, Kavanaugh opinion); binding precedent applied in 2025-2026 NEPA cases.
 
 ## What it is
 Held that courts must give substantial deference to agencies' NEPA judgments on scope and that NEPA does not require analyzing effects of separate upstream/downstream projects outside the agency's authority. A 'course correction' narrowing NEPA review.

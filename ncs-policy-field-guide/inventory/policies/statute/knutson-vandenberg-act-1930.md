@@ -1,6 +1,8 @@
 # K-V Act
 **Knutson-Vandenberg Act of 1930 (Act of June 9, 1930, 16 U.S.C. 576-576b)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Improved forest management, Wood products & biomass |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** In force as of Dec 6, 2026; K-V collections continue to fund reforestation and improvement within timber sale areas, tied to timber sale volume.
+**Status (as of December 8, 2026):** In force as of Dec 6, 2026; K-V collections continue to fund reforestation and improvement within timber sale areas, tied to timber sale volume.
 
 ## What it is
 The K-V Act lets the Forest Service require timber purchasers to deposit money, in addition to the price paid for timber, to fund reforestation and other improvements within the timber sale area. The deposits go into a permanent trust fund available without further appropriation.

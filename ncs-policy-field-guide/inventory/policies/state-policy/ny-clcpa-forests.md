@@ -1,6 +1,8 @@
 # New York CLCPA forests & 25M trees
 **New York Climate Leadership and Community Protection Act (2019) natural and working lands components and forest programs (25 Million Trees by 2033, Regenerate NY)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Avoided conversion & land protection, Private & family forests, Measurement & inventory |
 | Lands | State, Private |
 
-**Status (as of Dec 6, 2026):** Active; DEC announced a fifth round of Regenerate NY forestry cost-share grants in Jan 2026 and $15M for community forest conservation grants in Oct 2026, supporting Gov. Hochul's 25 Million Trees by 2033 goal.
+**Status (as of December 8, 2026):** Active; DEC announced a fifth round of Regenerate NY forestry cost-share grants in Jan 2026 and $15M for community forest conservation grants in Oct 2026, supporting Gov. Hochul's 25 Million Trees by 2033 goal.
 
 ## What it is
 The CLCPA sets net-zero targets that count forest sequestration toward the 2050 goal; the 2022 Scoping Plan's agriculture and forestry chapter calls for avoided forest conversion, reforestation, and improved management. New York funds these through Regenerate NY, community forest grants, and a 25-million-tree goal.

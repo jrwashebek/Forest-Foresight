@@ -1,6 +1,8 @@
 # 45Z clean fuel credit (biomass)
 **Section 45Z Clean Fuel Production Credit (as amended by P.L. 119-21) and treatment of forest biomass feedstocks**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Wood products & biomass, Carbon markets & finance, Agricultural soils & practices |
 | Lands | All lands, Private |
 
-**Status (as of Dec 6, 2026):** In force; OBBBA extended 45Z (through 2029) and restricted feedstocks to North American sources; proposed regulations published Feb 4, 2026, and Notice 2026-53 with 2026 emissions rate table and updated 45ZCF-GREET issued Sep 2026.
+**Status (as of December 8, 2026):** In force; OBBBA extended 45Z (through 2029) and restricted feedstocks to North American sources; proposed regulations published Feb 4, 2026, and Notice 2026-53 with 2026 emissions rate table and updated 45ZCF-GREET issued Sep 2026.
 
 ## What it is
 45Z (created by the IRA) gives a per-gallon credit for clean transportation fuels scaled by lifecycle emissions, potentially including fuels made from forest residues and woody biomass. Treasury's 2026 guidance and DOE's 45ZCF-GREET model determine emissions rates for each pathway.

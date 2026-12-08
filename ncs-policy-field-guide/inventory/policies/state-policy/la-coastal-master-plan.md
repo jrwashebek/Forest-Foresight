@@ -1,6 +1,8 @@
 # Louisiana Coastal Master Plan
 **Louisiana Comprehensive Master Plan for a Sustainable Coast (2023 plan; 2029 plan in development) and CPRA Annual Plans**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Planning & environmental review |
 | Lands | State, Private |
 
-**Status (as of Dec 6, 2026):** 2023 plan in force; the FY2027 Annual Plan ($1.54B) was adopted Apr 2026, and the 2029 plan is in development with a second project solicitation open Oct 30, 2026 to Jan 31, 2027, after the state cancelled the Mid-Barataria (Jul 2025) and Mid-Breton (Oct 2025) sediment diversions.
+**Status (as of December 8, 2026):** 2023 plan in force; the FY2027 Annual Plan ($1.54B) was adopted Apr 2026, and the 2029 plan is in development with a second project solicitation open Oct 30, 2026 to Jan 31, 2027, after the state cancelled the Mid-Barataria (Jul 2025) and Mid-Breton (Oct 2025) sediment diversions.
 
 ## What it is
 Louisiana's legally required 50-year coastal plan, updated every six years, sets the project list for restoring wetlands and reducing storm risk; the 2023 plan envisions about $50B in restoration and protection. Annual plans allocate GOMESA, Deepwater Horizon and state funds.

@@ -1,6 +1,8 @@
 # Maine forest carbon reporting law
 **Maine LD 39 (2025), An Act to Require Landowners to Report Their Participation in a Forest Carbon Program or Project; Maine Forest Carbon Program enrollment reporting**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Measurement & inventory, Private & family forests, Improved forest management |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** Enacted by the 132nd Legislature (final enactment vote May 21, 2025; reported June 2025). The Maine Forest Service publishes a Forest Carbon Program Enrollment Report under 12 MRSA §8885.
+**Status (as of December 8, 2026):** Enacted by the 132nd Legislature (final enactment vote May 21, 2025; reported June 2025). The Maine Forest Service publishes a Forest Carbon Program Enrollment Report under 12 MRSA §8885.
 
 ## What it is
 Requires owners of Maine forestland enrolled in forest carbon programs or projects to report their participation to the Maine Forest Service. That gives the state a public picture of how much of the most heavily forested US state is under carbon contracts. It builds on Maine's existing forest carbon reporting framework and small-landowner pilot efforts.

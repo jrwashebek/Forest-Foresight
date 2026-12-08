@@ -1,6 +1,8 @@
 # LWCF/GAOA forest allocations
 **Land and Water Conservation Fund and Great American Outdoors Act allocations to the Forest Service (Forest Legacy, land acquisition, Legacy Restoration Fund)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Private & family forests |
 | Lands | National Forest System, State, Private |
 
-**Status (as of Dec 6, 2026):** LWCF is permanently funded at $900M/yr (GAOA, P.L. 116-152); FY2026 enacted allocations included $88.1M for Forest Legacy, and FY2027 allocations are pending in the appropriations bills under the CR. The GAOA Legacy Restoration Fund deferred-maintenance money was authorized FY2021-2025, and its reauthorization status was not verified.
+**Status (as of December 8, 2026):** LWCF is permanently funded at $900M/yr (GAOA, P.L. 116-152); FY2026 enacted allocations included $88.1M for Forest Legacy, and FY2027 allocations are pending in the appropriations bills under the CR. The GAOA Legacy Restoration Fund deferred-maintenance money was authorized FY2021-2025, and its reauthorization status was not verified.
 
 ## What it is
 GAOA made LWCF's $900M annual deposit mandatory, with Congress allocating it in Interior bills among federal land acquisition, state grants, Forest Legacy and other programs. Forest Legacy funds conservation easements that keep private working forests from conversion.

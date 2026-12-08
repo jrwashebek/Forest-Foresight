@@ -1,6 +1,8 @@
 # Good Neighbor Authority
 **Good Neighbor Authority (Agricultural Act of 2014 §8206, 16 U.S.C. 2113a), as expanded 2018 and by the EXPLORE Act (2025)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Workforce & capacity, Tribal & co-stewardship, Wood products & biomass, Grasslands & rangelands |
 | Lands | National Forest System, Other federal, State |
 
-**Status (as of Dec 6, 2026):** Permanent authority in force as of Dec 6, 2026; the Forest Service held 540 GNAs in FY2025, and receipt retention runs through FY2028 (CRS R49480, Oct 7, 2026).
+**Status (as of December 8, 2026):** Permanent authority in force as of Dec 6, 2026; the Forest Service held 540 GNAs in FY2025, and receipt retention runs through FY2028 (CRS R49480, Oct 7, 2026).
 
 ## What it is
 GNA lets the Forest Service and BLM agree with states, counties and tribes to carry out forest, rangeland and watershed restoration on federal land, including timber sales. The partner can keep timber receipts to fund more restoration. It began as a 2001 Colorado pilot and was made permanent in 2014. The 2018 farm bill added counties and tribes, and the 2018 omnibus added road reconstruction.

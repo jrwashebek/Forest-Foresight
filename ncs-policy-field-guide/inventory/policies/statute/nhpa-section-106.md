@@ -1,6 +1,8 @@
 # NHPA Section 106
 **National Historic Preservation Act of 1966, Section 106 (54 U.S.C. 306108) and ACHP regulations (36 CFR 800)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Tribal & co-stewardship, Fire & fuels |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** In force. On July 24, 2026, ACHP members voted to advance a proposed overhaul of 36 CFR 800, which as of Nov-Dec 2026 was still under OIRA review and not yet published for its planned 30-day comment period.
+**Status (as of December 8, 2026):** In force. On July 24, 2026, ACHP members voted to advance a proposed overhaul of 36 CFR 800, which as of Nov-Dec 2026 was still under OIRA review and not yet published for its planned 30-day comment period.
 
 ## What it is
 Section 106 requires federal agencies to take into account the effects of their undertakings on historic properties and give the ACHP a chance to comment. It includes consultation with State and Tribal Historic Preservation Officers and with tribes on properties of religious and cultural significance. ACHP's 2026 draft rule would narrow 'historic property' and 'undertaking', collapse the process into a single agency-certified 'Section 106 Report', and make public comment discretionary.

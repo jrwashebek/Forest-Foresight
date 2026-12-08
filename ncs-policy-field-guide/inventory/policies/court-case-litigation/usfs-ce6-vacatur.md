@@ -1,6 +1,8 @@
 # Oregon Wild v. USFS (CE-6)
 **Oregon Wild v. U.S. Forest Service (D. Or.) — vacatur of the timber stand/wildlife habitat improvement categorical exclusion (former 36 CFR 220.6(e)(6), 'CE-6')**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Improved forest management, Mature & old-growth carbon |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** In January 2026 Judge McShane held the 1992 CE-6 unlawful and vacated approvals of three Fremont-Winema NF logging projects; appeal status not verified as of Dec 2026.
+**Status (as of December 8, 2026):** In January 2026 Judge McShane held the 1992 CE-6 unlawful and vacated approvals of three Fremont-Winema NF logging projects; appeal status not verified as of Dec 2026.
 
 ## What it is
 Oregon Wild, WildEarth Guardians and Green Oregon Alliance (filed 2022) challenged CE-6, which allowed unlimited-acreage commercial thinning for stand or habitat improvement without an EA/EIS. The court found USFS never analyzed thinning impacts at any scale when creating the CE.

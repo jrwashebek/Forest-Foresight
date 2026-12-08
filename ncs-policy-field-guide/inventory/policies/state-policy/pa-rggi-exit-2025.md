@@ -1,6 +1,8 @@
 # Pennsylvania RGGI exit
 **Pennsylvania withdrawal from the Regional Greenhouse Gas Initiative via the 2025-26 state budget**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance |
 | Lands | State, Private |
 
-**Status (as of Dec 6, 2026):** The General Assembly passed the overdue $50.1B budget on Nov 12, 2025 (House 156-47, Senate 40-9), repealing Pennsylvania's RGGI participation, and Gov. Shapiro signed it. Pennsylvania never collected RGGI revenue because courts blocked the 2022 rule.
+**Status (as of December 8, 2026):** The General Assembly passed the overdue $50.1B budget on Nov 12, 2025 (House 156-47, Senate 40-9), repealing Pennsylvania's RGGI participation, and Gov. Shapiro signed it. Pennsylvania never collected RGGI revenue because courts blocked the 2022 rule.
 
 ## What it is
 Pennsylvania's RGGI regulation, begun under Gov. Wolf in 2019, was struck down by the Commonwealth Court as an unlawful tax. Shapiro dropped his Supreme Court appeal in Oct 2025 and agreed to leave RGGI as part of the budget deal. This ends the state's only major climate policy.

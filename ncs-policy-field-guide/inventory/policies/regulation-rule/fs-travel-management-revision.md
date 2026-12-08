@@ -1,6 +1,8 @@
 # Travel management rule revision
 **Notice of Intent to revise Forest Service Travel Management regulations (36 CFR part 212) and prepare an EIS**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Avoided conversion & land protection |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** NOI published Aug 24, 2026 initiating rulemaking and an EIS, implementing the May 29, 2026 federal-lands access EO; no proposed rule yet.
+**Status (as of December 8, 2026):** NOI published Aug 24, 2026 initiating rulemaking and an EIS, implementing the May 29, 2026 federal-lands access EO; no proposed rule yet.
 
 ## What it is
 Begins revision of the 2005 travel management rule that requires designated routes for motor vehicles and minimum road system analysis. Follows revocation of the ORV executive orders.

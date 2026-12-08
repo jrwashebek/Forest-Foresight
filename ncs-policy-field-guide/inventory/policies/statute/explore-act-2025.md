@@ -1,6 +1,8 @@
 # EXPLORE Act (GNA amendments)
 **Expanding Public Lands Outdoor Recreation Experiences (EXPLORE) Act (P.L. 118-234), §351 Good Neighbor Authority amendments**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity, Tribal & co-stewardship, Improved forest management |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Signed Jan 4, 2025; first recreation GNA signed Jan 2026 (Willamette NF and Linn County, OR).
+**Status (as of December 8, 2026):** Signed Jan 4, 2025; first recreation GNA signed Jan 2026 (Willamette NF and Linn County, OR).
 
 ## What it is
 Mainly a recreation law, EXPLORE's §351 created a Good Neighbor Authority for recreation. It also let counties and tribes, not only states, retain GNA timber sale receipts for more restoration work.

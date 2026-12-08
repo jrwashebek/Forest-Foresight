@@ -1,6 +1,8 @@
 # CRA used on land plans
 **Congressional Review Act disapprovals of land management plans and land orders (H.J. Res. 104, 105, 106, 130, 131 of 2025; H.J. Res. 140 of 2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Avoided conversion & land protection, Mature & old-growth carbon |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Five CRA resolutions overturning BLM resource management plans and an ANWR leasing decision were signed Dec 11, 2025. H.J. Res. 140, revoking Public Land Order 7917 (the Boundary Waters/Superior NF mineral withdrawal), was signed Apr 27, 2026. A first court test (Cascadia Wildlands, Oregon) is pending.
+**Status (as of December 8, 2026):** Five CRA resolutions overturning BLM resource management plans and an ANWR leasing decision were signed Dec 11, 2025. H.J. Res. 140, revoking Public Land Order 7917 (the Boundary Waters/Superior NF mineral withdrawal), was signed Apr 27, 2026. A first court test (Cascadia Wildlands, Oregon) is pending.
 
 ## What it is
 After GAO opinions found certain BLM plans and land orders to be 'rules', Congress used the 1996 Congressional Review Act to void the Miles City, North Dakota, Central Yukon and Buffalo RMPs and the ANWR Coastal Plain leasing ROD (signed Dec 11, 2025). In April 2026 it revoked PLO 7917, the 20-year mineral withdrawal of about 225,000 acres of Superior National Forest near the Boundary Waters. The CRA bars the agency from reissuing a 'substantially the same' rule.

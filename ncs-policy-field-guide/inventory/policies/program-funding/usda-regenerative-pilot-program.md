@@ -1,6 +1,8 @@
 # USDA Regenerative Pilot Program
 **USDA NRCS Regenerative Pilot Program (EQIP/CSP whole-farm regenerative agriculture initiative)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Grasslands & rangelands |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Active; launched Dec 10, 2025 with $700M for FY2026, and on Sep 29, 2026 NRCS raised FY2027 funding to $1B ($650M EQIP, $350M CSP) under a single regenerative application.
+**Status (as of December 8, 2026):** Active; launched Dec 10, 2025 with $700M for FY2026, and on Sep 29, 2026 NRCS raised FY2027 funding to $1B ($650M EQIP, $350M CSP) under a single regenerative application.
 
 ## What it is
 A Trump-administration USDA initiative, linked to the 'Make America Healthy Again' agenda, that steers EQIP and CSP money to whole-farm regenerative plans focused on soil health. Producers apply once for both programs and get technical help on a whole-farm plan.

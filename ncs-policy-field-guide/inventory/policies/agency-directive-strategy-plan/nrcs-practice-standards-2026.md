@@ -1,6 +1,8 @@
 # NRCS practice standards revisions
 **NRCS National Handbook of Conservation Practices – conservation practice standard revisions (FY2026 cycle, docket NRCS-2026-0034)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Grasslands & rangelands |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** NRCS proposed revisions to 32 conservation practice standards in a Jun 5, 2026 Federal Register notice (comments closed Jul 6, 2026); final standards were expected for the FY2027 cycle, but publication was not confirmed.
+**Status (as of December 8, 2026):** NRCS proposed revisions to 32 conservation practice standards in a Jun 5, 2026 Federal Register notice (comments closed Jul 6, 2026); final standards were expected for the FY2027 cycle, but publication was not confirmed.
 
 ## What it is
 NRCS periodically revises the ~170 practice standards (cover crop, prescribed grazing, no-till, nutrient management, etc.) that define what EQIP, CSP and RCPP pay for. The 2026 round revises 32 standards, with stated emphasis on flexibility and modernization such as livestock pipelines and spring development.

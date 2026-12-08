@@ -1,6 +1,8 @@
 # CA Wildfire Task Force & USFS MOU
 **California Wildfire and Forest Resilience Task Force, 2020 California-USFS Shared Stewardship Agreement (1M acres/yr), and 2026-2031 Wildfire and Landscape Resilience Action Plan**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Workforce & capacity, Tribal & co-stewardship, Measurement & inventory |
 | Lands | National Forest System, State, Private, Tribal, All lands |
 
-**Status (as of Dec 6, 2026):** The Task Force released a draft five-year Wildfire and Landscape Resilience Action Plan (2026-2031) on June 5-10, 2026 and has since released the plan; the 2020 shared stewardship agreement remains the basis for the joint 1M acres/yr goal.
+**Status (as of December 8, 2026):** The Task Force released a draft five-year Wildfire and Landscape Resilience Action Plan (2026-2031) on June 5-10, 2026 and has since released the plan; the 2020 shared stewardship agreement remains the basis for the joint 1M acres/yr goal.
 
 ## What it is
 In August 2020 California and the Forest Service signed a shared stewardship agreement to each treat 500,000 acres a year (1 million total) by 2025 and created the Wildfire and Forest Resilience Task Force. The Task Force's January 2021 Action Plan has been succeeded by a 2026-2031 Wildfire and Landscape Resilience Action Plan, alongside public treatment-tracking dashboards.

@@ -1,6 +1,8 @@
 # Deregulation EOs 14192/14219
 **Executive Orders 14192 (Unleashing Prosperity Through Deregulation, 10-for-1) and 14219 (Ensuring Lawful Governance and Implementing DOGE Deregulatory Initiative)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** In force since Jan 31 and Feb 19, 2025; cited as basis for the USFS Directive System proposed rule (July 1, 2026) and other 2026 USFS deregulatory rules.
+**Status (as of December 8, 2026):** In force since Jan 31 and Feb 19, 2025; cited as basis for the USFS Directive System proposed rule (July 1, 2026) and other 2026 USFS deregulatory rules.
 
 ## What it is
 EO 14192 requires 10 regulations be eliminated for each new one and a net-negative regulatory cost budget; EO 14219 directs agencies to identify and rescind 'unlawful' or burdensome regulations. Together they drive USFS deregulation of directives, objections, and NEPA.

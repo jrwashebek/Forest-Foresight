@@ -1,6 +1,8 @@
 # Endangerment Finding repeal
 **EPA rescission of the 2009 Endangerment Finding and greenhouse gas vehicle standards**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Finalized Feb 12, 2026; challenged in the D.C. Circuit (No. 26-1037 by health/environmental groups, filed Feb 18, 2026; No. 26-1061 by 24+ states, filed Mar 19, 2026), with briefing in early stages.
+**Status (as of December 8, 2026):** Finalized Feb 12, 2026; challenged in the D.C. Circuit (No. 26-1037 by health/environmental groups, filed Feb 18, 2026; No. 26-1061 by 24+ states, filed Mar 19, 2026), with briefing in early stages.
 
 ## What it is
 Withdraws EPA's 2009 finding that greenhouse gases endanger public health and welfare and repeals vehicle GHG standards, removing the predicate for most Clean Air Act GHG regulation. EPA also repealed power plant carbon standards (Sept 2026).

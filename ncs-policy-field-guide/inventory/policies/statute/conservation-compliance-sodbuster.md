@@ -1,6 +1,8 @@
 # Conservation Compliance (Sodbuster)
 **Conservation Compliance – Highly Erodible Land Conservation (Sodbuster/Conservation Compliance, 16 U.S.C. 3811-3814)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Grasslands & rangelands, Avoided conversion & land protection |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** In force as permanent law since the 1985 farm bill; neither the House (H.R. 7567) nor the Senate (S. 5526) 2026 farm bill was found to make major changes as of Nov 2026.
+**Status (as of December 8, 2026):** In force as permanent law since the 1985 farm bill; neither the House (H.R. 7567) nor the Senate (S. 5526) 2026 farm bill was found to make major changes as of Nov 2026.
 
 ## What it is
 Farmers who crop highly erodible land must follow an approved conservation plan, and anyone who converts highly erodible grassland to cropland without one (sodbusting) loses eligibility for most USDA benefits, including premium subsidies since 2014. Sodsaver and Swampbuster are related provisions.

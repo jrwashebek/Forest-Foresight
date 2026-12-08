@@ -1,6 +1,8 @@
 # Grasslands Grazing Act
 **Grasslands Grazing Act of 2025 (S. 2787 / H.R. 6300, 119th Congress)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** S. 2787 (Barrasso) was reported by Senate Energy and Natural Resources with an amendment on Jul 23, 2026 (Calendar No. 485); House companion H.R. 6300 (Hageman, introduced Nov 25, 2025) is in committee; both die Jan 3, 2027 unless enacted.
+**Status (as of December 8, 2026):** S. 2787 (Barrasso) was reported by Senate Energy and Natural Resources with an amendment on Jul 23, 2026 (Calendar No. 485); House companion H.R. 6300 (Hageman, introduced Nov 25, 2025) is in committee; both die Jan 3, 2027 unless enacted.
 
 ## What it is
 The bill amends FLPMA's grazing section so ranchers with grazing agreements on the 20 national grasslands (often run through grazing associations) get the same treatment, such as 10-year permits and fee rules, as permittees on national forests. It swaps the reference to 'national forests in sixteen Western states' for 'National Forest System land'.

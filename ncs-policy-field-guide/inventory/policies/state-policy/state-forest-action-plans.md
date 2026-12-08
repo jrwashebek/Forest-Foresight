@@ -1,6 +1,8 @@
 # State Forest Action Plans
 **State Forest Action Plans (statewide forest resource assessments and strategies, Cooperative Forestry Assistance Act sec. 2A)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Private & family forests, Fire & fuels, Urban & community forests |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** All states revised their plans in 2020 and completed 5-year reviews in 2025 (e.g., 2025 updates in Nebraska and Tennessee); plans remain a condition of State & Private Forestry funding, which the FY27 request proposes to zero out.
+**Status (as of December 8, 2026):** All states revised their plans in 2020 and completed 5-year reviews in 2025 (e.g., 2025 updates in Nebraska and Tennessee); plans remain a condition of State & Private Forestry funding, which the FY27 request proposes to zero out.
 
 ## What it is
 The 2008 farm bill required each state to prepare a statewide forest resource assessment and strategy (Forest Action Plan) to be eligible for federal cooperative forestry funds. Plans are revised every 10 years (2010, 2020) with 5-year reviews, and they identify priority landscapes across ownerships.

@@ -1,6 +1,8 @@
 # EO 14225 timber expansion
 **Executive Order 14225, Immediate Expansion of American Timber Production**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Wood products & biomass, Fire & fuels, Planning & environmental review |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** In force since March 1, 2025 and still driving USFS/BLM timber, NEPA and ESA streamlining as of Dec 2026; GAO-26-107993 (June 4, 2026) reviewed implementation.
+**Status (as of December 8, 2026):** In force since March 1, 2025 and still driving USFS/BLM timber, NEPA and ESA streamlining as of Dec 2026; GAO-26-107993 (June 4, 2026) reviewed implementation.
 
 ## What it is
 Directs Interior and USDA to increase timber production and sales from federal lands, cut permitting delays, and use emergency authorities, categorical exclusions and ESA 'God Squad'/alternative consultation where possible. It ordered agencies to issue new guidance within 30 days and a plan for increased timber sale targets.

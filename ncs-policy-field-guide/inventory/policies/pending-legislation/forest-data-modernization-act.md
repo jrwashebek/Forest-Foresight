@@ -1,6 +1,8 @@
 # Forest Data Modernization Act
 **Forest Data Modernization Act of 2025 (S. 517 / H.R. 1213)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Carbon markets & finance, Private & family forests |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Introduced Feb 11, 2025 by Sen. Ossoff with Warnock, Cassidy and Hyde-Smith (S. 517; House companion H.R. 1213), referred to Senate Agriculture; its FIA modernization concepts are reflected in S. 5526's forestry title (FIA modernization and Blue-Ribbon Panel).
+**Status (as of December 8, 2026):** Introduced Feb 11, 2025 by Sen. Ossoff with Warnock, Cassidy and Hyde-Smith (S. 517; House companion H.R. 1213), referred to Senate Agriculture; its FIA modernization concepts are reflected in S. 5526's forestry title (FIA modernization and Blue-Ribbon Panel).
 
 ## What it is
 The bill would modernize the Forest Inventory and Analysis program, including faster and more transparent data, remote sensing integration and better data for timber markets and private landowners.

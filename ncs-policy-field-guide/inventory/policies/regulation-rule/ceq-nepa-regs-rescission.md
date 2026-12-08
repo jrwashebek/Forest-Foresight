@@ -1,6 +1,8 @@
 # CEQ NEPA regs rescinded
 **CEQ Removal of National Environmental Policy Act Implementing Regulations (40 CFR parts 1500-1508)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** CEQ's NEPA regulations were removed by interim final rule (Feb 25, 2025, effective Apr 11, 2025) and the removal finalized in January 2026 (91 FR, Jan 8, 2026); agencies now rely on their own procedures and CEQ guidance.
+**Status (as of December 8, 2026):** CEQ's NEPA regulations were removed by interim final rule (Feb 25, 2025, effective Apr 11, 2025) and the removal finalized in January 2026 (91 FR, Jan 8, 2026); agencies now rely on their own procedures and CEQ guidance.
 
 ## What it is
 Eliminates the government-wide NEPA regulations that had governed environmental review since 1978, following EO 14154 and the D.C. Circuit's Marin Audubon decision questioning CEQ's rulemaking authority. CEQ issued guidance urging agencies to revise their own procedures.

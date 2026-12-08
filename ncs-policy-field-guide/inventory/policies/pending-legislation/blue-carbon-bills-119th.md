@@ -1,6 +1,8 @@
 # Blue carbon bills (119th Congress)
 **Coastal blue carbon bills in the 119th Congress: Coastal Restoration Act of 2026 (H.R. 11089), Working Waterfronts Act of 2025 (S. 1968, Title V), and ReSCUE Oceans Act (S. 3910)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Measurement & inventory |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** All introduced without committee action: H.R. 11089 (Bonamici/Moylan) on Nov 19, 2026, S. 1968 (Murkowski) on Jun 5, 2025, S. 3910 (Schatz/Murkowski) on Feb 25, 2026; all die when the 119th Congress ends on Jan 3, 2027 unless reintroduced.
+**Status (as of December 8, 2026):** All introduced without committee action: H.R. 11089 (Bonamici/Moylan) on Nov 19, 2026, S. 1968 (Murkowski) on Jun 5, 2025, S. 3910 (Schatz/Murkowski) on Feb 25, 2026; all die when the 119th Congress ends on Jan 3, 2027 unless reintroduced.
 
 ## What it is
 H.R. 11089 would create an interagency coastal blue carbon working group, a national map and inventory, NOAA protection and restoration pilots, and a Smithsonian Coastal Carbon Data Clearinghouse. S. 1968 includes a vegetated coastal ecosystem map and cold-climate pilot grants; S. 3910 sets up a NOAA marine carbon dioxide removal research program.

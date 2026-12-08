@@ -1,6 +1,8 @@
 # IRA Forest Landowner Support
 **IRA Forest Landowner Support (Sec. 23002): grants for underserved and small-acreage landowner participation in emerging private (carbon/climate) markets**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Private & family forests, Tribal & co-stewardship |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** About $335M in grants was announced Dec 11, 2024 for private forest landowner climate-market participation; status of individual awards after 2025 grant reviews is not fully public, and unobligated IRA balances were subject to OBBBA rescission (verify individual awards).
+**Status (as of December 8, 2026):** About $335M in grants was announced Dec 11, 2024 for private forest landowner climate-market participation; status of individual awards after 2025 grant reviews is not fully public, and unobligated IRA balances were subject to OBBBA rescission (verify individual awards).
 
 ## What it is
 IRA Section 23002 provided $450M for grants to help underserved and small-acreage forest landowners participate in emerging private markets for climate mitigation, plus funds for forest workforce development and for 'Tribal Access to Emerging Private Markets.' USFS ran competitive rounds in 2023-2024; the largest set of awards (~$335M) was announced in December 2024.

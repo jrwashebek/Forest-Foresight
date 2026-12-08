@@ -1,6 +1,8 @@
 # AmeriCorps conservation corps status
 **AmeriCorps (Corporation for National and Community Service) conservation corps funding: 2025 terminations, Maryland et al. v. CNCS, and Sept 2026 multistate settlement**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity, Fire & fuels, Reforestation, Urban & community forests |
 | Lands | National Forest System, State, All lands |
 
-**Status (as of Dec 6, 2026):** Under a Sept 10, 2026 multistate settlement, the administration had to obligate all FY2026-27 AmeriCorps funds by Sept 30, 2026 and give 30 days' notice before mass terminations; the case is stayed to Feb 1, 2027, after which it will be dismissed if AmeriCorps complied.
+**Status (as of December 8, 2026):** Under a Sept 10, 2026 multistate settlement, the administration had to obligate all FY2026-27 AmeriCorps funds by Sept 30, 2026 and give 30 days' notice before mass terminations; the case is stayed to Feb 1, 2027, after which it will be dismissed if AmeriCorps complied.
 
 ## What it is
 In April 2025 the administration moved to cut about 90% of AmeriCorps staff and end roughly $400M in AmeriCorps-funded programs, many of them state conservation corps that do trail, fuels, planting and restoration work on national forests. Twenty-four states sued; a federal court in Maryland issued a preliminary injunction in June 2025, and OMB released more than $184M in withheld funds in August 2025. A Sept 2026 settlement keeps FY2026-27 funding flowing.

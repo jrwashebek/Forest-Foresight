@@ -1,6 +1,8 @@
 # SDWA source water & NFS watersheds
 **Safe Drinking Water Act source water protection (42 U.S.C. 300j-13) and National Forest System municipal watersheds**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Fire & fuels, Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** In force. EPA's source water assessment and protection framework (1996 SDWA amendments) has no 2025-2026 statutory change. The FY2027 request proposes deep cuts to EPA state grants that support source water work.
+**Status (as of December 8, 2026):** In force. EPA's source water assessment and protection framework (1996 SDWA amendments) has no 2025-2026 statutory change. The FY2027 request proposes deep cuts to EPA state grants that support source water work.
 
 ## What it is
 The 1996 SDWA amendments required states to delineate and assess source water areas for public water systems, and they allow SRF set-asides for source water protection, including land acquisition and easements. National forests are the largest single source of municipal water in the US.

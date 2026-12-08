@@ -1,6 +1,8 @@
 # Coastal wetlands in US GHG Inventory
 **Coastal wetlands and flooded lands accounting in the US Greenhouse Gas Inventory (EPA, since 2017) and the independent UMD 2026 inventory**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Wetlands, peatlands & coastal carbon |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** EPA did not post the 2025 inventory (1990-2023; released via EDF FOIA) and had not begun the 2026 edition; a University of Maryland team published an independent 1990-2024 inventory in 2026 using EPA methods, estimating coastal wetlands as a small net sink.
+**Status (as of December 8, 2026):** EPA did not post the 2025 inventory (1990-2023; released via EDF FOIA) and had not begun the 2026 edition; a University of Maryland team published an independent 1990-2024 inventory in 2026 using EPA methods, estimating coastal wetlands as a small net sink.
 
 ## What it is
 Since the 2017 edition, the US was among the first countries to report coastal wetland (mangrove and tidal marsh) carbon fluxes under the IPCC 2013 Wetlands Supplement, using NOAA C-CAP land cover and Smithsonian soil carbon data; seagrasses are not yet estimated. With EPA's inventory halted, academic groups now produce the estimates.

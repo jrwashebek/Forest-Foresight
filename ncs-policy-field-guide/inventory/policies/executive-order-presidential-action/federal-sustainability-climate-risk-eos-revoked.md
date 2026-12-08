@@ -1,6 +1,8 @@
 # Fed. sustainability/climate-risk EOs revoked
 **Revocation of EO 14057 (Federal Sustainability) and EO 14030 (Climate-Related Financial Risk)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Planning & environmental review |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** EO 14057 was revoked Jan 20, 2025 by EO 14148 §2, and EO 14030 was revoked Jan 20, 2025 by EO 14154 §4(a). No replacement federal-operations climate order as of Dec 2026.
+**Status (as of December 8, 2026):** EO 14057 was revoked Jan 20, 2025 by EO 14148 §2, and EO 14030 was revoked Jan 20, 2025 by EO 14154 §4(a). No replacement federal-operations climate order as of Dec 2026.
 
 ## What it is
 EO 14057 (Dec 2021) set federal operations goals: net-zero building portfolios by 2045, a 50% cut in facility emissions by 2032, carbon-free electricity and zero-emission fleets. EO 14030 (May 2021) required federal climate-related financial risk assessment, including budget exposure and climate risk in federal lending and procurement. Both were revoked on Inauguration Day 2025.

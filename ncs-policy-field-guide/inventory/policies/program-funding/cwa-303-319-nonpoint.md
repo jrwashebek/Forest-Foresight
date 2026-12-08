@@ -1,6 +1,8 @@
 # CWA §303(d)/§319 nonpoint
 **Clean Water Act §303(d) TMDLs and §319 Nonpoint Source Management Program (forestry BMPs)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Agricultural soils & practices, Wetlands, peatlands & coastal carbon |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** In force. §319 grants received $175.25M in FY2026, but the FY2027 request (2026) proposes $0, eliminating them, along with §106 pollution control grants ($226.4M FY2026). Final FY2027 funding is pending the Dec 11, 2026 deadline.
+**Status (as of December 8, 2026):** In force. §319 grants received $175.25M in FY2026, but the FY2027 request (2026) proposes $0, eliminating them, along with §106 pollution control grants ($226.4M FY2026). Final FY2027 funding is pending the Dec 11, 2026 deadline.
 
 ## What it is
 §303(d) requires states to list impaired waters and set Total Maximum Daily Loads, which for forest and farm sources are met largely through voluntary best management practices. §319 (1987) funds state nonpoint source programs, the main federal grant for agricultural and forestry runoff control. Forest roads remain outside NPDES permitting under §402(l)(3).

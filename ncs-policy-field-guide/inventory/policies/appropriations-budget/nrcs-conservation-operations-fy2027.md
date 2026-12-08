@@ -1,6 +1,8 @@
 # NRCS ConOps / CTA FY2027
 **NRCS Conservation Operations appropriation (Conservation Technical Assistance, Soil Survey, Grazing Lands Conservation Initiative) – FY2027 request and bills**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Grasslands & rangelands, Workforce & capacity, Measurement & inventory |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** The FY2027 request cut Conservation Operations about 87% (to ~$111M) by zeroing CTA; the House committee bill (approved Apr 29, 2026, 35-25) gives $800M with CTA at $636M and GLCI at $0; final FY2027 Ag appropriations were unresolved under the Dec 11, 2026 funding deadline.
+**Status (as of December 8, 2026):** The FY2027 request cut Conservation Operations about 87% (to ~$111M) by zeroing CTA; the House committee bill (approved Apr 29, 2026, 35-25) gives $800M with CTA at $636M and GLCI at $0; final FY2027 Ag appropriations were unresolved under the Dec 11, 2026 funding deadline.
 
 ## What it is
 Conservation Operations is the discretionary account that pays NRCS planners who design soil-health and grazing plans, run the National Cooperative Soil Survey, and fund the Grazing Lands Conservation Initiative. The administration proposed nearly eliminating it for FY2027; House appropriators trimmed it instead.

@@ -1,6 +1,8 @@
 # FY2027 Senate Interior bill
 **Senate FY2027 Interior, Environment, and Related Agencies Appropriations bill**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Workforce & capacity |
 | Lands | National Forest System, Other federal, All lands |
 
-**Status (as of Dec 6, 2026):** Senate appropriators released a $42.6B bipartisan FY2027 Interior bill (reported Nov 13, 2026 as one of five additional FY2027 bills released); no Senate floor action, and committee vote details are unverified.
+**Status (as of December 8, 2026):** Senate appropriators released a $42.6B bipartisan FY2027 Interior bill (reported Nov 13, 2026 as one of five additional FY2027 bills released); no Senate floor action, and committee vote details are unverified.
 
 ## What it is
 The Senate bill provides $8.85B for the Forest Service, $4.6B for its wildland fire preparedness and suppression, and $1.5B for a US Wildland Fire Service within Interior, with $2.95B for the Wildfire Suppression Operations Reserve Fund. It supports timber production under the President's executive order and maintains legacy riders.

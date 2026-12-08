@@ -1,6 +1,8 @@
 # USDA NEPA rule (7 CFR 1b)
 **USDA National Environmental Policy Act regulations, 7 CFR part 1b (interim final rule July 3, 2025; final rule April 3, 2026), rescinding Forest Service NEPA rules at 36 CFR 220**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Improved forest management, Fire & fuels |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Final rule published and effective April 3, 2026 (RIN 0503-AA86), superseding the July 3, 2025 IFR; 36 CFR 220 rescinded and FSH 1909.15 NEPA handbook removed from the directive system March 26, 2026; challenged in CBD v. USDA (N.D. Cal.).
+**Status (as of December 8, 2026):** Final rule published and effective April 3, 2026 (RIN 0503-AA86), superseding the July 3, 2025 IFR; 36 CFR 220 rescinded and FSH 1909.15 NEPA handbook removed from the directive system March 26, 2026; challenged in CBD v. USDA (N.D. Cal.).
 
 ## What it is
 Replaces agency-specific NEPA rules (including the Forest Service's 36 CFR 220) with a single department-wide regulation at 7 CFR 1b that houses all USDA categorical exclusions (renumbered, e.g., 'USDA-26c-USFS') and emergency provisions. It makes draft EIS publication and some public comment optional, narrows effects analysis, and lets any USDA agency use another agency's CEs.

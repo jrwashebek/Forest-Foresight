@@ -1,6 +1,8 @@
 # Family Forest Carbon Program
 **Family Forest Carbon Program and federally supported family-forest carbon aggregation partnerships**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Private & family forests, Improved forest management |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** Privately run and operating; it and similar aggregators received IRA Forest Landowner Support funding in 2023-2024, but federal support was curtailed in 2025 as USDA reviewed and terminated climate-framed grants; current federal award status not verified.
+**Status (as of December 8, 2026):** Privately run and operating; it and similar aggregators received IRA Forest Landowner Support funding in 2023-2024, but federal support was curtailed in 2025 as USDA reviewed and terminated climate-framed grants; current federal award status not verified.
 
 ## What it is
 The Family Forest Carbon Program pays small family forest owners to adopt improved forest management practices (e.g., growing older forests, enhancing regeneration) and sells resulting carbon credits under a Verra-approved methodology. It was a model for IRA Sec. 23002 grants to bring small and underserved owners into carbon markets.

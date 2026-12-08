@@ -1,6 +1,8 @@
 # MUSYA
 **Multiple-Use Sustained-Yield Act of 1960 (P.L. 86-517, 16 U.S.C. 528-531)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Planning & environmental review, Mature & old-growth carbon, Grasslands & rangelands |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** In force as of Dec 6, 2026, unchanged; it frames all national forest management purposes.
+**Status (as of December 8, 2026):** In force as of Dec 6, 2026, unchanged; it frames all national forest management purposes.
 
 ## What it is
 MUSYA declares that the national forests are to be managed for outdoor recreation, range, timber, watershed, and wildlife and fish purposes. It requires 'sustained yield' of renewable resources without impairing the land's productivity. Its definitions of multiple use and sustained yield frame forest planning under NFMA.

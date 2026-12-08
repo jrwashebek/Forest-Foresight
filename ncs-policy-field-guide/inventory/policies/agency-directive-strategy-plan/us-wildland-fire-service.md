@@ -1,6 +1,8 @@
 # US Wildland Fire Service
 **Interior Secretary's Order 3448, Establishment of the U.S. Wildland Fire Service**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Workforce & capacity |
 | Lands | Other federal, Tribal |
 
-**Status (as of Dec 6, 2026):** Established by SO 3448 on Jan 12, 2026 (following SO 3443, Sept 2025) from Interior's fire programs only; Congress did not fund the $6.5B USWFS request in FY2026 appropriations, and USFS fire remains in USDA.
+**Status (as of December 8, 2026):** Established by SO 3448 on Jan 12, 2026 (following SO 3443, Sept 2025) from Interior's fire programs only; Congress did not fund the $6.5B USWFS request in FY2026 appropriations, and USFS fire remains in USDA.
 
 ## What it is
 Unifies BLM, NPS, FWS and BIA wildland fire programs into a single Interior bureau in phases, implementing EO 14308. USDA declined to transfer the Forest Service fire organization, instead pursuing joint reforms under SM 1078-017.

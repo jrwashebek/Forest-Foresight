@@ -1,6 +1,8 @@
 # SM 1078-005 energy & minerals on NFS
 **USDA Secretary's Memorandum 1078-005, Expanding Energy and Mineral Opportunities on Federal Forest Lands (2025), and the 2026 Forest Service oil and gas leasing rule**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** SM 1078-005 was signed Mar 19, 2025. Its implementation includes a Forest Service final rule revising the oil and gas leasing approval process (91 FR 3643, Jan 28, 2026).
+**Status (as of December 8, 2026):** SM 1078-005 was signed Mar 19, 2025. Its implementation includes a Forest Service final rule revising the oil and gas leasing approval process (91 FR 3643, Jan 28, 2026).
 
 ## What it is
 Implementing EO 14154, the memo ordered the Chief to deliver an action plan within 30 days to streamline energy and mineral leasing and 1872 Mining Law operations on national forests and grasslands. It also ordered a look-back review of 2021-2025 actions, review of pending mineral withdrawals, and avoiding plan provisions that favor renewables. In January 2026 the Forest Service finalized a rule revising and accelerating its oil and gas leasing approvals and coordination with BLM.

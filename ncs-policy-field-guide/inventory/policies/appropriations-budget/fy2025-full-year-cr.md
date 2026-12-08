@@ -1,6 +1,8 @@
 # FY2025 full-year CR
 **Full-Year Continuing Appropriations and Extensions Act, 2025 (Division A of P.L. 119-4)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity, Fire & fuels |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Enacted Mar 15, 2025, funding agencies at about FY2024 levels through Sept 30, 2025; it has since been superseded by FY2026 appropriations, but its permanent wildland firefighter pay provision remains in force.
+**Status (as of December 8, 2026):** Enacted Mar 15, 2025, funding agencies at about FY2024 levels through Sept 30, 2025; it has since been superseded by FY2026 appropriations, but its permanent wildland firefighter pay provision remains in force.
 
 ## What it is
 The first full-year CR for a whole fiscal year funded the Forest Service at roughly FY2024 levels, with State & Private Forestry at $283.5M. It also permanently fixed the wildland firefighter 'pay cliff' by making the IIJA-era temporary raises permanent base pay for federal wildland firefighters.

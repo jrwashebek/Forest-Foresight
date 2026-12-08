@@ -1,6 +1,8 @@
 # Family forest disaster tax bills
 **Save America's Family Forests Act (S. 4442 / H.R. 8538) and Disaster Reforestation Act of 2025 (S. 1141)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Private & family forests, Fire & fuels |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** S. 1141 (Cassidy-Warnock, introduced Mar 26, 2025) and S. 4442 / H.R. 8538 (Save America's Family Forests Act, introduced spring 2026; House sponsors Carter and Murphy) remained in committee as of Dec 2026 and die with the 119th Congress on Jan 3, 2027.
+**Status (as of December 8, 2026):** S. 1141 (Cassidy-Warnock, introduced Mar 26, 2025) and S. 4442 / H.R. 8538 (Save America's Family Forests Act, introduced spring 2026; House sponsors Carter and Murphy) remained in committee as of Dec 2026 and die with the 119th Congress on Jan 3, 2027.
 
 ## What it is
 These bipartisan bills would change the tax code so family forest owners whose timber is destroyed by hurricanes, wildfire or other disasters can deduct more of the loss, rather than being limited to their often-small adjusted basis. Backers argue this would speed replanting after disasters. The 2026 Save America's Family Forests Act broadens the 2025 Disaster Reforestation Act approach.

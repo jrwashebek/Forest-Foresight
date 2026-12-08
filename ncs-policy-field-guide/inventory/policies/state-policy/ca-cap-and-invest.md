@@ -1,6 +1,8 @@
 # California Cap-and-Invest (to 2045)
 **California Cap-and-Invest Program (AB 1207 & SB 840, 2025 reauthorization through 2045) and CARB 2026 regulation amendments**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Fire & fuels, Improved forest management |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** AB 1207/SB 840 signed Sept 2025 extend the program to Jan 1, 2046; CARB adopted implementing amendments in May 2026 (effective ~Sept 1, 2026) and must deliver an offset study by Dec 31, 2026 and update offset protocols by Jan 1, 2029.
+**Status (as of December 8, 2026):** AB 1207/SB 840 signed Sept 2025 extend the program to Jan 1, 2046; CARB adopted implementing amendments in May 2026 (effective ~Sept 1, 2026) and must deliver an offset study by Dec 31, 2026 and update offset protocols by Jan 1, 2029.
 
 ## What it is
 California renamed and extended its cap-and-trade program as 'cap-and-invest' through 2045. Covered entities may use offsets for up to 6% of 2026-2030 obligations, now placed 'under the cap' (each offset retires an allowance from the next year's budget). The law also restructures Greenhouse Gas Reduction Fund (GGRF) spending into tiers, including up to $200M/yr for CAL FIRE forest health and fire prevention under SB 901.

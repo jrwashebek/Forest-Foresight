@@ -1,6 +1,8 @@
 # Growing Climate Solutions Act status
 **Growing Climate Solutions Act of 2022 implementation and treatment in the 2026 farm bills**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Private & family forests, Agricultural soils & practices, Grasslands & rangelands, Measurement & inventory |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** The 2022 law remains on the books, but USDA stalled implementation in 2025 (its advisory council had not met by Jul 2025 despite an April 2025 deadline). Neither the Senate committee summaries nor CBO's Oct 27, 2026 estimate of S. 5526 mention GCSA, carbon or GHG provisions; no reauthorization was confirmed as of Dec 2026.
+**Status (as of December 8, 2026):** The 2022 law remains on the books, but USDA stalled implementation in 2025 (its advisory council had not met by Jul 2025 despite an April 2025 deadline). Neither the Senate committee summaries nor CBO's Oct 27, 2026 estimate of S. 5526 mention GCSA, carbon or GHG provisions; no reauthorization was confirmed as of Dec 2026.
 
 ## What it is
 GCSA created a USDA Greenhouse Gas Technical Assistance Provider and Third-Party Verifier Program and an advisory council to help farmers and private forest landowners access voluntary carbon markets. The 2026 farm bills appear to be silent on reauthorizing or strengthening it.

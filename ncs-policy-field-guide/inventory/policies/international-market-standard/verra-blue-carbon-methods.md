@@ -1,6 +1,8 @@
 # Verra VM0033 / VM0036
 **Verra VCS blue carbon and peatland methodologies: VM0033 Tidal Wetland and Seagrass Restoration and VM0036 Rewetting Drained Temperate Peatlands**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Wetlands, peatlands & coastal carbon, Measurement & inventory |
 | Lands | Private, State, Tribal |
 
-**Status (as of Dec 6, 2026):** VM0033 v2.1 is in use; a v3.0 revision completed public consultation (Sep 3-Oct 5, 2026) and is in independent expert review; the VM0036 revision is listed as 'on hold'.
+**Status (as of December 8, 2026):** VM0033 v2.1 is in use; a v3.0 revision completed public consultation (Sep 3-Oct 5, 2026) and is in independent expert review; the VM0036 revision is listed as 'on hold'.
 
 ## What it is
 VM0033 (first issued 2015) credits restoration of tidal marshes, mangroves and seagrass, including soil carbon and methane accounting; it is the dominant global blue carbon restoration method. VM0036 credits rewetting drained temperate and boreal peatlands.

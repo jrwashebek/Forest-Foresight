@@ -1,6 +1,8 @@
 # National Active Mgmt Strategy
 **National Active Forest Management Strategy (USDA Forest Service, 2025)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Wood products & biomass, Fire & fuels |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Active since May 29, 2025 as the administration's organizing strategy for Forest Service vegetation management (implementing EO 14225 and Secretary's Memorandum 1078-006), launched with a $200M USDA timber investment; it has displaced the 2022 Wildfire Crisis Strategy as the agency's framing, though the WCS was never formally rescinded; specific acreage/volume targets not verified.
+**Status (as of December 8, 2026):** Active since May 29, 2025 as the administration's organizing strategy for Forest Service vegetation management (implementing EO 14225 and Secretary's Memorandum 1078-006), launched with a $200M USDA timber investment; it has displaced the 2022 Wildfire Crisis Strategy as the agency's framing, though the WCS was never formally rescinded; specific acreage/volume targets not verified.
 
 ## What it is
 USFS strategy implementing EO 14225 and SM 1078-006 that prioritizes active management (thinning, harvest, fuels, salvage) to increase timber output and reduce wildfire risk, supported by a $200M investment announced May 29, 2025.

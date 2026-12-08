@@ -1,6 +1,8 @@
 # Glasgow forests declaration
 **Glasgow Leaders' Declaration on Forests and Land Use (COP26, 2021)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Mature & old-growth carbon, Reforestation, Measurement & inventory |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** A non-binding pledge of 140+ countries, including the US in Nov 2021, to halt and reverse forest loss and land degradation by 2030. The Oct 2025 Forest Declaration Assessment found the world far off track (about 63% off the 2030 trajectory). The US has not formally renounced the pledge, but its 2026 exit from the UNFCCC and IPCC leaves it without US follow-through.
+**Status (as of December 8, 2026):** A non-binding pledge of 140+ countries, including the US in Nov 2021, to halt and reverse forest loss and land degradation by 2030. The Oct 2025 Forest Declaration Assessment found the world far off track (about 63% off the 2030 trajectory). The US has not formally renounced the pledge, but its 2026 exit from the UNFCCC and IPCC leaves it without US follow-through.
 
 ## What it is
 Leaders at COP26 (Nov 2, 2021) committed to work collectively to halt and reverse forest loss and land degradation by 2030, backed by about $19B in public and private finance pledges. An independent Forest Declaration Assessment coalition reports progress each year.

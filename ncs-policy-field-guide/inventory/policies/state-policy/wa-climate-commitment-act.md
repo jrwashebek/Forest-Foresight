@@ -1,6 +1,8 @@
 # Washington Climate Commitment Act
 **Washington Climate Commitment Act (RCW 70A.65) cap-and-invest program, offsets and Natural Climate Solutions investments**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Improved forest management, Fire & fuels, Tribal & co-stewardship |
 | Lands | Private, State, Tribal, All lands |
 
-**Status (as of Dec 6, 2026):** In force since Jan 2023 and survived the Nov 2024 repeal initiative (I-2117); Ecology adopted a revised Washington US Forest offset protocol on June 16, 2026 (effective July 17, 2026) and linkage-ready amendments effective Oct 24, 2026.
+**Status (as of December 8, 2026):** In force since Jan 2023 and survived the Nov 2024 repeal initiative (I-2117); Ecology adopted a revised Washington US Forest offset protocol on June 16, 2026 (effective July 17, 2026) and linkage-ready amendments effective Oct 24, 2026.
 
 ## What it is
 Washington's economy-wide cap-and-invest program allows limited offsets (5% of obligations through 2026, 4% 2027-2030, plus extra tribal-land offsets) and routes auction revenue into accounts including the Natural Climate Solutions Account, which funds forest health, wildfire resilience and community forests. Ecology runs its own US Forest offset protocol, adapted from California's and revised in 2026 to suit Washington forests and small landowners.

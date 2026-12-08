@@ -1,6 +1,8 @@
 # Coastal Barrier Resources Act
 **Coastal Barrier Resources Act (CBRA, 1982) and Bolstering Ecosystems Against Coastal Harm (BEACH) Act of 2024**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Avoided conversion & land protection |
 | Lands | Private, State, All lands |
 
-**Status (as of Dec 6, 2026):** In force; the BEACH Act (H.R. 5490, enacted Nov 25, 2024) added about 294,000 acres in 13 states; FWS continues map-amendment work and Congress considers site-specific map bills (e.g., H.R. 1885, 2025).
+**Status (as of December 8, 2026):** In force; the BEACH Act (H.R. 5490, enacted Nov 25, 2024) added about 294,000 acres in 13 states; FWS continues map-amendment work and Congress considers site-specific map bills (e.g., H.R. 1885, 2025).
 
 ## What it is
 CBRA bars most federal spending and flood insurance for new development within the John H. Chafee Coastal Barrier Resources System, a market-based way to steer building away from barrier islands, marshes and estuaries without regulating private land. The 2024 BEACH Act revised maps for 454 units.

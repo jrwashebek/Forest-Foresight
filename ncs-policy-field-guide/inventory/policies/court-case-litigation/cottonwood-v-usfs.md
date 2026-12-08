@@ -1,6 +1,8 @@
 # Cottonwood (ESA plan consultation)
 **Cottonwood Environmental Law Center v. U.S. Forest Service, 789 F.3d 1075 (9th Cir. 2015), and the 2018 legislative fix**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Ninth Circuit (June 17, 2015) required reinitiation of ESA consultation on the Lynx Amendments after critical habitat designation; Congress largely superseded the plan-reinitiation rule in the Consolidated Appropriations Act, 2018 — no newer Cottonwood ruling on this issue verified.
+**Status (as of December 8, 2026):** Ninth Circuit (June 17, 2015) required reinitiation of ESA consultation on the Lynx Amendments after critical habitat designation; Congress largely superseded the plan-reinitiation rule in the Consolidated Appropriations Act, 2018 — no newer Cottonwood ruling on this issue verified.
 
 ## What it is
 The Ninth Circuit held USFS had to reinitiate programmatic consultation on forest plans when lynx critical habitat was designated, threatening project-level delays across the West. Congress responded in March 2018 by exempting land management plans from reinitiation in such cases (with limits).

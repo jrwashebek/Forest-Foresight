@@ -1,6 +1,8 @@
 # CDR Leadership Act
 **Carbon Dioxide Removal Leadership Act of 2026 (S. 5170 / H.R. 9975, 119th Congress)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Measurement & inventory |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Reintroduced Jul 29, 2026 by Sens. Whitehouse and Coons and Reps. Peters and Tonko (S. 5170 and H.R. 9975 per GovInfo/QuiverQuant listings); referred to committee with no further action as of Dec 2026.
+**Status (as of December 8, 2026):** Reintroduced Jul 29, 2026 by Sens. Whitehouse and Coons and Reps. Peters and Tonko (S. 5170 and H.R. 9975 per GovInfo/QuiverQuant listings); referred to committee with no further action as of Dec 2026.
 
 ## What it is
 The bill directs DOE to buy growing amounts of durable, technology-based carbon dioxide removal (such as direct air capture), with MRV standards, a declining per-ton price ceiling and a set-aside for newer technologies. Carbon Pulse reports a target scaling to about 10 Mt per year.

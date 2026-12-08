@@ -1,6 +1,8 @@
 # Corner Post (APA limitations)
 **Corner Post, Inc. v. Board of Governors of the Federal Reserve System, 603 U.S. 799 (2024)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Improved forest management |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Binding since July 1, 2024. On Jan 13, 2026, the D. Oregon applied it in Oregon Wild v. USFS, letting newer plaintiffs challenge the 1992 Forest Service categorical exclusion CE-6, which was then vacated.
+**Status (as of December 8, 2026):** Binding since July 1, 2024. On Jan 13, 2026, the D. Oregon applied it in Oregon Wild v. USFS, letting newer plaintiffs challenge the 1992 Forest Service categorical exclusion CE-6, which was then vacated.
 
 ## What it is
 The Court held that the six-year statute of limitations for APA challenges (28 U.S.C. 2401(a)) runs from when a plaintiff is injured, not from when the rule was issued. Newly formed or newly affected parties can therefore challenge long-standing rules.

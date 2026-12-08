@@ -1,6 +1,8 @@
 # NIFRMA / Indian forest management
 **National Indian Forest Resources Management Act (Title III of P.L. 101-630, 25 U.S.C. 3101 et seq.), with Indian Trust Asset Reform Act of 2016 (P.L. 114-178)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Tribal & co-stewardship, Improved forest management, Carbon markets & finance, Fire & fuels |
 | Lands | Tribal |
 
-**Status (as of Dec 6, 2026):** In force as of Dec 6, 2026; tribal forest management under BIA trust responsibility and self-determination (638) contracts continues.
+**Status (as of December 8, 2026):** In force as of Dec 6, 2026; tribal forest management under BIA trust responsibility and self-determination (638) contracts continues.
 
 ## What it is
 NIFRMA directs the Interior Secretary, with tribal participation, to manage Indian forest lands under forest management plans that reflect tribal goals, and to fund tribal forestry programs. It requires an independent assessment of Indian forests (IFMAT) every 10 years. The 2016 Indian Trust Asset Reform Act lets tribes develop their own trust asset management plans and forest practice regulations.

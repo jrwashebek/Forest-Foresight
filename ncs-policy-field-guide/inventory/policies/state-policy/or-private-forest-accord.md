@@ -1,6 +1,8 @@
 # Oregon Private Forest Accord
 **Oregon Private Forest Accord (SB 1501, 2022) and Forest Practices Act Habitat Conservation Plan**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Private & family forests, Improved forest management, Mature & old-growth carbon |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** Rules in force since 2023; the statewide HCP for private forestlands is moving through federal review, with the Board of Forestry discussing HCP content in Jan 2026; final federal incidental take approval was not confirmed.
+**Status (as of December 8, 2026):** Rules in force since 2023; the statewide HCP for private forestlands is moving through federal review, with the Board of Forestry discussing HCP content in Jan 2026; final federal incidental take approval was not confirmed.
 
 ## What it is
 A negotiated deal between timber and conservation groups that widened stream buffers, changed logging rules on about 10 million acres of private forest, and set up a small forestland owner tax credit and a mitigation fund. It is meant to underpin a federal Habitat Conservation Plan.

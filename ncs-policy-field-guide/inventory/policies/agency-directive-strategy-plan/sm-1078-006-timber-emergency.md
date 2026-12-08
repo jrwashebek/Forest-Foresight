@@ -1,6 +1,8 @@
 # SM 1078-006 + emergency determination
 **Secretary's Memorandum 1078-006, Increasing Productivity and Efficiency of Forest Management (timber production) and accompanying Emergency Situation Determination**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Fire & fuels, Wood products & biomass, Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Issued Apr 3, 2025 with an emergency situation determination covering ~112.7M NFS acres; still in effect as of Dec 2026 and being litigated project-by-project.
+**Status (as of December 8, 2026):** Issued Apr 3, 2025 with an emergency situation determination covering ~112.7M NFS acres; still in effect as of Dec 2026 and being litigated project-by-project.
 
 ## What it is
 Implements EO 14225 by directing the Forest Service to increase timber output, streamline NEPA and use emergency authorities. The emergency determination (under HFRA/Section 40807 of IIJA and 36 CFR 218 emergency provisions) covers lands at high wildfire, insect or disease risk, allowing analysis of only proposed action vs. no action, objection exemptions and emergency ESA/NHPA consultation.

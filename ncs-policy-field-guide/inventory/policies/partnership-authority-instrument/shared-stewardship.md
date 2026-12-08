@@ -1,6 +1,8 @@
 # Shared Stewardship
 **Shared Stewardship strategy (2018) and 2025-2026 state shared stewardship / forest management agreements**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Workforce & capacity |
 | Lands | National Forest System, State, All lands |
 
-**Status (as of Dec 6, 2026):** Active; new long-term agreements signed under Chief Schultz in 2025 (e.g., Montana, July 2025; Idaho; Utah), increasingly paired with Good Neighbor Authority to expand state-led timber/fuels work.
+**Status (as of December 8, 2026):** Active; new long-term agreements signed under Chief Schultz in 2025 (e.g., Montana, July 2025; Idaho; Utah), increasingly paired with Good Neighbor Authority to expand state-led timber/fuels work.
 
 ## What it is
 The 2018 'Toward Shared Stewardship Across Landscapes' strategy commits USFS to set priorities jointly with states and partners; most western states have signed MOUs. 2025 agreements emphasize increasing state management of national forest land for timber and fuels.
@@ -26,7 +28,7 @@ With USFS capacity shrinking and state directors replacing regions, state agreem
 
 ## Key provisions
 - Joint priority setting with states (2018 strategy)
-- Agreements leverage Good Neighbor Authority and stewardship contracting
+- Agreements use Good Neighbor Authority and stewardship contracting
 - 2025 Montana agreement identified shared landscapes
 - Utah, Idaho long-term agreements (2025)
 - Non-binding MOUs with states (began with Idaho, 2018)

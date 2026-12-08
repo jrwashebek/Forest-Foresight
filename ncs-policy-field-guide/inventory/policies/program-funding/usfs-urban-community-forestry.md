@@ -1,6 +1,8 @@
 # Urban & Community Forestry (incl. IRA)
 **Urban and Community Forestry Program, including Inflation Reduction Act $1.5 billion grants**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Urban & community forests, Workforce & capacity |
 | Lands | Private, State, All lands |
 
-**Status (as of Dec 6, 2026):** Base program funded at $37M in FY2026 but $0 in the FY2027 request; many IRA-funded grants were frozen or terminated in 2025 and litigation (USDN v. USDA, D.D.C.) continues after an Oct 6, 2026 partial dismissal order.
+**Status (as of December 8, 2026):** Base program funded at $37M in FY2026 but $0 in the FY2027 request; many IRA-funded grants were frozen or terminated in 2025 and litigation (USDN v. USDA, D.D.C.) continues after an Oct 6, 2026 partial dismissal order.
 
 ## What it is
 The U&CF program funds state urban forestry programs, tree planting and maintenance. The IRA added $1.5B, of which ~$1B was awarded in 2023 to 385 projects via direct and pass-through grants (e.g., Arbor Day Foundation) and ~$250M went to states; in 2025 USDA froze and then terminated many awards framed as DEI/climate/environmental justice.

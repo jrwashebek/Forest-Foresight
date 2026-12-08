@@ -1,6 +1,8 @@
 # National Old-Growth Amendment
 **National Old-Growth Amendment (proposed amendment to all 128 forest land management plans)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Mature & old-growth carbon, Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Withdrawn by the Forest Service on Jan 7, 2025 (notice of withdrawal published Jan 10, 2025, FR doc 2025-00390) after the DEIS; not revived.
+**Status (as of December 8, 2026):** Withdrawn by the Forest Service on Jan 7, 2025 (notice of withdrawal published Jan 10, 2025, FR doc 2025-00390) after the DEIS; not revived.
 
 ## What it is
 Proposed in Dec 2023 (NOI) and DEIS June 2024 to amend all 128 forest plans to conserve and recruit old-growth forest, prohibiting vegetation management whose primary purpose is commercial timber in old growth. Chief Randy Moore withdrew it citing lack of consensus.

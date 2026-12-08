@@ -1,6 +1,8 @@
 # BIA tribal forestry programs
 **BIA Branch of Forestry and Wildland Fire Management: tribal forest management on trust lands (National Indian Forest Resources Management Act)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Tribal & co-stewardship, Improved forest management, Fire & fuels |
 | Lands | Tribal |
 
-**Status (as of Dec 6, 2026):** Active; the March 2025 full-year CR made permanent BIA funding for tribal wildland firefighter pay supplements; BIA fire functions are being folded into the US Wildland Fire Service (2026); FY2026 forestry funding figures not verified.
+**Status (as of December 8, 2026):** Active; the March 2025 full-year CR made permanent BIA funding for tribal wildland firefighter pay supplements; BIA fire functions are being folded into the US Wildland Fire Service (2026); FY2026 forestry funding figures not verified.
 
 ## What it is
 Under the National Indian Forest Resources Management Act of 1990, BIA and tribes (often via ISDEAA 638 contracts and self-governance compacts) manage roughly 18-19 million acres of forest on Indian trust lands. Independent IFMAT assessments have repeatedly found tribal forestry underfunded relative to federal forests.

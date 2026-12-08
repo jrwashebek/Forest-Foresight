@@ -1,6 +1,8 @@
 # N. American Grasslands Conservation Act
 **North American Grasslands Conservation Act (H.R. 9945, 118th Congress)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands, Avoided conversion & land protection |
 | Lands | Private, Tribal, State |
 
-**Status (as of Dec 6, 2026):** Introduced Oct 2024 as H.R. 9945 (Mace, Davids, Fitzpatrick, Thompson) and died with the 118th Congress; no 119th-Congress reintroduction was found as of Dec 2026.
+**Status (as of December 8, 2026):** Introduced Oct 2024 as H.R. 9945 (Mace, Davids, Fitzpatrick, Thompson) and died with the 118th Congress; no 119th-Congress reintroduction was found as of Dec 2026.
 
 ## What it is
 A bipartisan bill to create a voluntary, incentive-based grant program for grassland conservation and restoration modeled on the North American Wetlands Conservation Act. It would also create national and regional grassland strategies with a role for Native nations.

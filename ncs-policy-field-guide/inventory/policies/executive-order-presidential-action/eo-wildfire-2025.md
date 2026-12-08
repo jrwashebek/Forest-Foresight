@@ -1,6 +1,8 @@
 # EO 14308 wildfire
 **Executive Order 14308, Empowering Commonsense Wildfire Prevention and Response**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Workforce & capacity, Planning & environmental review |
 | Lands | National Forest System, Other federal, All lands |
 
-**Status (as of Dec 6, 2026):** Signed June 12, 2025 (90 FR, June 18, 2025); implemented via Interior SO 3443/3448 creating the US Wildland Fire Service (Jan 12, 2026) and USDA SM 1078-017 (Sept 15, 2025), though USFS fire was not merged.
+**Status (as of December 8, 2026):** Signed June 12, 2025 (90 FR, June 18, 2025); implemented via Interior SO 3443/3448 creating the US Wildland Fire Service (Jan 12, 2026) and USDA SM 1078-017 (Sept 15, 2025), though USFS fire was not merged.
 
 ## What it is
 Directs Interior and USDA to consolidate federal wildland fire prevention and suppression programs 'to the maximum extent practicable,' modernize aviation and technology, expand prescribed fire and fuels work, and roll back barriers such as permitting and regulatory obstacles. It required a consolidation plan within 90 days and a review of wildfire-related regulations.

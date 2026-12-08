@@ -1,6 +1,8 @@
 # EQIP/CSP ag climate practices (post-OBBBA)
 **EQIP and CSP working-lands programs: cropland and grazing climate practices after repeal of IRA climate set-aside (P.L. 119-21 §10601-style rebaselining)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Grasslands & rangelands, Carbon markets & finance |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Active; P.L. 119-21 (Jul 4, 2025) repealed unobligated IRA EQIP/CSP funds and their climate-practice requirement and moved the money into permanent baseline, and the House and Senate 2026 farm bills would trim EQIP in FY2027 (CRS R48918, Nov 10, 2026).
+**Status (as of December 8, 2026):** Active; P.L. 119-21 (Jul 4, 2025) repealed unobligated IRA EQIP/CSP funds and their climate-practice requirement and moved the money into permanent baseline, and the House and Senate 2026 farm bills would trim EQIP in FY2027 (CRS R48918, Nov 10, 2026).
 
 ## What it is
 EQIP (cost-share for practices) and CSP (payments for whole-operation stewardship) are the largest federal programs paying for soil-health and grazing practices. The IRA added about $11.7B to them that had to go to practices that reduce emissions or store carbon. The 2025 reconciliation law repealed the unspent IRA money and that requirement, then added larger, permanent amounts mostly in the out-years.

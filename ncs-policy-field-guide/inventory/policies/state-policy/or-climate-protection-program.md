@@ -1,6 +1,8 @@
 # Oregon Climate Protection Program
 **Oregon Climate Protection Program (OAR 340-273), reinstated 2024**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Reinstated by the EQC in Nov 2024 after the Oregon Court of Appeals invalidated the 2021 rules; in force for 2025 onward. No 2026 change was confirmed.
+**Status (as of December 8, 2026):** Reinstated by the EQC in Nov 2024 after the Oregon Court of Appeals invalidated the 2021 rules; in force for 2025 onward. No 2026 change was confirmed.
 
 ## What it is
 The program caps emissions from fossil fuel suppliers and requires declining limits, with 'community climate investments' (CCIs) as a compliance option instead of conventional offsets. It is not a forest offset market.

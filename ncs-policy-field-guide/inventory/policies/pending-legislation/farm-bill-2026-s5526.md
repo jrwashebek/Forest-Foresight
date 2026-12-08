@@ -1,6 +1,8 @@
 # Senate farm bill (S. 5526)
 **Agricultural Act of 2026 (S. 5526, 119th Congress)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Planning & environmental review, Improved forest management, Wood products & biomass, Measurement & inventory, Tribal & co-stewardship, Avoided conversion & land protection, Agricultural soils & practices, Grasslands & rangelands, Wetlands, peatlands & coastal carbon, Private & family forests |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Reported by Senate Agriculture Committee Sept 24, 2026 (ordered reported 12-11 on Sept 16 after failing 10-11 on Aug 6); no Senate floor vote; House-Senate Ag leaders negotiating since October and Chairman Boozman (Dec 1, 2026) urged finishing it this Congress, possibly riding the year-end funding vehicle; bill dies Jan 3, 2027 if not enacted.
+**Status (as of December 8, 2026):** Reported by Senate Agriculture Committee Sept 24, 2026 (ordered reported 12-11 on Sept 16 after failing 10-11 on Aug 6); no Senate floor vote; House-Senate Ag leaders negotiating since October and Chairman Boozman (Dec 1, 2026) urged finishing it this Congress, possibly riding the year-end funding vehicle; bill dies Jan 3, 2027 if not enacted.
 
 ## What it is
 Chairman Boozman's 'Farm Bill 2.0' would reauthorize USDA programs through FY2031, building on the farm safety-net and conservation money already moved in the 2025 reconciliation law. Its Forestry title (Title VIII) carries a subset of Fix Our Forests Act provisions plus FIA modernization, GNA/stewardship updates and a renamed Community Wood Facilities Grant Program; its Conservation title creates a Forest Conservation Easement Program.

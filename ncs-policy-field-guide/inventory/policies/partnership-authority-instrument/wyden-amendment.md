@@ -1,6 +1,8 @@
 # Wyden Amendment (16 USC 1011a)
 **Wyden Amendment: Watershed restoration and enhancement agreements (16 U.S.C. 1011a)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Private & family forests, Fire & fuels, Improved forest management, Tribal & co-stewardship |
 | Lands | National Forest System, Private, State, Tribal, All lands |
 
-**Status (as of Dec 6, 2026):** Permanent authority (P.L. 111-11, March 2009, removed the FY2011 sunset); in force and unchanged as of Dec 2026.
+**Status (as of December 8, 2026):** Permanent authority (P.L. 111-11, March 2009, removed the FY2011 sunset); in force and unchanged as of Dec 2026.
 
 ## What it is
 The Wyden Amendment lets the Forest Service spend its appropriations, through cooperative agreements, on restoration work on non-federal land (private, state, tribal or local) when that work also benefits resources on national forest land in the same watershed. Agreements can protect or restore fish and wildlife habitat and other resources, or reduce natural-disaster risk where public safety is threatened. Costs are shared and the Secretary must find the spending is in the public interest.

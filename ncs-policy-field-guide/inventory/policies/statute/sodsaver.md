@@ -1,6 +1,8 @@
 # Sodsaver
 **Sodsaver (crop insurance and NAP benefit reductions on native sod, 7 U.S.C. 1508(o); 2014 and 2018 farm bills)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands, Avoided conversion & land protection |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** In force in six Prairie Pothole states (MN, IA, ND, SD, NE, MT) under the 2018 farm bill as extended; no change in the 2026 House or Senate farm bills was confirmed.
+**Status (as of December 8, 2026):** In force in six Prairie Pothole states (MN, IA, ND, SD, NE, MT) under the 2018 farm bill as extended; no change in the 2026 House or Senate farm bills was confirmed.
 
 ## What it is
 For the first four crop years after native sod (never-tilled grassland) is plowed, Sodsaver cuts federal crop insurance premium subsidies by 50 percentage points and limits insurance guarantees. It covers only six states.

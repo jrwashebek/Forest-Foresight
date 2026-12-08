@@ -1,6 +1,8 @@
 # USDA grant conditions memo & AG suit
 **USDA Standardized General Terms and Conditions for Grants and Cooperative Agreements (Secretary's memo, Dec 31, 2025) and Massachusetts et al. v. USDA (D. Mass. No. 1:26-cv-11396)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity, Urban & community forests, Private & family forests, Tribal & co-stewardship |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** USDA agencies began applying the new terms to awards on Feb 14, 2026; 21 states sued on Mar 23, 2026, and in early June 2026 the D. Mass. court preliminarily enjoined USDA from enforcing the challenged conditions against the plaintiff states. The case was still pending in Dec 2026.
+**Status (as of December 8, 2026):** USDA agencies began applying the new terms to awards on Feb 14, 2026; 21 states sued on Mar 23, 2026, and in early June 2026 the D. Mass. court preliminarily enjoined USDA from enforcing the challenged conditions against the plaintiff states. The case was still pending in Dec 2026.
 
 ## What it is
 A Dec 31, 2025 memo from Secretary Rollins replaced 106 agency-specific grant documents with one 48-page set of USDA-wide general terms and conditions, applied to new awards and possibly to modifications of existing ones. It adds certifications on anti-discrimination/DEI policy, 'gender ideology', immigration-related benefits and compliance with executive orders, plus a foreign-ownership certification and termination language tied to 'performance benchmarks'. Twenty-one states sued, calling the conditions coercive and arbitrary.

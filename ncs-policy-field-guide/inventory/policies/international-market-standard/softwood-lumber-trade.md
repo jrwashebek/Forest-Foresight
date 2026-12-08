@@ -1,6 +1,8 @@
 # Softwood lumber duties & tariffs
 **US-Canada softwood lumber dispute: antidumping/countervailing duties and Section 232 lumber tariffs**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Wood products & biomass |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** AD/CVD duties remain in force (2025 AD rate 20.56%) plus Section 232 tariffs on lumber from Oct 2025; Commerce's latest administrative review results lowered duties in Oct 2026 (NAHB).
+**Status (as of December 8, 2026):** AD/CVD duties remain in force (2025 AD rate 20.56%) plus Section 232 tariffs on lumber from Oct 2025; Commerce's latest administrative review results lowered duties in Oct 2026 (NAHB).
 
 ## What it is
 The US imposes antidumping and countervailing duties on Canadian softwood lumber and, since 2025, Section 232 national-security tariffs on timber and lumber imports. These aim to boost domestic production, matching the EO 14225 push for more federal timber.

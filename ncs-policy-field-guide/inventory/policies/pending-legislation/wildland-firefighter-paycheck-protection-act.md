@@ -1,6 +1,8 @@
 # Firefighter hazard pay bill
 **Wildland Firefighter Paycheck Protection Act (Padilla-Sheehy hazard pay bill)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity, Fire & fuels |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Introduced by Sens. Padilla and Sheehy (bipartisan) to permanently expand hazard pay for wildland firefighters, announced Jun 22, 2026; no committee action as of Dec 2026.
+**Status (as of December 8, 2026):** Introduced by Sens. Padilla and Sheehy (bipartisan) to permanently expand hazard pay for wildland firefighters, announced Jun 22, 2026; no committee action as of Dec 2026.
 
 ## What it is
 The bill would permanently expand hazard pay eligibility for federal wildland firefighters, including for prescribed fire and other hazardous work.

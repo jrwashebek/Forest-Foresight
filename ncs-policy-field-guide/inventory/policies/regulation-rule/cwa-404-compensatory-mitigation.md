@@ -1,6 +1,8 @@
 # CWA 404 & 2008 Mitigation Rule
 **Clean Water Act Section 404 Permitting and the 2008 Compensatory Mitigation for Losses of Aquatic Resources Rule (33 CFR 332 / 40 CFR 230 Subpart J), including mitigation banking**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Avoided conversion & land protection, Planning & environmental review, Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** The 2008 joint Corps/EPA mitigation rule remains in force; BAAJA (Dec 3, 2026) altered 404 permit terms and litigation deadlines, the Army signaled (Apr 2026) a mitigation-bank nationwide permit with no rule yet, and GAO-26-106827 faulted Corps mitigation oversight.
+**Status (as of December 8, 2026):** The 2008 joint Corps/EPA mitigation rule remains in force; BAAJA (Dec 3, 2026) altered 404 permit terms and litigation deadlines, the Army signaled (Apr 2026) a mitigation-bank nationwide permit with no rule yet, and GAO-26-106827 faulted Corps mitigation oversight.
 
 ## What it is
 Section 404 of the Clean Water Act requires a permit to discharge dredged or fill material into waters of the United States, and the 2008 rule sets a common standard for offsetting unavoidable losses through mitigation banks, in-lieu fee programs, or permittee-responsible mitigation. It created the 'watershed approach' and a preference for bank credits, building a multibillion-dollar US wetland and stream credit market.

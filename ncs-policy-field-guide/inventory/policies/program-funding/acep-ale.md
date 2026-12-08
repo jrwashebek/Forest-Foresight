@@ -1,6 +1,8 @@
 # ACEP agricultural land easements
 **Agricultural Conservation Easement Program – Agricultural Land Easements (ACEP-ALE)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Grasslands & rangelands, Agricultural soils & practices |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Active; NRCS offered up to $200M for ALE in a second FY2026 round (applications due May 29, 2026), and says OBBBA provides over $4B for ACEP; both 2026 farm bills keep ACEP with AGI-waiver changes.
+**Status (as of December 8, 2026):** Active; NRCS offered up to $200M for ALE in a second FY2026 round (applications due May 29, 2026), and says OBBBA provides over $4B for ACEP; both 2026 farm bills keep ACEP with AGI-waiver changes.
 
 ## What it is
 ACEP-ALE pays up to 50% (75% for grasslands of special environmental significance) of the cost for eligible entities to buy permanent easements that keep farm and ranch land in agriculture. The wetland reserve side (WRE) is covered in the wetlands lane.

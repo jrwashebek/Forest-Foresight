@@ -1,6 +1,8 @@
 # Black Ram (Kootenai) case
 **Center for Biological Diversity v. U.S. Forest Service (Black Ram Project, Kootenai NF), D. Mont. 2023 and Ninth Circuit appeal**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Mature & old-growth carbon, Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** District court vacated the project in Aug 2023 citing grizzly and climate/carbon analysis deficiencies; the Ninth Circuit later largely upheld the project while faulting USFS on road use (date of appellate ruling not verified).
+**Status (as of December 8, 2026):** District court vacated the project in Aug 2023 citing grizzly and climate/carbon analysis deficiencies; the Ninth Circuit later largely upheld the project while faulting USFS on road use (date of appellate ruling not verified).
 
 ## What it is
 Challenge to a large logging and burning project on the Kootenai NF near the Canadian border including mature/old-growth stands. The district court found NEPA/ESA failures including inadequate consideration of climate impacts; on appeal the Ninth Circuit mostly cleared the project.

@@ -1,6 +1,8 @@
 # Oregon NWL carbon goals
 **Oregon natural and working lands net carbon sequestration goals (HB 3409, 2023) and Natural Climate Solutions program**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Improved forest management, Agricultural soils & practices, Grasslands & rangelands, Wetlands, peatlands & coastal carbon, Avoided conversion & land protection |
 | Lands | All lands, National Forest System |
 
-**Status (as of Dec 6, 2026):** Oregon established natural and working lands net sequestration goals in August 2026 (2026 Goal Setting Report, after a June 2026 draft), building on the 2025 land-based carbon inventory; exact goal figures were not confirmed here.
+**Status (as of December 8, 2026):** Oregon established natural and working lands net sequestration goals in August 2026 (2026 Goal Setting Report, after a June 2026 draft), building on the 2025 land-based carbon inventory; exact goal figures were not confirmed here.
 
 ## What it is
 Oregon's 2023 climate resilience package directed the Climate Action Commission to build a land-based carbon inventory and set net sequestration goals for natural and working lands, backed by a Natural and Working Lands Fund and grant program. The commission adopted goals in August 2026.

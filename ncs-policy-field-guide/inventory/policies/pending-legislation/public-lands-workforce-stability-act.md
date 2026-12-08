@@ -1,6 +1,8 @@
 # Public Lands Workforce Stability Act
 **Public Lands Workforce Stability Act (Neguse-Huffman)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Introduced by Reps. Neguse and Huffman in the 119th Congress in response to 2025 probationary firings and RIFs at land agencies; no committee action under Republican control as of Dec 2026. The bill number was not verified.
+**Status (as of December 8, 2026):** Introduced by Reps. Neguse and Huffman in the 119th Congress in response to 2025 probationary firings and RIFs at land agencies; no committee action under Republican control as of Dec 2026. The bill number was not verified.
 
 ## What it is
 The bill seeks to stabilize staffing at public land agencies, including USFS, after 2025-2026 workforce cuts, for example by limiting reductions in force and restoring or protecting seasonal and permanent positions.

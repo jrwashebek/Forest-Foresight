@@ -1,6 +1,8 @@
 # Juliana v. US (ended)
 **Juliana v. United States (youth climate case)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Ended March 24, 2025 when the Supreme Court denied certiorari (No. 24-645), leaving the Ninth Circuit's standing dismissal in place.
+**Status (as of December 8, 2026):** Ended March 24, 2025 when the Supreme Court denied certiorari (No. 24-645), leaving the Ninth Circuit's standing dismissal in place.
 
 ## What it is
 Twenty-one youth plaintiffs argued federal fossil-fuel policies violated constitutional rights to a stable climate. The Ninth Circuit dismissed for lack of standing; SCOTUS declined review in 2025.

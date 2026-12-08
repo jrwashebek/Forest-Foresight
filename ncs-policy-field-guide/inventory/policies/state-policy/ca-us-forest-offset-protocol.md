@@ -1,6 +1,8 @@
 # CARB US Forest Offset Protocol
 **CARB Compliance Offset Protocol: U.S. Forest Projects (2015) - federal lands eligibility**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Improved forest management, Reforestation, Avoided conversion & land protection |
 | Lands | Private, State, Tribal, Other federal |
 
-**Status (as of Dec 6, 2026):** The 2015 protocol remains in force; SB 840 requires CARB to update compliance offset protocols by Jan 1, 2029, and CARB began a public protocol-update process in summer 2026.
+**Status (as of December 8, 2026):** The 2015 protocol remains in force; SB 840 requires CARB to update compliance offset protocols by Jan 1, 2029, and CARB began a public protocol-update process in summer 2026.
 
 ## What it is
 The protocol sets rules for improved forest management, reforestation and avoided conversion offset projects anywhere in the US. Projects on federal land are not eligible except for categories in section 3.2(f), such as land owned by or subject to an ownership interest of a Tribe (with a limited sovereign immunity waiver). Avoided conversion projects cannot involve transfer to federal ownership.

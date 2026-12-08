@@ -1,6 +1,8 @@
 # EO 14072 forests (revoked)
 **Executive Order 14072, Strengthening the Nation's Forests, Communities, and Local Economies (revoked)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Mature & old-growth carbon, Reforestation, Measurement & inventory |
 | Lands | National Forest System, Other federal, All lands |
 
-**Status (as of Dec 6, 2026):** Issued Apr 22, 2022; revoked Jan 20, 2025 by Sec. 4(a) of EO 14154 (Unleashing American Energy).
+**Status (as of December 8, 2026):** Issued Apr 22, 2022; revoked Jan 20, 2025 by Sec. 4(a) of EO 14154 (Unleashing American Energy).
 
 ## What it is
 Earth Day 2022 order directing USDA and Interior to define and inventory mature and old-growth forests on federal lands within a year, analyze threats, and develop policies to conserve them; to set reforestation targets by 2030; and to pursue nature-based solutions and international deforestation efforts.

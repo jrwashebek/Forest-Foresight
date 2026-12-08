@@ -1,6 +1,8 @@
 # Northern spotted owl (ESA)
 **Northern Spotted Owl ESA listing (1990), critical habitat (2012/2021) and 2026 settlement to revise critical habitat**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Mature & old-growth carbon, Improved forest management, Fire & fuels |
 | Lands | National Forest System, Other federal, State, Private |
 
-**Status (as of Dec 6, 2026):** The owl is listed as threatened with about 9.4M acres of critical habitat (Nov 2021 rule). In a May 2026 settlement with the American Forest Resource Council and Association of O&C Counties (D.D.C.), FWS agreed to propose a revised rule identifying areas considered for exclusion. No proposal was found as of Dec 2026.
+**Status (as of December 8, 2026):** The owl is listed as threatened with about 9.4M acres of critical habitat (Nov 2021 rule). In a May 2026 settlement with the American Forest Resource Council and Association of O&C Counties (D.D.C.), FWS agreed to propose a revised rule identifying areas considered for exclusion. No proposal was found as of Dec 2026.
 
 ## What it is
 Listing the owl as threatened in 1990 drove the 1994 Northwest Forest Plan and the shift from old-growth logging on federal lands in Washington, Oregon and northern California. Critical habitat was revised in 2012; a Jan 2021 rule cut about 3.4M acres, and FWS restored most of it in Nov 2021. Timber interests sued to open about 3.5M acres, leading to a May 2026 settlement for a new rule.

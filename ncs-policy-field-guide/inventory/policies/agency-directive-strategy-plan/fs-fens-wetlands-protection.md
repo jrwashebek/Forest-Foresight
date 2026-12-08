@@ -1,6 +1,8 @@
 # FS fens & peatland protection
 **Forest Service fen and wetland protection on NFS lands (forest plan fen components, FSM 2500/2600 direction, and the denied 2023 fens and 2024 wetlands rulemaking petitions)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Planning & environmental review, Avoided conversion & land protection |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** No national fen rule: the Forest Service denied the Oct 2023 fens rulemaking petition in May 2024, pointing to existing regulations and forest plan amendments; fen protection relies on plan components in some Region 2 and Region 5 forests and regional fen mapping, with no 2025-26 national action found.
+**Status (as of December 8, 2026):** No national fen rule: the Forest Service denied the Oct 2023 fens rulemaking petition in May 2024, pointing to existing regulations and forest plan amendments; fen protection relies on plan components in some Region 2 and Region 5 forests and regional fen mapping, with no 2025-26 national action found.
 
 ## What it is
 Fens accumulate peat over thousands of years and are effectively irreplaceable. Region 2 (Rocky Mountain) has long treated fens as irreplaceable in wetland guidance and several revised plans (e.g., Rio Grande, White River-related fen inventories) include fen standards. A 27-group petition (Oct 19, 2023) asked for a national rule banning fen damage, and WildEarth Guardians filed a broader wetlands petition (Apr 30, 2024); the agency declined.

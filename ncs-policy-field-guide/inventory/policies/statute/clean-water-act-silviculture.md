@@ -1,6 +1,8 @@
 # CWA silviculture exemption
 **Clean Water Act silviculture exemptions (33 U.S.C. 1344(f)(1)(A); 33 U.S.C. 1342(l)(3) as added by Agricultural Act of 2014 §12313)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Wood products & biomass, Wetlands, peatlands & coastal carbon |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** In force as of Dec 6, 2026; BAAJA (Dec 3, 2026) separately changed §401 certification, §404 permit terms and 150-day §404 challenges.
+**Status (as of December 8, 2026):** In force as of Dec 6, 2026; BAAJA (Dec 3, 2026) separately changed §401 certification, §404 permit terms and 150-day §404 challenges.
 
 ## What it is
 Section 404(f) exempts 'normal silviculture' activities from dredge-and-fill permits. The 2014 farm bill (§12313) added §402(l)(3), barring NPDES permits for stormwater from forest roads, which instead rely on state best management practices.

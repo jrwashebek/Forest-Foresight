@@ -1,6 +1,8 @@
 # COMET tools & USDA ag GHG inventory
 **USDA agricultural GHG quantification tools: COMET-Farm/COMET-Planner and the USDA Agriculture and Forestry Greenhouse Gas Inventory**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Agricultural soils & practices, Grasslands & rangelands |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** The tools stay in use (COMET-Planner underpins California HSP and NRCS estimates; USDA's 45Z feedstock calculator is separate), but USDA's GHG inventory pages have been 'under review' since May 20, 2025 with no new inventory edition found, and federal climate-research funding to CSU was cut in 2025.
+**Status (as of December 8, 2026):** The tools stay in use (COMET-Planner underpins California HSP and NRCS estimates; USDA's 45Z feedstock calculator is separate), but USDA's GHG inventory pages have been 'under review' since May 20, 2025 with no new inventory edition found, and federal climate-research funding to CSU was cut in 2025.
 
 ## What it is
 COMET-Farm (whole-farm GHG accounting) and COMET-Planner (practice-level estimates) were built by USDA and Colorado State University. They are used by NRCS, state programs and carbon markets. USDA's Agriculture and Forestry GHG Inventory reports national ag and forest emissions and sinks, alongside the EPA inventory and the 2024 entity-scale methods report.

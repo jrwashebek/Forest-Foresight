@@ -1,6 +1,8 @@
 # ESA regs vacated (2026)
 **Center for Biological Diversity v. U.S. Department of the Interior (N.D. Cal.) — vacatur of 2019 and 2024 ESA implementing regulations**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Mature & old-growth carbon |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** On March 31, 2026 the court vacated the 2019 ESA regulations (and 2024 revisions) on consultation, listing and critical habitat, restoring pre-2019 rules; Interior has appealed.
+**Status (as of December 8, 2026):** On March 31, 2026 the court vacated the 2019 ESA regulations (and 2024 revisions) on consultation, listing and critical habitat, restoring pre-2019 rules; Interior has appealed.
 
 ## What it is
 Conservation groups and states challenged the 2019 Trump-era ESA rules that narrowed Section 7 consultation and critical habitat. The court invalidated them (and 2024 amendments), reinstating the earlier framework, while separately the 'harm' definition was rescinded in July 2026.

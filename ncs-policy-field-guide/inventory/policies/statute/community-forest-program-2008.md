@@ -1,6 +1,8 @@
 # Community Forest Program
 **Community Forest and Open Space Conservation Program (Food, Conservation, and Energy Act of 2008 §8003; CFAA §7A, 16 U.S.C. 2103d)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Urban & community forests, Tribal & co-stewardship |
 | Lands | Private, State, Tribal |
 
-**Status (as of Dec 6, 2026):** Authority in force as of Dec 6, 2026; funded through annual Interior appropriations, which are threatened by the FY2027 proposal to zero State & Private Forestry.
+**Status (as of December 8, 2026):** Authority in force as of Dec 6, 2026; funded through annual Interior appropriations, which are threatened by the FY2027 proposal to zero State & Private Forestry.
 
 ## What it is
 The Community Forest Program gives competitive grants to local governments, tribes and qualified nonprofits to buy private forests threatened by conversion and create community forests with public access. Grants cover up to 50% of project costs and require a community forest plan.

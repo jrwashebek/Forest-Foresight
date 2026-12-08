@@ -1,6 +1,8 @@
 # Timber tax (IRC 194/631/165)
 **Federal timber tax provisions: IRC Sec. 194 reforestation deduction and amortization, Sec. 631 timber capital gains, and Sec. 165 timber casualty losses**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Private & family forests, Improved forest management, Carbon markets & finance |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** In force and unchanged by the 2025 One Big Beautiful Bill Act; USFS/IRS 'Timber Tax Tips' for tax year 2025 and farmers.gov 'Timber Tax Basics for Landowners 2026' restate the rules.
+**Status (as of December 8, 2026):** In force and unchanged by the 2025 One Big Beautiful Bill Act; USFS/IRS 'Timber Tax Tips' for tax year 2025 and farmers.gov 'Timber Tax Basics for Landowners 2026' restate the rules.
 
 ## What it is
 Sec. 194 lets landowners deduct up to $10,000 a year of reforestation costs per qualified timber property and amortize the rest over 84 months. Sec. 631(a) and (b) let timber owners treat cutting or disposal of timber as long-term capital gain. Sec. 165 allows casualty-loss deductions for timber destroyed by fire, storms or insects, limited to adjusted basis.

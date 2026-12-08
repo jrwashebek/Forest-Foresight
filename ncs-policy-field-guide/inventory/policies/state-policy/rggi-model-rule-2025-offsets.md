@@ -1,6 +1,8 @@
 # RGGI 2025 model rule / offsets ended
 **Regional Greenhouse Gas Initiative: Third Program Review and 2025 Updated Model Rule (offset provisions eliminated)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Reforestation, Improved forest management |
 | Lands | Private, State |
 
-**Status (as of Dec 6, 2026):** RGGI states finished the Third Program Review in July 2025 with an updated Model Rule that tightens caps from 2027 and drops the offset provisions, including the forest and afforestation categories. States are adopting it, e.g., NY DEC/NYSERDA finalized regulations in Aug 2026.
+**Status (as of December 8, 2026):** RGGI states finished the Third Program Review in July 2025 with an updated Model Rule that tightens caps from 2027 and drops the offset provisions, including the forest and afforestation categories. States are adopting it, e.g., NY DEC/NYSERDA finalized regulations in Aug 2026.
 
 ## What it is
 RGGI is the Northeast/Mid-Atlantic power-sector cap-and-invest program. Its offset categories had included US forest projects (reforestation, improved forest management, avoided conversion), but very few offsets were ever issued. The 2025 Updated Model Rule tightens the cap trajectory, expands the cost containment reserve and removes offsets.

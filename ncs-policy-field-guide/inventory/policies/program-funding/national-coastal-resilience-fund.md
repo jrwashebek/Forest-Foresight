@@ -1,6 +1,8 @@
 # National Coastal Resilience Fund
 **National Coastal Resilience Fund (NFWF with NOAA, DoD REPI and private partners)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Active: NFWF announced a 2025 slate in Nov 2025 and issued a 2026 RFP in Feb 2026, but the IIJA-supplied portion is ending and the FY2027 request proposes terminating NOAA coastal resilience grants.
+**Status (as of December 8, 2026):** Active: NFWF announced a 2025 slate in Nov 2025 and issued a 2026 RFP in Feb 2026, but the IIJA-supplied portion is ending and the FY2027 request proposes terminating NOAA coastal resilience grants.
 
 ## What it is
 NCRF pays for planning, design and construction of natural and nature-based coastal infrastructure such as marsh restoration, living shorelines and dune and barrier island rebuilding. The 2024 round awarded $139M across 94 projects, of which $92.5M came from the IIJA.

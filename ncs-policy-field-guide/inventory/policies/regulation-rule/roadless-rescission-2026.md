@@ -1,6 +1,8 @@
 # Roadless Rule rescission (2026)
 **Special Areas; Roadless Area Conservation proposed rule to rescind the 2001 Roadless Rule, with Draft EIS**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Mature & old-growth carbon, Fire & fuels, Wood products & biomass |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Proposed rule published Aug 20, 2026 (91 FR 53827, FR doc 2026-16965) with DEIS; comment period ran to Oct 6, 2026 (an extension was reported); final rule not yet issued as of Dec 6, 2026.
+**Status (as of December 8, 2026):** Proposed rule published Aug 20, 2026 (91 FR 53827, FR doc 2026-16965) with DEIS; comment period ran to Oct 6, 2026 (an extension was reported); final rule not yet issued as of Dec 6, 2026.
 
 ## What it is
 Would rescind the 2001 Roadless Rule nationwide (including Alaska's Tongass and Chugach), returning management of ~44.7M acres of inventoried roadless areas to individual forest plans, while keeping Idaho and Colorado state rules. USDA frames it as enabling wildfire risk reduction and timber production.

@@ -1,6 +1,8 @@
 # ACR wetland methodologies
 **ACR wetland restoration methodologies: Restoration of Degraded Deltaic Wetlands of the Mississippi Delta and Restoration of California Deltaic and Coastal Wetlands**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Wetlands, peatlands & coastal carbon |
 | Lands | Private, State |
 
-**Status (as of Dec 6, 2026):** Both methodologies remain approved on ACR (Mississippi Delta v2.0; California Deltaic and Coastal Wetlands v1.1, updated 2023); status of 2025-26 revisions or new issuances was not verified.
+**Status (as of December 8, 2026):** Both methodologies remain approved on ACR (Mississippi Delta v2.0; California Deltaic and Coastal Wetlands v1.1, updated 2023); status of 2025-26 revisions or new issuances was not verified.
 
 ## What it is
 ACR approved the first US wetland restoration offset method for the Mississippi Delta in 2012, crediting restoration of degraded deltaic wetlands (including treated-effluent assimilation wetlands). A California method credits restoring Sacramento-San Joaquin Delta and coastal wetlands, including converting subsiding farmland to managed wetlands and rice.

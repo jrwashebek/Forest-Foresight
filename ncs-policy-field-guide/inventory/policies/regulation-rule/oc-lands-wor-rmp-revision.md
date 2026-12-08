@@ -1,6 +1,8 @@
 # O&C lands / W. Oregon RMP revision
 **Oregon and California Revested Lands Sustained Yield Management Act of 1937 (O&C Act) and BLM Western Oregon Resource Management Plan Revision (2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Mature & old-growth carbon, Wood products & biomass, Planning & environmental review |
 | Lands | Other federal |
 
-**Status (as of Dec 6, 2026):** BLM published a notice of intent to revise the 2016 western Oregon RMPs (FR doc 2026-03290, Feb 19, 2026; scoping closed Mar 23, 2026); the draft RMP/EIS was not confirmed as released by Dec 2026. Separately, the FY2026 Interior appropriations act raised the counties' share of O&C timber receipts from 50% to 75%.
+**Status (as of December 8, 2026):** BLM published a notice of intent to revise the 2016 western Oregon RMPs (FR doc 2026-03290, Feb 19, 2026; scoping closed Mar 23, 2026); the draft RMP/EIS was not confirmed as released by Dec 2026. Separately, the FY2026 Interior appropriations act raised the counties' share of O&C timber receipts from 50% to 75%.
 
 ## What it is
 The 1937 O&C Act directs BLM to manage about 2.4-2.5 million acres of revested railroad lands in western Oregon for sustained-yield timber production, with receipts shared with 18 counties. In February 2026 BLM began revising its 2016 western Oregon plans, which had taken these lands out of the Northwest Forest Plan. The stated goal is a sustained yield of roughly 1 billion board feet a year, about four times the current level.

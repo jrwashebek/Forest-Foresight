@@ -1,6 +1,8 @@
 # Wood innovation / Timber Innovation
 **Wood innovation authorities: Wood Innovation Grant Program and Community Wood Energy and Wood Innovation Program (2018 farm bill §§8643-8644; tall wood building research §8642), plus IRA §23002(a)(5)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Wood products & biomass, Fire & fuels, Workforce & capacity |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Authorities run through FY2026 under the farm bill extension; $100M in IRA wood innovation funds was not rescinded by OBBBA; the FY2027 request zeroes S&PF and R&D, which fund these programs.
+**Status (as of December 8, 2026):** Authorities run through FY2026 under the farm bill extension; $100M in IRA wood innovation funds was not rescinded by OBBBA; the FY2027 request zeroes S&PF and R&D, which fund these programs.
 
 ## What it is
 These authorities fund grants to expand markets for wood from forest restoration: mass timber and tall wood buildings, thermal wood energy, and new processing facilities. They build on Timber Innovation Act ideas enacted in the 2018 farm bill. The Forest Products Laboratory leads related research.

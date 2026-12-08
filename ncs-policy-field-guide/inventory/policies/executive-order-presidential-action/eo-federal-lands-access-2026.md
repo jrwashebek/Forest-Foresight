@@ -1,6 +1,8 @@
 # EO on federal lands access (2026)
 **Executive Order, Removing Unnecessary and Counterproductive Restrictions on Access to Federal Lands (May 29, 2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Avoided conversion & land protection |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Signed May 29, 2026, revoking EOs 11644 and 11989 on off-road vehicles; USFS published a Notice of Intent to revise travel management rules (36 CFR 212) with an EIS on Aug 24, 2026.
+**Status (as of December 8, 2026):** Signed May 29, 2026, revoking EOs 11644 and 11989 on off-road vehicles; USFS published a Notice of Intent to revise travel management rules (36 CFR 212) with an EIS on Aug 24, 2026.
 
 ## What it is
 Revokes the 1972 and 1977 executive orders that required agencies to designate and restrict off-road vehicle use to minimize resource damage, and directs agencies to rescind or revise implementing regulations. The White House paired it with the Roadless Rule rescission as access-expansion policy.

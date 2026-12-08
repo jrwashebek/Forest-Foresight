@@ -1,6 +1,8 @@
 # BLM forestry & woodlands
 **BLM Forestry and Woodlands Management (Public Domain Forest Management and Oregon & California Grant Lands)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Fire & fuels, Wood products & biomass, Mature & old-growth carbon |
 | Lands | Other federal |
 
-**Status (as of Dec 6, 2026):** Active; directed by EO 14225 (Mar 2025) to expand timber output alongside USFS; BLM GNA volumes remain small (typically 3-5 MMBF/yr, max ~11 MMBF); detailed FY2026 funding and 2025 staffing cuts (~820 of ~10,000 BLM staff departed) affect delivery.
+**Status (as of December 8, 2026):** Active; directed by EO 14225 (Mar 2025) to expand timber output alongside USFS; BLM GNA volumes remain small (typically 3-5 MMBF/yr, max ~11 MMBF); detailed FY2026 funding and 2025 staffing cuts (~820 of ~10,000 BLM staff departed) affect delivery.
 
 ## What it is
 BLM manages roughly 58 million acres of forests and woodlands, including the 2.4M-acre Oregon & California (O&C) lands managed for timber under the 1937 O&C Act and extensive pinyon-juniper woodlands. Programs fund timber sales, forest health, woodland restoration and biomass use.

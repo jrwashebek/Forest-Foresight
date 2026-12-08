@@ -1,6 +1,8 @@
 # CFLRP (Forest Landscape Restoration Act)
 **Forest Landscape Restoration Act (Title IV of the Omnibus Public Land Management Act of 2009, P.L. 111-11, 16 U.S.C. 7301-7304), creating the Collaborative Forest Landscape Restoration Program**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Workforce & capacity, Planning & environmental review |
 | Lands | National Forest System, All lands |
 
-**Status (as of Dec 6, 2026):** The authorization of appropriations ($80M/yr through FY2023, per the 2018 farm bill) has been carried forward only through one-year farm bill extensions to FY2026; reauthorization bills introduced May 2025 have not been enacted, and the FY2027 request zeroes CFLRP.
+**Status (as of December 8, 2026):** The authorization of appropriations ($80M/yr through FY2023, per the 2018 farm bill) has been carried forward only through one-year farm bill extensions to FY2026; reauthorization bills introduced May 2025 have not been enacted, and the FY2027 request zeroes CFLRP.
 
 ## What it is
 CFLRP funds collaborative, science-based ecosystem restoration of priority national forest landscapes of at least 50,000 acres for up to 10 years. Federal funds pay up to 50% of implementation costs, with multiparty monitoring. The 2018 farm bill reauthorized it and doubled the authorization to $80 million a year.

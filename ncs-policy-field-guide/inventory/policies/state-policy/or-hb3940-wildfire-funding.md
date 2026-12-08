@@ -1,6 +1,8 @@
 # Oregon HB 3940 wildfire funding
 **Oregon House Bill 3940 (2025): Large Wildfire Fund and dedicated wildfire funding package**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Workforce & capacity, Urban & community forests |
 | Lands | State, Private, All lands |
 
-**Status (as of Dec 6, 2026):** Signed by Gov. Tina Kotek July 24, 2025; it creates an ODF Large Wildfire Fund paid for by interest on the Rainy Day Fund and a new tax on oral nicotine products. The Governor said much of the package is one-time money.
+**Status (as of December 8, 2026):** Signed by Gov. Tina Kotek July 24, 2025; it creates an ODF Large Wildfire Fund paid for by interest on the Rainy Day Fund and a new tax on oral nicotine products. The Governor said much of the package is one-time money.
 
 ## What it is
 HB 3940 creates a dedicated State Forestry Department Large Wildfire Fund so suppression money is available during catastrophic fires, rather than through ad hoc borrowing. It also funds mitigation and prevention. With HB 5006 and the ODF and Fire Marshal budget bills, the package provides $150M over the biennium for wildfire response and $117M in new dedicated money for community prevention and resilience.

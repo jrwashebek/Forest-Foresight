@@ -1,6 +1,8 @@
 # Wildfire Crisis Strategy landscapes
 **Confronting the Wildfire Crisis: 10-year strategy and 21 priority landscape investments**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Mature & old-growth carbon, Planning & environmental review, Improved forest management |
 | Lands | National Forest System, All lands |
 
-**Status (as of Dec 6, 2026):** Never formally rescinded, but effectively superseded in emphasis by the May 2025 National Active Forest Management Strategy (EO 14225 timber/active-management framing); E&E News reported in 2026 that the Forest Service is steering away from the 10-year strategy; USFS treated ~3.3M acres in FY2026 vs 4.29M in FY2025, prescribed fire fell by about half after an Apr 8, 2026 Interior full-suppression directive, and IIJA advance appropriations ended with FY2026.
+**Status (as of December 8, 2026):** Never formally rescinded, but effectively superseded in emphasis by the May 2025 National Active Forest Management Strategy (EO 14225 timber/active-management framing); E&E News reported in 2026 that the Forest Service is steering away from the 10-year strategy; USFS treated ~3.3M acres in FY2026 vs 4.29M in FY2025, prescribed fire fell by about half after an Apr 8, 2026 Interior full-suppression directive, and IIJA advance appropriations ended with FY2026.
 
 ## What it is
 Launched January 2022, the strategy aimed to treat up to 20M additional acres of NFS land and 30M acres of other lands over 10 years in high-risk firesheds. With IIJA ($3B+ for fuels) and IRA money, USFS invested in 21 priority landscapes across the West and a Collaborative Wildfire Risk Reduction Program.

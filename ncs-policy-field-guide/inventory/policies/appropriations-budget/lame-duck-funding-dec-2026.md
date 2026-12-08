@@ -1,6 +1,8 @@
 # Dec 11, 2026 funding deadline
 **Year-end FY2027 funding package / further continuing resolution (vehicle: H.R. 2913)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Planning & environmental review, Workforce & capacity |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** On Dec 3, 2026, Majority Leader Thune filed cloture on the motion to proceed to H.R. 2913 (House-passed Ukraine Support Act, Cal. #462) as the legislative vehicle for a CR; the 60-vote cloture vote is set for 5:30 p.m. Monday Dec 7, and as of Dec 6 the substitute text had not been released (Thune said it must come out over the weekend).
+**Status (as of December 8, 2026):** On Dec 3, 2026, Majority Leader Thune filed cloture on the motion to proceed to H.R. 2913 (House-passed Ukraine Support Act, Cal. #462) as the legislative vehicle for a CR; the 60-vote cloture vote is set for 5:30 p.m. Monday Dec 7, and as of Dec 6 the substitute text had not been released (Thune said it must come out over the weekend).
 
 ## What it is
 Current funding expires Dec 11, 2026, so the outgoing Republican-led 119th Congress must pass another stopgap or omnibus before Democrats take control on Jan 3, 2027. Riders under discussion include a farm bill extension, a delay of OBBBA SNAP cost-shifts and Iran war-powers limits; Boozman has floated carrying a final farm bill on the vehicle.

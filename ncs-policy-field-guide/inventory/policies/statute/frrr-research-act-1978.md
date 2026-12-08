@@ -1,6 +1,8 @@
 # Forest Research Act / FIA mandate
 **Forest and Rangeland Renewable Resources Research Act of 1978 (P.L. 95-307, 16 U.S.C. 1641-1648), incl. FIA amendments of 1998 (AREERA §253) and 2014 (Agricultural Act of 2014 §8301)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Improved forest management, Carbon markets & finance, Grasslands & rangelands |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** In force as of Dec 6, 2026; the FIA mandate stands, but the FY2027 request zeroes Forest Service R&D (which funds FIA), and the research consolidation in the USDA reorganization was stayed Oct 14, 2026.
+**Status (as of December 8, 2026):** In force as of Dec 6, 2026; the FIA mandate stands, but the FY2027 request zeroes Forest Service R&D (which funds FIA), and the research consolidation in the USDA reorganization was stayed Oct 14, 2026.
 
 ## What it is
 This Act is the statutory charter for Forest Service research. Section 3(e) (16 U.S.C. 1642(e)) directs a comprehensive, continuing Forest Inventory and Analysis (FIA) program across all US forest ownerships. A 1998 amendment converted FIA from periodic to annual inventories with a 5-year strategic plan. The 2014 farm bill required a revised strategic plan with expanded data.

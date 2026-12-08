@@ -1,6 +1,8 @@
 # USFS directives rule (proposed)
 **Forest Service Directive System proposed rule (modernization of the Forest Service Manual and Handbook system)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Proposed July 1, 2026 (FR doc 2026-13281); comments closed July 31, 2026; USFS said in Sept 2026 a final rule was planned for fall 2026 — final publication not verified as of Dec 6, 2026.
+**Status (as of December 8, 2026):** Proposed July 1, 2026 (FR doc 2026-13281); comments closed July 31, 2026; USFS said in Sept 2026 a final rule was planned for fall 2026 — final publication not verified as of Dec 6, 2026.
 
 ## What it is
 Would make the Forest Service Manual the sole mandatory internal direction (waivable when documented), make Handbooks advisory, and exempt handbook changes and directive rescissions from public notice-and-comment. Tied to EO 14219 deregulation.

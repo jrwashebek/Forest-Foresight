@@ -1,6 +1,8 @@
 # NOAA CZM, NERRS & Sea Grant
 **NOAA National Ocean Service coastal programs: Coastal Zone Management Act grants, National Estuarine Research Reserve System, and National Sea Grant College Program (FY2026 enacted / FY2027 request)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Measurement & inventory, Planning & environmental review |
 | Lands | State, All lands |
 
-**Status (as of Dec 6, 2026):** FY2026 final appropriations (Jan 2026) kept CZM grants and Sea Grant at level funding and increased NERRS, but rescinded unobligated IIJA year-5 NOAA resilience funds; the FY2027 request terminates CZM, coastal resilience and NERRS grants and Sea Grant, while the House committee bill (H.Rept. 119-652) keeps them.
+**Status (as of December 8, 2026):** FY2026 final appropriations (Jan 2026) kept CZM grants and Sea Grant at level funding and increased NERRS, but rescinded unobligated IIJA year-5 NOAA resilience funds; the FY2027 request terminates CZM, coastal resilience and NERRS grants and Sea Grant, while the House committee bill (H.Rept. 119-652) keeps them.
 
 ## What it is
 The Coastal Zone Management Act (1972) funds 34 state and territorial coastal programs and created the 30-reserve NERRS network, which hosts much of the long-term US tidal marsh carbon monitoring. Sea Grant funds university coastal research and extension. These programs are the federal backbone for state blue carbon planning.

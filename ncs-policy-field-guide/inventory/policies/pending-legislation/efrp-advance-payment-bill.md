@@ -1,6 +1,8 @@
 # EFRP advance payment bill
 **Legislation to provide advance (upfront) Emergency Forest Restoration Program payments to forest landowners**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Private & family forests |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** Reported in 2026 commentary as a bill to put disaster recovery cash in forest landowners' hands before restoration work begins; Bloomberg Government reported that a bill boosting upfront farm disaster relief was headed to the President's desk. Whether it covers EFRP, and its final status, are unverified.
+**Status (as of December 8, 2026):** Reported in 2026 commentary as a bill to put disaster recovery cash in forest landowners' hands before restoration work begins; Bloomberg Government reported that a bill boosting upfront farm disaster relief was headed to the President's desk. Whether it covers EFRP, and its final status, are unverified.
 
 ## What it is
 It would let USDA pay part of Emergency Forest Restoration Program (and possibly ECP) cost-share before restoration work starts, so cash-strapped landowners can replant after disasters.

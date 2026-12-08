@@ -1,6 +1,8 @@
 # House farm bill (H.R. 7567)
 **Farm, Food, and National Security Act of 2026 (H.R. 7567, 119th Congress)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Planning & environmental review, Improved forest management, Mature & old-growth carbon, Avoided conversion & land protection, Agricultural soils & practices, Grasslands & rangelands, Wetlands, peatlands & coastal carbon, Private & family forests |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Passed the House 224-200 on Apr 30, 2026 (reported Apr 21, H.Rept. 119-620); Senate has not acted on it and conference-style talks with Senate Ag were ongoing as of early Dec 2026.
+**Status (as of December 8, 2026):** Passed the House 224-200 on Apr 30, 2026 (reported Apr 21, H.Rept. 119-620); Senate has not acted on it and conference-style talks with Senate Ag were ongoing as of early Dec 2026.
 
 ## What it is
 Chairman G.T. Thompson's farm bill would reauthorize USDA programs through FY2031. Its Forestry title authorizes about $4.2 billion over FY2027-2031 (CBO) and carries several Fix Our Forests provisions plus a giant sequoia protection subtitle that the Senate bill lacks.

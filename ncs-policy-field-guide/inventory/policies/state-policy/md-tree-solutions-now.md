@@ -1,6 +1,8 @@
 # Maryland 5 Million Trees
 **Maryland Tree Solutions Now Act of 2021 (5 Million Trees Initiative)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Urban & community forests |
 | Lands | State, Private |
 
-**Status (as of Dec 6, 2026):** Active; the program passed 1.5 million trees planted in Dec 2025 and in March 2026 DNR invited residents to help reach 5 million trees by 2031.
+**Status (as of December 8, 2026):** Active; the program passed 1.5 million trees planted in Dec 2025 and in March 2026 DNR invited residents to help reach 5 million trees by 2031.
 
 ## What it is
 The law sets a goal of planting and maintaining 5 million native trees by 2031, including 500,000 in underserved urban areas, through grants, partners and state agencies.
