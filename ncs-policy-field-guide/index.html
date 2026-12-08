@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NCS Policy Field Guide</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work tool for learning: a policy professional's field guide, dense but calm
+   IDEA a forester's stand map: every policy is a tree plotted by kind (rows) and NCS pathway (columns)
+   PICTURE the landscape matrix, one dot per policy coloured by effect on forest carbon
+   COLOUR forest green field, white ground, fire orange for what hinders, amber for mixed
+   TYPE Public Sans (the US government's own typeface), weights for hierarchy
+   LAYOUT green band with finding + figures + tabs; view below at full width; stacks under 600px */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0f1a15);--ink:light-dark(#14211b,#e6eee9);--mut:light-dark(#55665d,#9fb2a7);--line:light-dark(#dbe4de,#26352d);--panel:light-dark(#f3f7f4,#16241d);--band:light-dark(#1f4d3a,#132e23);--bandink:#f2f7f3;--sup:light-dark(#2e7d4f,#5cc489);--mix:light-dark(#c98a12,#e5b341);--hin:light-dark(#d2462b,#ff7a5c);--neu:light-dark(#6b7f8e,#9db0be);--acc:light-dark(#e8541c,#ff8a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+button,select,input{font:inherit;color:inherit}
+.band{padding:clamp(20px,3vw,40px) max(4vw,16px)}
+.top{background:var(--band);color:var(--bandink);padding-bottom:0}
+.top h1{font-size:clamp(28px,4vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 8px;max-width:22em;text-wrap:balance;font-weight:800}
+.top p{margin:0;max-width:62em;color:#cfe0d6}
+.seg{display:inline-flex;flex-wrap:wrap;margin-top:18px;border:1px solid #6f9a84;border-radius:10px;overflow:hidden}
+.seg button{background:transparent;border:0;color:#dcebe2;padding:10px 16px;min-height:44px;cursor:pointer;font-weight:600}
+.seg button[aria-pressed=true]{background:#f2f7f3;color:#14211b}
+.figs{display:grid;grid-template-columns:repeat(auto-fit,minmax(9.5em,1fr));gap:12px 24px;margin:22px 0 18px;max-width:1240px}
+.fg b{display:block;font-size:clamp(26px,3vw,34px);font-weight:800;line-height:1;font-variant-numeric:tabular-nums}
+.fg span{font-size:13px;color:#cfe0d6}
+nav{display:flex;flex-wrap:wrap;gap:4px}
+nav a{padding:10px 16px;border-radius:8px 8px 0 0;text-decoration:none;font-weight:600;color:#dcebe2;min-height:44px}
+nav a[aria-current=page]{background:var(--bg);color:var(--ink)}
+main{max-width:1320px;margin:0 auto}
+.view{display:none}.view.on{display:block}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:14px}
+.bar input[type=search]{flex:1 1 220px;padding:10px 12px;border:1px solid var(--line);border-radius:8px;background:var(--bg);font-size:16px}
+.bar select{padding:10px;border:1px solid var(--line);border-radius:8px;background:var(--bg);min-height:44px;max-width:100%}
+.chip{display:inline-flex;align-items:center;gap:6px;padding:8px 12px;border:1px solid var(--line);border-radius:999px;background:var(--bg);cursor:pointer;min-height:40px;font-size:14px}
+.chip[aria-pressed=false]{opacity:.45}
+.dot{display:inline-block;width:11px;height:11px;border-radius:50%;flex:none}
+.e-Supports{background:var(--sup)}.e-Mixed{background:var(--mix)}.e-Hinders{background:var(--hin)}.e-Neutral{background:var(--neu)}
+.muted{color:var(--mut);font-size:14px}
+.scroll{overflow-x:auto}
+.mx{border-collapse:separate;border-spacing:0;font-size:13px;min-width:1100px;width:100%}
+.mx th{font-weight:600;text-align:left;vertical-align:bottom;padding:6px;border-bottom:1px solid var(--line)}
+.mx thead th{height:118px;white-space:nowrap;padding:0}
+.mx thead th div{transform:rotate(-40deg);transform-origin:left bottom;width:24px;margin-left:18px;font-size:12px}
+.mx tbody th{vertical-align:top;width:180px;font-size:13px;position:sticky;left:0;background:var(--bg);z-index:1}
+.mx td{border-bottom:1px solid var(--line);border-left:1px solid var(--line);padding:5px;vertical-align:top;cursor:pointer}
+.mx td:hover{background:var(--panel)}
+.mx td .d{display:flex;flex-wrap:wrap;gap:3px}
+.mx td .dot{width:10px;height:10px}
+.mx .n{font-variant-numeric:tabular-nums;color:var(--mut);text-align:right}
+.tip{position:fixed;z-index:30;pointer-events:none;background:var(--ink);color:var(--bg);font-size:13px;padding:6px 9px;border-radius:6px;max-width:280px;display:none}
+.grid2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.list{border-top:1px solid var(--line)}
+.row{display:grid;grid-template-columns:14px minmax(0,1fr) auto;gap:10px;align-items:start;padding:11px 4px;border-bottom:1px solid var(--line);cursor:pointer}
+.row:hover,.row:focus-visible{background:var(--panel);outline:none}
+.row .dot{margin-top:6px}
+.row h3{margin:0;font-size:16px;font-weight:700;line-height:1.3}
+.row p{margin:2px 0 0;font-size:14px;color:var(--mut)}
+.pips{white-space:nowrap;font-size:12px;color:var(--mut);text-align:right}
+.pips i{display:inline-block;width:7px;height:7px;border-radius:1px;background:var(--line);margin-left:2px}
+.pips i.f{background:var(--band)}
+:root[data-theme=dark] .pips i.f{background:#7fc59c}
+.tag{display:inline-block;font-size:12px;padding:1px 7px;border-radius:4px;background:var(--panel);border:1px solid var(--line);margin:2px 4px 0 0;white-space:nowrap}
+.st{font-weight:600}
+.ov{position:fixed;inset:0;background:rgb(0 0 0 / .35);z-index:20;display:none}
+.dr{position:fixed;top:0;right:0;bottom:0;width:min(640px,100%);background:var(--bg);z-index:21;overflow-y:auto;padding:22px max(3vw,18px) 40px;box-shadow:-6px 0 24px rgb(0 0 0 / .18);display:none}
+.dr.on,.ov.on{display:block}
+.dr h2{font-size:28px;line-height:1.1;margin:6px 0 4px;letter-spacing:-.01em}
+.dr h4{margin:18px 0 4px;font-size:14px;color:var(--mut);font-weight:600}
+.dr p,.dr li{font-size:15.5px}
+.dr ul{padding-left:20px;margin:4px 0}
+.x{float:right;border:1px solid var(--line);background:var(--bg);border-radius:8px;width:44px;height:44px;cursor:pointer;font-size:20px}
+.meta{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 14px;font-size:14px;margin-top:12px;padding:12px;background:var(--panel);border-radius:8px}
+.meta dt{color:var(--mut)}.meta dd{margin:0}
+.rel{cursor:pointer;border:1px solid var(--line);background:var(--bg);border-radius:6px;padding:5px 9px;margin:3px 4px 0 0;font-size:13px}
+.tl{position:relative;min-height:380px}
+.tl svg{position:absolute;inset:0;width:100%;height:100%}
+.tl svg text{font-size:12px;fill:var(--mut);paint-order:stroke;stroke:var(--bg);stroke-width:4px}
+.watch{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.col h3{margin:0 0 4px;font-size:18px}
+.col .row{grid-template-columns:14px minmax(0,1fr)}
+.card{max-width:760px;margin:0 auto;border:1px solid var(--line);border-radius:14px;padding:clamp(20px,4vw,36px);background:var(--panel);min-height:340px}
+.card h2{font-size:clamp(26px,3.4vw,38px);line-height:1.08;margin:6px 0 10px;letter-spacing:-.02em}
+.card .q{font-size:19px;font-weight:600;margin:14px 0}
+.opts{display:grid;gap:8px}
+.opt{text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--bg);cursor:pointer;min-height:48px}
+.opt.ok{border-color:var(--sup);box-shadow:inset 4px 0 0 var(--sup)}
+.opt.no{border-color:var(--hin);box-shadow:inset 4px 0 0 var(--hin)}
+.btn{padding:11px 18px;border-radius:10px;border:1px solid var(--band);background:var(--band);color:#fff;font-weight:600;cursor:pointer;min-height:44px}
+.btn.g{background:var(--bg);color:var(--ink);border-color:var(--line)}
+.btns{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.prog{height:10px;background:var(--line);border-radius:5px;overflow:hidden;margin:6px 0 4px}
+.prog b{display:block;height:100%;background:var(--sup);transition:width .3s}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.load{padding:40px max(4vw,16px);color:var(--mut)}
+@media(prefers-reduced-motion:reduce){.prog b{transition:none}}
+@media(max-width:760px){.grid2{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){nav a{padding:9px 11px;font-size:14px}.mx tbody th{width:130px}}
+</style>
+</head>
+<body>
+<header class="band top">
+  <h1 id="finding">Natural climate solutions are being shaped by timber, grazing, budgets and process rules, not climate law</h1>
+  <p id="sub">A field guide to current US policies that touch natural climate solutions in forests, farms, grasslands, wetlands and coasts. Switch between all policy, the Forest Service stratum (FS-specific, shared, or cross-cutting laws that bind it) and everything else. Status as of December 8, 2026.</p>
+  <div class="seg" id="strat" role="group" aria-label="Stratum"><button type="button" data-s="all" aria-pressed="true">All NCS policy</button><button type="button" data-s="fs" aria-pressed="false">Forest Service</button><button type="button" data-s="non" aria-pressed="false">Non-FS</button></div>
+  <div class="figs" id="figs"></div>
+  <nav id="nav">
+    <a href="#landscape">Landscape</a><a href="#explore">Explore</a><a href="#timeline">2025–26 timeline</a><a href="#watch">2027 watch list</a><a href="#learn">Learn</a>
+  </nav>
+</header>
+<main>
+  <div class="load" id="load">Loading the inventory…</div>
+
+  <section class="view band" id="landscape">
+    <div class="bar"><div class="bar" id="effbar" style="margin:0"></div><select id="rowsBy" aria-label="Rows"><option value="type">Rows: policy type</option><option value="fs">Rows: Forest Service connection</option><option value="eco">Rows: ecosystem</option></select></div>
+    <p class="muted" style="margin:0 0 10px">Each dot is a policy, placed by the row grouping you pick and by the NCS pathway it touches (a policy can touch several). Click a dot to read it, or a cell to list everything in it.</p>
+    <div class="scroll"><table class="mx" id="mx"></table></div>
+  </section>
+
+  <section class="view band" id="explore">
+    <div class="bar">
+      <input type="search" id="q" placeholder="Search names, provisions, agencies…" aria-label="Search policies">
+      <select id="fType" aria-label="Type"></select>
+      <select id="fFs" aria-label="Forest Service connection"></select>
+      <select id="fEco" aria-label="Ecosystem"></select>
+      <select id="fPath" aria-label="Pathway"></select>
+      <select id="fStat" aria-label="Status"></select>
+      <select id="fJur" aria-label="Jurisdiction"><option value="">All jurisdictions</option><option>Federal</option><option>State</option><option>Tribal</option><option>International</option></select>
+      <select id="fSal" aria-label="Salience"><option value="1">Any salience</option><option value="4">Salience 4–5</option><option value="5">Know cold (5)</option></select>
+      <select id="fSort" aria-label="Sort"><option value="sal">Sort: salience</option><option value="date">Sort: latest action</option><option value="name">Sort: name</option></select>
+      <button class="chip" id="reset" type="button">Reset</button>
+    </div>
+    <p class="muted" id="count" style="margin:0 0 8px"></p>
+    <div class="list" id="list"></div>
+  </section>
+
+  <section class="view band" id="timeline">
+    <h2 style="margin:0 0 4px;font-size:24px" id="tlh"></h2>
+    <p class="muted" style="margin:0 0 10px">Latest action on each policy, by month, January 2025 to December 2026. Dots are coloured by effect on forest NCS. Click a month to list its actions.</p>
+    <div class="tl" id="tl"><svg id="tls" role="img" aria-label="Policy actions by month"></svg></div>
+    <div class="list" id="tlList" style="margin-top:16px"></div>
+  </section>
+
+  <section class="view band" id="watch">
+    <h2 style="margin:0 0 4px;font-size:24px">Decisions that land in 2027</h2>
+    <p class="muted" style="margin:0 0 16px">Salience 4–5 policies that are pending, proposed, lapsing or in court, with what to watch.</p>
+    <div class="watch" id="wcols"></div>
+  </section>
+
+  <section class="view band" id="learn">
+    <div class="bar">
+      <select id="deck" aria-label="Deck"><option value="core">Know cold (salience 5)</option><option value="four">Salience 4–5</option><option value="all">All policies</option></select>
+      <select id="mode" aria-label="Mode"><option value="cards">Flashcards</option><option value="quiz">Quiz</option></select>
+      <button class="chip" id="clear" type="button">Clear progress</button>
+    </div>
+    <div style="max-width:760px;margin:0 auto 10px"><div class="prog"><b id="pbar" style="width:0"></b></div><span class="muted" id="ptext"></span></div>
+    <div class="card" id="card"></div>
+  </section>
+</main>
+<div class="ov" id="ov"></div>
+<aside class="dr" id="dr" aria-label="Policy detail" tabindex="-1"></aside>
+<div class="tip" id="tip"></div>
+<script>
+{
+const $=s=>document.querySelector(s);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const okUrl=u=>/^https?:\/\//.test(String(u||''));
+const TYPES=["Statute","Pending legislation","Appropriations & budget","Executive order & presidential action","Regulation & rule","Agency directive, strategy & plan","Program & funding","Partnership & authority instrument","Court case & litigation","State policy","Tribal policy","International & market standard"];
+const PATHS=["Reforestation","Fire & fuels","Mature & old-growth carbon","Avoided conversion & land protection","Improved forest management","Wood products & biomass","Carbon markets & finance","Measurement & inventory","Planning & environmental review","Workforce & capacity","Tribal & co-stewardship","Urban & community forests","Private & family forests","Agricultural soils & practices","Grasslands & rangelands","Wetlands, peatlands & coastal carbon"];
+const FSN=["FS-specific","FS among several agencies","Cross-cutting law that binds FS","Indirect FS effect","No FS nexus"];
+const FSSET=new Set(FSN.slice(0,3));
+const ECO=["Forests","Agricultural lands","Grasslands & rangelands","Wetlands & peatlands","Coastal & marine","Urban","All / cross-cutting"];
+let strat='all',rowsBy='type';
+const base=()=>D.filter(r=>strat==='all'||(strat==='fs'?FSSET.has(r.fs_nexus):!FSSET.has(r.fs_nexus)));
+const STATS=["In force","Active program","Proposed","Pending in Congress","Enacted, partly rescinded","Rescinded or withdrawn","Expired or lapsing","Enjoined or stayed","Terminated or unfunded"];
+const EFF=["Supports","Mixed","Hinders","Neutral/enabling"];
+const ek=e=>'e-'+String(e).split('/')[0];
+let D=[],BY={},effOn=new Set(EFF);
+const store={get(k,d){try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const jur=r=>r.jurisdiction.startsWith('State')||r.jurisdiction==='Multi-state'?'State':r.jurisdiction;
+const pips=n=>'<i class="f"></i>'.repeat(n)+'<i></i>'.repeat(5-n);
+const rowH=r=>`<div class="row" tabindex="0" data-id="${esc(r.id)}"><span class="dot ${ek(r.ncs_effect)}" title="${esc(r.ncs_effect)}"></span><div><h3>${esc(r.short_name)}</h3><p><span class="st">${esc(r.status)}</span> · ${esc(r.type)} · ${esc(r.fs_nexus)}</p></div><div class="pips" title="Salience ${r.salience} of 5">${pips(r.salience)}<br>${esc(r.latest_action_date)}</div></div>`;
+
+function figs(){
+  const B=base();const c=e=>B.filter(r=>r.ncs_effect===e).length;
+  const pend=B.filter(r=>["Pending in Congress","Proposed","Enjoined or stayed","Expired or lapsing"].includes(r.status)).length;
+  const resc=B.filter(r=>["Rescinded or withdrawn","Terminated or unfunded","Enacted, partly rescinded"].includes(r.status)).length;
+  $('#figs').innerHTML=[[B.length,strat==='all'?'policies in the inventory':strat==='fs'?'bind or involve the Forest Service':'with no direct Forest Service role'],[c('Supports'),'support NCS'],[c('Mixed')+c('Hinders'),'mixed or working against it'],[B.filter(r=>r.salience===5).length,'to know cold'],[pend,'pending, proposed, stayed or lapsing'],[resc,'rescinded, cut or terminated since 2025']].map(([n,l])=>`<div class="fg"><b>${n}</b><span>${l}</span></div>`).join('');
+}
+function effBar(){
+  $('#effbar').innerHTML=EFF.map(e=>`<button type="button" class="chip" aria-pressed="${effOn.has(e)}" data-e="${esc(e)}"><span class="dot ${ek(e)}"></span>${esc(e)} (${base().filter(r=>r.ncs_effect===e).length})</button>`).join('');
+}
+function matrix(){
+  const vis=base().filter(r=>effOn.has(r.ncs_effect));
+  const ROWS=rowsBy==='fs'?FSN:rowsBy==='eco'?ECO:TYPES;const inRow=(r,t)=>rowsBy==='fs'?r.fs_nexus===t:rowsBy==='eco'?r.ecosystems.includes(t):r.type===t;
+  let h='<thead><tr><th></th>'+PATHS.map(p=>`<th><div>${esc(p)}</div></th>`).join('')+'<th class="n" style="padding-left:70px">All</th></tr></thead><tbody>';
+  for(const t of ROWS){
+    const R=vis.filter(r=>inRow(r,t));
+    h+=`<tr><th scope="row">${esc(t)}</th>`+PATHS.map(p=>{const C=R.filter(r=>r.pathways.includes(p)).sort((a,b)=>b.salience-a.salience);return `<td data-t="${esc(t)}" data-rb="${rowsBy}" data-p="${esc(p)}"><div class="d">${C.map(r=>`<span class="dot ${ek(r.ncs_effect)}" data-id="${esc(r.id)}"></span>`).join('')}</div></td>`}).join('')+`<td class="n">${R.length}</td></tr>`;
+  }
+  $('#mx').innerHTML=h+'</tbody>';
+}
+function fill(sel,arr,all){$(sel).innerHTML=`<option value="">${all}</option>`+arr.map(x=>`<option>${esc(x)}</option>`).join('')}
+function filtered(){
+  const q=$('#q').value.trim().toLowerCase(),t=$('#fType').value,fs=$('#fFs').value,eco=$('#fEco').value,p=$('#fPath').value,s=$('#fStat').value,j=$('#fJur').value,m=+$('#fSal').value;
+  let R=base().filter(r=>(!t||r.type===t)&&(!fs||r.fs_nexus===fs)&&(!eco||r.ecosystems.includes(eco))&&(!p||r.pathways.includes(p))&&(!s||r.status===s)&&(!j||jur(r)===j)&&r.salience>=m&&effOn.has(r.ncs_effect)&&(!q||r._txt.includes(q)));
+  const so=$('#fSort').value;
+  R.sort(so==='name'?(a,b)=>a.short_name.localeCompare(b.short_name):so==='date'?(a,b)=>String(b.latest_action_date).localeCompare(String(a.latest_action_date)):(a,b)=>b.salience-a.salience||String(b.latest_action_date).localeCompare(String(a.latest_action_date)));
+  return R;
+}
+function explore(){
+  const R=filtered();
+  $('#count').textContent=`${R.length} of ${base().length} policies`+(strat!=='all'?` in the ${strat==='fs'?'Forest Service':'non-FS'} stratum`:'')+(effOn.size<4?' (some effects hidden on the Landscape tab)':'');
+  $('#list').innerHTML=R.map(rowH).join('')||'<p class="muted" style="padding:16px 4px">Nothing matches. Try Reset.</p>';
+}
+function detail(id){
+  const r=BY[id];if(!r)return;
+  const L=(a)=>a&&a.length?'<ul>'+a.map(x=>`<li>${esc(x)}</li>`).join('')+'</ul>':'';
+  $('#dr').innerHTML=`<button class="x" id="xb" aria-label="Close" type="button">×</button><span class="tag">${esc(r.type)}</span><h2>${esc(r.short_name)}</h2><div class="muted">${esc(r.name)}</div>
+  <dl class="meta"><dt>Status</dt><dd><b>${esc(r.status)}</b>. ${esc(r.status_detail)}</dd><dt>Forest Service</dt><dd><b>${esc(r.fs_nexus)}</b>. ${esc(r.fs_nexus_note)}</dd><dt>Ecosystems</dt><dd>${esc((r.ecosystems||[]).join(', '))}</dd><dt>Effect on NCS</dt><dd><span class="dot ${ek(r.ncs_effect)}"></span> ${esc(r.ncs_effect)}</dd><dt>Salience</dt><dd><span class="pips">${pips(r.salience)}</span> ${r.salience}/5</dd><dt>Lead</dt><dd>${esc(r.lead_agency)} · ${esc(r.jurisdiction)}</dd><dt>Year / latest</dt><dd>${esc(r.year)} / ${esc(r.latest_action_date)}</dd><dt>Confidence</dt><dd>${esc(r.confidence)}</dd></dl>
+  <h4>What it is</h4><p>${esc(r.summary)}</p><h4>Why it matters for NCS and the Forest Service</h4><p>${esc(r.ncs_relevance)}</p>
+  <h4>Key provisions</h4>${L(r.key_provisions)}${r.key_numbers&&r.key_numbers.length?'<h4>Key numbers</h4>'+L(r.key_numbers):''}
+  ${r.recent_developments?`<h4>2025–2026 developments</h4><p>${esc(r.recent_developments)}</p>`:''}<h4>What to watch</h4><p>${esc(r.watch)}</p>
+  <h4>Pathways and lands</h4><div>${r.pathways.map(p=>`<span class="tag">${esc(p)}</span>`).join('')}${r.lands.map(p=>`<span class="tag">${esc(p)}</span>`).join('')}</div>
+  ${r.related_ids.length?'<h4>Related</h4><div>'+r.related_ids.filter(i=>BY[i]).map(i=>`<button class="rel" type="button" data-id="${esc(i)}">${esc(BY[i].short_name)}</button>`).join('')+'</div>':''}
+  <h4>Sources</h4><ul>${r.sources.map(s=>`<li>${okUrl(s.url)?`<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.title||s.url)}</a>`:esc(s.title)} <span class="muted">${esc(s.publisher)}${s.date?', '+esc(s.date):''}</span></li>`).join('')}</ul>`;
+  $('#dr').classList.add('on');$('#ov').classList.add('on');$('#dr').scrollTop=0;$('#dr').focus();
+}
+function closeD(){$('#dr').classList.remove('on');$('#ov').classList.remove('on')}
+// timeline
+let tlSel=null;
+const months=[];for(let y=2025;y<=2026;y++)for(let m=1;m<=12;m++)months.push(`${y}-${String(m).padStart(2,'0')}`);
+const MN=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+function tlData(){const g={};for(const r of base()){const k=String(r.latest_action_date).slice(0,7);if(months.includes(k)&&effOn.has(r.ncs_effect))(g[k]=g[k]||[]).push(r)}for(const k in g)g[k].sort((a,b)=>EFF.indexOf(a.ncs_effect)-EFF.indexOf(b.ncs_effect));return g}
+function drawTL(){
+  const s=$('#tls');const W=s.clientWidth,H=s.clientHeight;if(!W)return;
+  const g=tlData(),tot=Object.values(g).reduce((a,b)=>a+b.length,0);
+  $('#tlh').textContent=`${tot} policies saw their latest action in 2025–26; ${(g['2026-12']||[]).length+(g['2026-11']||[]).length} of them in the last five weeks`;
+  const mL=8,mR=8,mT=14,mB=34,cw=(W-mL-mR)/months.length,max=Math.max(...months.map(k=>(g[k]||[]).length),1);
+  const r=Math.max(2.5,Math.min(cw/2-1.5,(H-mT-mB)/max/2-0.6));
+  let h='';
+  months.forEach((k,i)=>{const x=mL+cw*i+cw/2;(g[k]||[]).forEach((p,j)=>{const y=H-mB-r-j*(2*r+1.2);h+=`<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r.toFixed(1)}" fill="var(--${({Supports:'sup',Mixed:'mix',Hinders:'hin'})[p.ncs_effect]||'neu'})" data-id="${esc(p.id)}" style="cursor:pointer"/>`});
+    const m=+k.slice(5);const show=W>=520?true:m%3===1;
+    h+=`<rect x="${(mL+cw*i).toFixed(1)}" y="${mT}" width="${cw.toFixed(1)}" height="${H-mT-mB}" fill="${tlSel===k?'var(--panel)':'transparent'}" data-m="${k}" style="cursor:pointer"/>`;
+    if(show)h+=`<text x="${x.toFixed(1)}" y="${H-mB+16}" text-anchor="middle">${MN[m-1].slice(0,W<700?1:3)}</text>`;
+    if(m===1)h+=`<text x="${(mL+cw*i).toFixed(1)}" y="${H-4}">${k.slice(0,4)}</text>`;});
+  s.innerHTML=(h.match(/<rect[^>]*\/>/g)||[]).join('')+h.replace(/<rect[^>]*\/>/g,'');
+}
+function tlList(){const g=tlData(),k=tlSel||'2026-12';const R=(g[k]||[]);$('#tlList').innerHTML=`<p class="muted" style="margin:8px 4px">${MN[+k.slice(5)-1]} ${k.slice(0,4)}: ${R.length} ${R.length===1?'policy':'policies'}</p>`+R.map(rowH).join('')}
+function watch(){
+  const G=[["Decision in Congress",["Pending in Congress"]],["Rule or action pending",["Proposed"]],["Lapsing or expired",["Expired or lapsing"]],["Stayed or in court",["Enjoined or stayed"]]];
+  const lit=base().filter(r=>r.type==='Court case & litigation'&&r.status==='Active program'&&r.salience>=4);
+  $('#wcols').innerHTML=G.map(([h,st])=>{let R=base().filter(r=>st.includes(r.status)&&r.salience>=4);if(h.startsWith('Stayed'))R=R.concat(lit.filter(x=>!R.includes(x)));R.sort((a,b)=>b.salience-a.salience);
+    return `<div class="col"><h3>${esc(h)} <span class="muted">(${R.length})</span></h3><div class="list">${R.map(r=>`<div class="row" tabindex="0" data-id="${esc(r.id)}"><span class="dot ${ek(r.ncs_effect)}"></span><div><h3>${esc(r.short_name)}</h3><p>${esc(r.watch)}</p></div></div>`).join('')}</div></div>`}).join('');
+}
+// learn
+let deck=[],ci=0,shown=false,quiz=null;
+const know=()=>store.get('ncsfg-known',{});
+function buildDeck(){const d=$('#deck').value;deck=base().filter(r=>d==='core'?r.salience===5:d==='four'?r.salience>=4:true).slice();const K=know();deck.sort((a,b)=>(K[a.id]?1:0)-(K[b.id]?1:0)||b.salience-a.salience);ci=0;shown=false;quiz=null;prog();card()}
+function prog(){const K=know(),n=deck.filter(r=>K[r.id]).length;$('#pbar').style.width=(deck.length?100*n/deck.length:0)+'%';$('#ptext').textContent=`${n} of ${deck.length} marked as known in this deck (kept in this browser only)`}
+function pick(arr,n,not){const a=[...new Set(arr)].filter(x=>x!==not);for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a.slice(0,n)}
+function makeQ(r){
+  const kinds=['status','effect','type','fq','which'];const k=kinds[Math.floor(Math.random()*kinds.length)];
+  if(k==='status')return{q:`What is the status of ${r.short_name} as of Dec 2026?`,a:r.status,o:pick(STATS,3,r.status),why:r.status_detail};
+  if(k==='effect')return{q:`How does ${r.short_name} bear on forest NCS?`,a:r.ncs_effect,o:pick(EFF,3,r.ncs_effect),why:r.ncs_relevance};
+  if(k==='type')return{q:`What kind of policy is ${r.short_name}?`,a:r.type,o:pick(TYPES,3,r.type),why:r.summary};
+  if(k==='which'){const o=pick(D.filter(x=>x.type===r.type||x.salience>=4).map(x=>x.short_name),3,r.short_name);return{q:`Which policy is this? “${r.summary.split('. ')[0]}.”`,a:r.short_name,o,why:r.name}}
+  return r.fluency_q&&r.fluency_q.q?{q:r.fluency_q.q,a:r.fluency_q.a,free:true,why:r.ncs_relevance}:makeQ(r);
+}
+function card(){
+  const c=$('#card');if(!deck.length){c.innerHTML='<p>No cards in this deck.</p>';return}
+  const r=deck[ci%deck.length];const K=know();
+  if($('#mode').value==='cards'){
+    c.innerHTML=`<span class="tag">${esc(r.type)}</span> <span class="muted">Card ${ci%deck.length+1} of ${deck.length}${K[r.id]?' · known':''}</span><h2>${esc(r.short_name)}</h2><p class="muted">${esc(r.jurisdiction)} · ${esc(r.lead_agency)}</p>`+
+    (shown?`<p><b>${esc(r.status)}.</b> ${esc(r.status_detail)}</p><p>${esc(r.summary)}</p><p><b>Why it matters:</b> ${esc(r.ncs_relevance)}</p>${r.fluency_q&&r.fluency_q.q?`<p class="muted"><b>Check:</b> ${esc(r.fluency_q.q)} <b>${esc(r.fluency_q.a)}</b></p>`:''}<div class="btns"><button class="btn" data-k="yes" type="button">I know this</button><button class="btn g" data-k="no" type="button">Still learning</button><button class="btn g" data-k="more" type="button">Full brief</button></div>`
+    :`<p class="q">Say out loud: what it does, its status, and why it matters for Forest Service NCS.</p><div class="btns"><button class="btn" data-k="show" type="button">Show answer</button><button class="btn g" data-k="skip" type="button">Skip</button></div>`);
+  }else{
+    if(!quiz)quiz=makeQ(r);
+    const Q=quiz;let body;
+    if(Q.free)body=shown?`<p><b>${esc(Q.a)}</b></p><p class="muted">${esc(Q.why)}</p><div class="btns"><button class="btn" data-k="yes" type="button">Got it</button><button class="btn g" data-k="no" type="button">Missed it</button></div>`:`<div class="btns"><button class="btn" data-k="show" type="button">Reveal</button></div>`;
+    else{const opts=pick([Q.a,...Q.o],4);body='<div class="opts">'+opts.map(o=>`<button type="button" class="opt ${shown?(o===Q.a?'ok':(o===shown?'no':'')):''}" data-o="${esc(o)}">${esc(o)}</button>`).join('')+'</div>'+(shown?`<p class="muted" style="margin-top:12px">${esc(Q.why)}</p><div class="btns"><button class="btn" data-k="next" type="button">Next question</button><button class="btn g" data-k="more" type="button">Full brief</button></div>`:'');Q._o=Q._o||opts}
+    if(!Q.free&&Q._o)body=body.replace(/<div class="opts">[\s\S]*?<\/div>/,'<div class="opts">'+Q._o.map(o=>`<button type="button" class="opt ${shown?(o===Q.a?'ok':(o===shown?'no':'')):''}" data-o="${esc(o)}">${esc(o)}</button>`).join('')+'</div>');
+    c.innerHTML=`<span class="tag">Quiz</span> <span class="muted">${esc(r.short_name)} · ${ci%deck.length+1} of ${deck.length}</span><p class="q">${esc(Q.q)}</p>`+body;
+  }
+}
+function mark(v){const r=deck[ci%deck.length],K=know();if(v)K[r.id]=1;else delete K[r.id];store.set('ncsfg-known',K);prog();ci++;shown=false;quiz=null;card()}
+function refresh(){figs();effBar();matrix();watch();buildDeck();explore();if($('#timeline').classList.contains('on')){drawTL();tlList()}}
+// routing
+const VIEWS=['landscape','explore','timeline','watch','learn'];
+function route(){closeD();const v=VIEWS.includes(location.hash.slice(1))?location.hash.slice(1):'landscape';for(const x of VIEWS)$('#'+x).classList.toggle('on',x===v);document.querySelectorAll('#nav a').forEach(a=>a.toggleAttribute('aria-current',a.getAttribute('href')==='#'+v)&&a.setAttribute('aria-current','page'));if(v==='timeline')requestAnimationFrame(()=>{drawTL();tlList()});if(v==='explore')explore();store.set('ncsfg-view',v)}
+function wire(){
+  document.addEventListener('click',e=>{
+    const t=e.target;const id=t.closest('[data-id]');const m=t.closest('[data-m]');
+    if(t.closest('#xb')||t===$('#ov')){closeD();return}
+    if(t.closest('#effbar .chip')){const ef=t.closest('.chip').dataset.e;effOn.has(ef)?effOn.delete(ef):effOn.add(ef);if(!effOn.size)EFF.forEach(x=>effOn.add(x));effBar();matrix();return}
+    if(t.closest('#learn [data-k]')){const k=t.closest('[data-k]').dataset.k;if(k==='show'){shown=true;card()}else if(k==='skip'||k==='next'){ci++;shown=false;quiz=null;card()}else if(k==='yes')mark(1);else if(k==='no')mark(0);else if(k==='more')detail(deck[ci%deck.length].id);return}
+    if(t.closest('#learn [data-o]')&&!shown){shown=t.closest('[data-o]').dataset.o;if(shown===quiz.a){const K=know();K[deck[ci%deck.length].id]=1;store.set('ncsfg-known',K);prog()}card();return}
+    if(id&&!t.closest('#learn')){detail(id.dataset.id);return}
+    if(m){tlSel=m.dataset.m;drawTL();tlList();return}
+    const td=t.closest('#mx td[data-t]');if(td){['#fType','#fFs','#fEco'].forEach(x=>$(x).value='');$(td.dataset.rb==='fs'?'#fFs':td.dataset.rb==='eco'?'#fEco':'#fType').value=td.dataset.t;$('#fPath').value=td.dataset.p;$('#q').value='';location.hash='explore';explore()}
+  });
+  document.addEventListener('keydown',e=>{if(e.key==='Escape')closeD();if(e.key==='Enter'&&e.target.matches('.row'))detail(e.target.dataset.id)});
+  ['#q','#fType','#fFs','#fEco','#fPath','#fStat','#fJur','#fSal','#fSort'].forEach(s=>$(s).addEventListener('input',explore));
+  $('#reset').addEventListener('click',()=>{['#q','#fType','#fFs','#fEco','#fPath','#fStat','#fJur'].forEach(s=>$(s).value='');$('#fSal').value='1';effOn=new Set(EFF);effBar();matrix();explore()});
+  $('#deck').addEventListener('change',buildDeck);$('#mode').addEventListener('change',()=>{shown=false;quiz=null;card()});
+  $('#clear').addEventListener('click',()=>{store.set('ncsfg-known',{});buildDeck()});
+  const tip=$('#tip');
+  document.addEventListener('mouseover',e=>{const d=e.target.closest('#mx .dot,#tls circle');if(!d){tip.style.display='none';return}const r=BY[d.dataset.id];if(!r)return;tip.textContent=`${r.short_name} · ${r.status} · ${r.ncs_effect}`;tip.style.display='block'});
+  document.addEventListener('mousemove',e=>{if(tip.style.display==='block'){const x=Math.min(e.clientX+14,innerWidth-tip.offsetWidth-8);tip.style.left=x+'px';tip.style.top=(e.clientY+16)+'px'}});
+  const ro=new ResizeObserver(()=>{if($('#timeline').classList.contains('on'))drawTL()});ro.observe($('#tl'));
+  addEventListener('hashchange',route);
+  document.querySelectorAll('#strat button').forEach(b=>b.addEventListener('click',()=>{strat=b.dataset.s;store.set('ncsfg-strat',strat);document.querySelectorAll('#strat button').forEach(x=>x.setAttribute('aria-pressed',x===b));refresh()}));
+  $('#rowsBy').addEventListener('change',()=>{rowsBy=$('#rowsBy').value;matrix()});
+}
+fetch('inventory.json').then(r=>r.json()).then(d=>{
+  D=d;D.forEach(r=>{BY[r.id]=r;r._txt=[r.name,r.short_name,r.summary,r.ncs_relevance,r.lead_agency,r.jurisdiction,r.status_detail,(r.key_provisions||[]).join(' '),r.recent_developments,r.id].join(' ').toLowerCase()});
+  $('#load').remove();fill('#fType',TYPES,'All types');fill('#fPath',PATHS,'All pathways');fill('#fStat',STATS,'All statuses');
+  fill('#fFs',FSN,'Any FS connection');fill('#fEco',ECO,'All ecosystems');strat=store.get('ncsfg-strat','all');document.querySelectorAll('#strat button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.s===strat));
+  figs();effBar();matrix();watch();wire();buildDeck();
+  if(!location.hash){const v=store.get('ncsfg-view','landscape');if(v!=='landscape')location.hash=v}
+  route();
+}).catch(e=>{$('#load').textContent='The inventory could not load. Reload the page to try again.'});
+}
+</script>
+</body>
