@@ -1,6 +1,8 @@
 # NRCS CSAF mitigation activities list
 **NRCS Climate-Smart Agriculture and Forestry (CSAF) Mitigation Activities List**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Measurement & inventory, Grasslands & rangelands |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** The list's legal purpose (screening IRA-funded practices) ended when P.L. 119-21 repealed the IRA climate requirement on Jul 4, 2025; the NRCS page has been flagged 'under review' since May 20, 2025 and still shows only the FY2025 list as of late 2026.
+**Status (as of December 8, 2026):** The list's legal purpose (screening IRA-funded practices) ended when P.L. 119-21 repealed the IRA climate requirement on Jul 4, 2025; the NRCS page has been flagged 'under review' since May 20, 2025 and still shows only the FY2025 list as of late 2026.
 
 ## What it is
 An NRCS list of conservation practices judged to cut greenhouse gases or store carbon, used to decide which practices could get IRA climate money. The FY2025 version added 14 activities and grouped about 55 practices into categories such as soil health, nutrient management, grazing and forestry.

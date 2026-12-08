@@ -1,6 +1,8 @@
 # Roadless Area Conservation Act
 **Roadless Area Conservation Act of 2025 (S. 2042 / H.R. 3930, 119th Congress)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Mature & old-growth carbon, Avoided conversion & land protection, Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Introduced Jun 11, 2025 by Sens. Cantwell and Gallego and Reps. Salinas and Ansari; referred to committee with no markup; Senate Republicans blocked a Wyden attempt to advance roadless protections; it will die Jan 3, 2027 and is expected to be reintroduced in the Democratic-controlled 120th Congress.
+**Status (as of December 8, 2026):** Introduced Jun 11, 2025 by Sens. Cantwell and Gallego and Reps. Salinas and Ansari; referred to committee with no markup; Senate Republicans blocked a Wyden attempt to advance roadless protections; it will die Jan 3, 2027 and is expected to be reintroduced in the Democratic-controlled 120th Congress.
 
 ## What it is
 The bill would write the 2001 Roadless Area Conservation Rule into statute, permanently barring most road construction and commercial timber harvest on about 45-58.5 million acres of inventoried roadless areas in national forests.

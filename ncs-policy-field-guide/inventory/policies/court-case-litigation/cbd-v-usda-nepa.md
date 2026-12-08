@@ -1,6 +1,8 @@
 # CBD v. USDA (NEPA rule)
 **Center for Biological Diversity v. U.S. Department of Agriculture, No. 3:26-cv-00866 (N.D. Cal.) — challenge to USDA NEPA rule**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Pending: filed Jan 28, 2026 by CBD and Sierra Club; amended May 11, 2026 to cover the final rule; cross-motions for summary judgment briefed (hearing had been set Nov 5, 2026; deadlines extended Oct 20, 2026); no merits ruling as of Dec 2026.
+**Status (as of December 8, 2026):** Pending: filed Jan 28, 2026 by CBD and Sierra Club; amended May 11, 2026 to cover the final rule; cross-motions for summary judgment briefed (hearing had been set Nov 5, 2026; deadlines extended Oct 20, 2026); no merits ruling as of Dec 2026.
 
 ## What it is
 Challenges USDA's 2025 interim and 2026 final NEPA rule (7 CFR 1b) and rescission of agency NEPA regulations including the Forest Service's, alleging APA/NEPA violations and unlawful elimination of public participation. Seeks vacatur and restoration of prior rules.

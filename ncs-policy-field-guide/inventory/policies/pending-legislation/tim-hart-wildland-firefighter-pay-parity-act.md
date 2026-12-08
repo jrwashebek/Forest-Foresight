@@ -1,6 +1,8 @@
 # Tim Hart Act (firefighter pay parity)
 **Tim Hart Wildland Firefighter Classification and Pay Parity Act (S. 279, Bennet; House companion led by Rep. Neguse)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity, Fire & fuels |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** S. 279 introduced by Sen. Bennet on Jan 28, 2025; Rep. Neguse leads the House version and offered related amendments to the House farm bill (Apr 2026); not enacted as of Dec 2026. The base pay raise was made permanent separately in the Mar 2025 full-year CR.
+**Status (as of December 8, 2026):** S. 279 introduced by Sen. Bennet on Jan 28, 2025; Rep. Neguse leads the House version and offered related amendments to the House farm bill (Apr 2026); not enacted as of Dec 2026. The base pay raise was made permanent separately in the Mar 2025 full-year CR.
 
 ## What it is
 Named for a smokejumper killed in 2021, the bill would create a distinct wildland firefighter pay system and classification, with portal-to-portal or hazard pay changes, retirement credit, mental-health leave and support for injured firefighters and families.

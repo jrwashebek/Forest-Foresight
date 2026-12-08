@@ -1,6 +1,8 @@
 # Climate-Smart Commodities to AMP
 **Partnerships for Climate-Smart Commodities (cancelled) / Advancing Markets for Producers**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Grasslands & rangelands, Carbon markets & finance, Private & family forests, Measurement & inventory |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Cancelled Apr 14, 2025 and reformed into 'Advancing Markets for Producers' (AMP), under which only agreements meeting a 65%-to-producers test could continue, with no new funding.
+**Status (as of December 8, 2026):** Cancelled Apr 14, 2025 and reformed into 'Advancing Markets for Producers' (AMP), under which only agreements meeting a 65%-to-producers test could continue, with no new funding.
 
 ## What it is
 PCSC used Commodity Credit Corporation funds (about $3.1B across ~141 projects) to pilot measurement and marketing of 'climate-smart' commodities, including some forestry and agroforestry projects. USDA cancelled it on Apr 14, 2025, honoring expenses before Apr 13 and letting select projects continue as AMP if at least 65% of federal funds go to producers.

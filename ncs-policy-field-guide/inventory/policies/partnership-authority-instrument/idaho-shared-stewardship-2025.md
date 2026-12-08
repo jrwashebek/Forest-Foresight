@@ -1,6 +1,8 @@
 # Idaho Shared Stewardship 2025
 **Idaho Shared Stewardship Agreement (2025 renewal) and statewide Good Neighbor Authority expansion**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Wood products & biomass, Improved forest management, Workforce & capacity |
 | Lands | National Forest System, State, All lands |
 
-**Status (as of Dec 6, 2026):** Signed Dec 5, 2025 by Gov. Little, Chief Tom Schultz and IDL Director Dustin Miller; in Oct 2026 Idaho signed a $12.4M agreement with the Forest Service under the partnership.
+**Status (as of December 8, 2026):** Signed Dec 5, 2025 by Gov. Little, Chief Tom Schultz and IDL Director Dustin Miller; in Oct 2026 Idaho signed a $12.4M agreement with the Forest Service under the partnership.
 
 ## What it is
 The agreement renews Idaho's 2018 shared stewardship deal and sets a goal of doubling Good Neighbor Authority timber sale volume to up to 100 million board feet a year within five years. It calls for a more comprehensive statewide GNA agreement and new county, tribal and agency-level GNA agreements across Idaho's seven national forests.

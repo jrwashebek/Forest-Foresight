@@ -1,6 +1,8 @@
 # Antiquities Act & monuments
 **Antiquities Act of 1906 (54 U.S.C. 320301) and 2025-2026 national monument modifications**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Tribal & co-stewardship, Mature & old-growth carbon |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** The Act is in force. Proclamations of July 13, 2026 shrank Grand Staircase-Escalante (about 1.87M to 181,500 acres) and Bears Ears (about 1.36M to 121,100 acres), and litigation is expected or under way. A 2025 DOJ OLC opinion asserts presidents may abolish monuments, and Chuckwalla and Sáttítla were named for possible revocation but remained designated as of Dec 1, 2026.
+**Status (as of December 8, 2026):** The Act is in force. Proclamations of July 13, 2026 shrank Grand Staircase-Escalante (about 1.87M to 181,500 acres) and Bears Ears (about 1.36M to 121,100 acres), and litigation is expected or under way. A 2025 DOJ OLC opinion asserts presidents may abolish monuments, and Chuckwalla and Sáttítla were named for possible revocation but remained designated as of Dec 1, 2026.
 
 ## What it is
 The Act lets presidents reserve federal land as national monuments to protect objects of historic or scientific interest. Biden designated or restored several large monuments, some on national forests. The Trump administration has asserted power to shrink or abolish them and, on July 13, 2026, cut the two Utah monuments by about 90%.

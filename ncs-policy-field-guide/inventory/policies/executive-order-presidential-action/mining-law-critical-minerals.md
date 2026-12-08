@@ -1,6 +1,8 @@
 # Mining Law & critical minerals EO
 **General Mining Law of 1872 and EO 14241, Immediate Measures to Increase American Mineral Production (2025), incl. FAST-41 transparency projects**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Planning & environmental review, Tribal & co-stewardship |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** The Mining Law is in force. EO 14241 (Mar 20, 2025) put priority mineral projects on the FAST-41 dashboard. The Forest Service completed the Resolution Copper (Oak Flat) land exchange and final ROD on Tonto NF Mar 16, 2026, and Congress revoked the Superior NF mineral withdrawal Apr 27, 2026.
+**Status (as of December 8, 2026):** The Mining Law is in force. EO 14241 (Mar 20, 2025) put priority mineral projects on the FAST-41 dashboard. The Forest Service completed the Resolution Copper (Oak Flat) land exchange and final ROD on Tonto NF Mar 16, 2026, and Congress revoked the Superior NF mineral withdrawal Apr 27, 2026.
 
 ## What it is
 The 1872 Mining Law gives a right to explore and mine 'locatable' minerals on open federal lands, including most national forests, with no federal royalty. EO 14241 directed agencies to identify and fast-track priority mineral projects via FAST-41 transparency status and to expand mineral production on federal lands. Major NFS mining decisions followed in 2026.

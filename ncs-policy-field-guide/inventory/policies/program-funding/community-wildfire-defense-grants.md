@@ -1,6 +1,8 @@
 # Community Wildfire Defense Grants
 **Community Wildfire Defense Grant Program (IIJA Sec. 40803(f))**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Workforce & capacity |
 | Lands | Private, State, Tribal |
 
-**Status (as of Dec 6, 2026):** Active but disrupted: ~$200M for 58 projects announced Sep 2025 stalled after a Dec 31, 2025 USDA memo added immigration/DEI/climate grant conditions; 20 states + DC sued Mar 23, 2026 and won a preliminary injunction against the conditions in June 2026.
+**Status (as of December 8, 2026):** Active but interrupted: ~$200M for 58 projects announced Sep 2025 stalled after a Dec 31, 2025 USDA memo added immigration/DEI/climate grant conditions; 20 states + DC sued Mar 23, 2026 and won a preliminary injunction against the conditions in June 2026.
 
 ## What it is
 IIJA provided $1B over five years (FY2022-2026) for grants to at-risk communities, tribes, nonprofits and state forestry agencies to develop Community Wildfire Protection Plans and implement mitigation on non-federal land. Awards are announced in annual rounds.

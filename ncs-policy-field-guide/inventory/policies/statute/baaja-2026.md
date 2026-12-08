@@ -1,6 +1,8 @@
 # BAAJA permitting law (2026)
 **Bipartisan American Affordability and Jobs Act of 2026 (Senate amendment to H.R. 2347)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Fire & fuels, Improved forest management |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Signed into law Dec 3, 2026 as H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026 (White House statement 'Congressional Bill H.R. 2347 Signed into Law'); its NEPA, ESA, CWA and NHPA changes apply government-wide, including to Forest Service project decisions, though no forest-specific title was identified; public law number not yet verified; much takes effect on enactment, with Permitting Council guidance due in about 6 months and agency procedure updates over about 18 months.
+**Status (as of December 8, 2026):** Signed into law Dec 3, 2026 as H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026 (White House statement 'Congressional Bill H.R. 2347 Signed into Law'); its NEPA, ESA, CWA and NHPA changes apply government-wide, including to Forest Service project decisions, though no forest-specific title was identified; public law number not yet verified; much takes effect on enactment, with Permitting Council guidance due in about 6 months and agency procedure updates over about 18 months.
 
 ## What it is
 This is the 2026 permitting law with the 150-day litigation window. It rewrites NEPA and parts of the ESA, the Clean Water Act and NHPA. It narrows 'major Federal action', expands categorical exclusions, lets programmatic documents be used for 10 years, and makes remand without vacatur the main NEPA remedy. NEPA, CWA 404, ESA biological opinion and NHPA challenges must be filed within 150 days.

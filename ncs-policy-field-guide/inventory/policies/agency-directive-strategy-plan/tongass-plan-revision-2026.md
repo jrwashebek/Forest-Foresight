@@ -1,6 +1,8 @@
 # Tongass forest plan revision
 **Tongass National Forest Land and Resource Management Plan Revision (NOI Feb 2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Mature & old-growth carbon, Improved forest management, Wood products & biomass, Planning & environmental review, Tribal & co-stewardship |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Revision under way: NOI published Feb 18, 2026 (FR doc 2026-03197) with a 30-day comment period; a preliminary draft document circulated to cooperators by May 2026; no draft plan/EIS or decision confirmed as of Dec 2026. The 2016 amendment and the 1997 plan remain in effect.
+**Status (as of December 8, 2026):** Revision under way: NOI published Feb 18, 2026 (FR doc 2026-03197) with a 30-day comment period; a preliminary draft document circulated to cooperators by May 2026; no draft plan/EIS or decision confirmed as of Dec 2026. The 2016 amendment and the 1997 plan remain in effect.
 
 ## What it is
 The Forest Service is revising the land management plan for the 16.7-million-acre Tongass, the largest national forest and the largest temperate rainforest in the US. The revision explicitly implements EO 14225 (timber expansion) and EO 14153 (Unleashing Alaska's Extraordinary Resource Potential) and comes alongside the proposed national Roadless Rule rescission. Reporting indicates it moves away from the planned transition out of old-growth logging.

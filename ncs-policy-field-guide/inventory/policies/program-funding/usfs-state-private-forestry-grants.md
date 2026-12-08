@@ -1,6 +1,8 @@
 # S&PF grants (Stewardship, LSR, CFP)
 **USFS State & Private Forestry landowner and landscape grants: Forest Stewardship Program, Landscape Scale Restoration, Community Forest & Open Space Program, Forest Health Management**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Private & family forests, Avoided conversion & land protection, Improved forest management, Workforce & capacity |
 | Lands | Private, State, Tribal |
 
-**Status (as of Dec 6, 2026):** Funded in FY2026 (Forest Stewardship $12M, LSR $14M, Community Forest $5.5M) but the FY2027 request zeroes the entire S&PF account and proposes closing programs on carryover; FY2026 LSR NOFO (~$12.6M) open with Jan 26, 2027 deadline.
+**Status (as of December 8, 2026):** Funded in FY2026 (Forest Stewardship $12M, LSR $14M, Community Forest $5.5M) but the FY2027 request zeroes the entire S&PF account and proposes closing programs on carryover; FY2026 LSR NOFO (~$12.6M) open with Jan 26, 2027 deadline.
 
 ## What it is
 Under the Cooperative Forestry Assistance Act of 1978, USFS funds state forestry agencies to deliver Forest Stewardship plans and technical assistance to family forest owners, competitive Landscape Scale Restoration projects across ownerships, and the Community Forest Program (50% cost-share grants to local governments, tribes and nonprofits to buy community forests).

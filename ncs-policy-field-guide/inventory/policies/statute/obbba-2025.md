@@ -1,6 +1,8 @@
 # One Big Beautiful Bill Act
 **One Big Beautiful Bill Act (P.L. 119-21), forestry, timber, conservation and energy-on-NFS provisions**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Wood products & biomass, Mature & old-growth carbon, Agricultural soils & practices, Grasslands & rangelands, Wetlands, peatlands & coastal carbon, Carbon markets & finance, Urban & community forests, Private & family forests, Avoided conversion & land protection, Fire & fuels |
 | Lands | National Forest System, Other federal, Private, All lands |
 
-**Status (as of Dec 6, 2026):** Signed Jul 4, 2025; its timber mandates run FY2026-2034 and long-term contract mandates FY2025-2034, while IRA forestry and conservation rescissions took effect on enactment.
+**Status (as of December 8, 2026):** Signed Jul 4, 2025; its timber mandates run FY2026-2034 and long-term contract mandates FY2025-2034, while IRA forestry and conservation rescissions took effect on enactment.
 
 ## What it is
 OBBBA's §50301 requires the Forest Service to sell at least 250 million board feet more timber each year than the year before, FY2026-2034, within forest plan sale limits. It requires at least 40 timber sale contracts of 20+ years, with receipts going to the Treasury general fund; BLM gets parallel mandates. §10201 rescinded unobligated IRA forestry funds, and §10601 rescinded and rebaselined IRA conservation funds without climate targeting.

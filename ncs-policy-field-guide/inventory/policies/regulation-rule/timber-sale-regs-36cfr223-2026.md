@@ -1,6 +1,8 @@
 # 36 CFR 223 timber sale rule (2026)
 **36 CFR Part 223 timber sale regulations: Purchaser Credit on Timber Sale Contracts final rule (91 FR 64118, Oct 7, 2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Wood products & biomass |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Final rule published Oct 7, 2026 (FR doc 2026-20512, RIN 0596-AD78), effective Nov 5, 2026, issued without notice and comment as a technical amendment.
+**Status (as of December 8, 2026):** Final rule published Oct 7, 2026 (FR doc 2026-20512, RIN 0596-AD78), effective Nov 5, 2026, issued without notice and comment as a technical amendment.
 
 ## What it is
 The rule removes obsolete purchaser road-credit provisions (36 CFR 223.42-223.45 and 223.62) from the national forest timber sale and stewardship contracting regulations, because the purchaser credit authority expired in April 1999 under P.L. 105-277. It also fixes cross-references in 223.304 (stewardship end-result contracting).

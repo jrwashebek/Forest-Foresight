@@ -1,6 +1,8 @@
 # Voluntary US forest protocols
 **US voluntary forest carbon standards: Verra VM0045 (IFM), ACR IFM on US non-federal lands, Climate Action Reserve US Forest Protocol**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Improved forest management, Reforestation, Avoided conversion & land protection, Measurement & inventory |
 | Lands | Private, State, Tribal |
 
-**Status (as of Dec 6, 2026):** VM0045 v1.2 (minor revisions Aug 13, 2025), ACR IFM v2.0, and the CAR US Forest Protocol (v5.x under revision, CORSIA application 2026) are active; all generally exclude federal lands.
+**Status (as of December 8, 2026):** VM0045 v1.2 (minor revisions Aug 13, 2025), ACR IFM v2.0, and the CAR US Forest Protocol (v5.x under revision, CORSIA application 2026) are active; all generally exclude federal lands.
 
 ## What it is
 These standards govern most US voluntary forest carbon projects. Newer methodologies such as VM0045 use dynamic baselines built from Forest Service FIA plots to address over-crediting criticisms of earlier approaches.

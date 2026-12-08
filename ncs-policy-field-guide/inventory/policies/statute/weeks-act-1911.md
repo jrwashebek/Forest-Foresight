@@ -1,6 +1,8 @@
 # Weeks Act
 **Weeks Act of 1911 (Act of March 1, 1911, 16 U.S.C. 480, 500, 513-519, 521, 552, 563)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Reforestation, Fire & fuels |
 | Lands | National Forest System, State, Private |
 
-**Status (as of Dec 6, 2026):** In force as of Dec 6, 2026; it remains the main authority for buying land for the national forests, mostly in the East.
+**Status (as of December 8, 2026):** In force as of Dec 6, 2026; it remains the main authority for buying land for the national forests, mostly in the East.
 
 ## What it is
 The Weeks Act let the federal government buy private land at the headwaters of navigable streams to protect watersheds. It created most eastern national forests from cut-over and degraded land. It also began federal-state cooperation on fire protection, later expanded by the Clarke-McNary Act of 1924.

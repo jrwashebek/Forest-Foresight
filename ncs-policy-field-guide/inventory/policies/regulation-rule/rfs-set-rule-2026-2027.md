@@ -1,6 +1,8 @@
 # RFS 2026-27 volumes
 **Renewable Fuel Standard Program: Standards for 2026 and 2027 (Set 2 rule)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Wood products & biomass |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** Final rule announced Mar 27, 2026 and published Apr 1, 2026; sets record biomass-based diesel volumes of 9.07B RINs (2026) and 9.20B (2027), including 70% reallocation of 2023-25 small refinery exemptions.
+**Status (as of December 8, 2026):** Final rule announced Mar 27, 2026 and published Apr 1, 2026; sets record biomass-based diesel volumes of 9.07B RINs (2026) and 9.20B (2027), including 70% reallocation of 2023-25 small refinery exemptions.
 
 ## What it is
 EPA's rule sets how much renewable fuel refiners must blend in 2026 and 2027, with record mandates for biomass-based diesel made mostly from soybean and canola oil. It also reallocates most exempted small-refinery volumes back onto other refiners.

@@ -1,6 +1,8 @@
 # Federal Indigenous Knowledge guidance
 **OSTP/CEQ Guidance for Federal Departments and Agencies on Indigenous Knowledge (Nov 30, 2022)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Tribal & co-stewardship, Planning & environmental review, Fire & fuels |
 | Lands | All lands, National Forest System, Tribal |
 
-**Status (as of Dec 6, 2026):** No formal rescission was found as of Dec 2026. The guidance survives only on the Biden White House archive, and the administration has dropped Indigenous Knowledge from its priorities; Interior's draft 301 DM 7 IK handbook (consultation report Jan 15, 2025) was not finalized. De facto dormant; unverified.
+**Status (as of December 8, 2026):** No formal rescission was found as of Dec 2026. The guidance survives only on the Biden White House archive, and the administration has dropped Indigenous Knowledge from its priorities; Interior's draft 301 DM 7 IK handbook (consultation report Jan 15, 2025) was not finalized. De facto dormant; unverified.
 
 ## What it is
 The first government-wide guidance directing agencies to recognize Indigenous Knowledge as a valid form of evidence. It calls for including it in research, policy and decisions, including NEPA, through mutually beneficial relationships with tribes and protection of sensitive knowledge. An implementation memo and guide followed in 2022-23.

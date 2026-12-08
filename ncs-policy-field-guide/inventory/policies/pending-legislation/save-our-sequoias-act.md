@@ -1,6 +1,8 @@
 # Save Our Sequoias Act
 **Save Our Sequoias Act (H.R. 2709, 119th Congress; Senate companion by Padilla and Curtis)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Mature & old-growth carbon, Reforestation, Planning & environmental review, Tribal & co-stewardship |
 | Lands | National Forest System, Other federal, State, Tribal |
 
-**Status (as of Dec 6, 2026):** H.R. 2709 (Fong/Peters) passed the House unanimously on Mar 16, 2026; Padilla and Curtis introduced a Senate companion Mar 17, 2026 with no Senate action; a sequoia subtitle is also in the House farm bill (H.R. 7567) but not in S. 5526.
+**Status (as of December 8, 2026):** H.R. 2709 (Fong/Peters) passed the House unanimously on Mar 16, 2026; Padilla and Curtis introduced a Senate companion Mar 17, 2026 with no Senate action; a sequoia subtitle is also in the House farm bill (H.R. 7567) but not in S. 5526.
 
 ## What it is
 The bill responds to fires in 2020-21 that killed up to roughly a fifth of mature giant sequoias. It codifies the Giant Sequoia Lands Coalition, creates emergency authority to speed treatments around groves, requires a sequoia reforestation strategy and long-term health assessment, and sets up a dedicated restoration fund.

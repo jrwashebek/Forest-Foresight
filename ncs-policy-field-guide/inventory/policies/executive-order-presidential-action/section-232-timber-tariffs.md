@@ -1,6 +1,8 @@
 # Sec. 232 timber/lumber tariffs
 **Proclamation adjusting imports of timber, lumber and their derivative products (Section 232), as amended by Proclamation 11000**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Wood products & biomass, Improved forest management, Private & family forests |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Section 232 tariffs proclaimed Sept 29, 2025 (effective Oct 14, 2025) and amended by Proclamation 11000 of Dec 31, 2025 (91 FR, Jan 9, 2026); in force, stacked on softwood lumber AD/CVD duties.
+**Status (as of December 8, 2026):** Section 232 tariffs proclaimed Sept 29, 2025 (effective Oct 14, 2025) and amended by Proclamation 11000 of Dec 31, 2025 (91 FR, Jan 9, 2026); in force, stacked on softwood lumber AD/CVD duties.
 
 ## What it is
 Imposes national-security tariffs on imported softwood timber and lumber (10%) and on certain upholstered furniture and kitchen cabinets/vanities (25%, scheduled to rise), following a Commerce Section 232 investigation ordered under EO 14225's companion timber-import order. The Dec 31, 2025 amendment adjusted rates/timing for derivative products.

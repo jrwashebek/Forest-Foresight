@@ -1,6 +1,8 @@
 # South Dakota stewardship agreement
 **U.S. Forest Service - South Dakota DANR Five-Year Stewardship Agreement (2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Wood products & biomass, Grasslands & rangelands |
 | Lands | National Forest System, State, All lands |
 
-**Status (as of Dec 6, 2026):** Signed around late May 2026 (reported May 29, 2026) for a 5-year term, extendable in 3-year increments.
+**Status (as of December 8, 2026):** Signed around late May 2026 (reported May 29, 2026) for a 5-year term, extendable in 3-year increments.
 
 ## What it is
 A framework for the Forest Service and South Dakota DANR to jointly set landscape priorities for forest, rangeland and grassland health, wildfire risk and rural development. It relies on Good Neighbor Authority to speed treatments and strengthen the state's forest products industry, including in the Black Hills.

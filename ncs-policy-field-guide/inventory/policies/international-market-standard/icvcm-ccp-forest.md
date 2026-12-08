@@ -1,6 +1,8 @@
 # ICVCM CCP forest decisions
 **Integrity Council for the Voluntary Carbon Market (ICVCM) Core Carbon Principles: decisions on improved forest management and ARR methodologies**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Improved forest management, Reforestation |
 | Lands | Private, State, Tribal |
 
-**Status (as of Dec 6, 2026):** ICVCM approved Verra VM0045 v1.2 IFM (Aug 13, 2025), ACR IFM v1.3 and v2.0 for US non-federal forests (2026), and ARR methodologies including Verra VM0047 and ACR ARR.
+**Status (as of December 8, 2026):** ICVCM approved Verra VM0045 v1.2 IFM (Aug 13, 2025), ACR IFM v1.3 and v2.0 for US non-federal forests (2026), and ARR methodologies including Verra VM0047 and ACR ARR.
 
 ## What it is
 ICVCM sets a global quality bar for voluntary carbon credits. It has labeled certain US improved forest management methodologies that use dynamic or inventory-based baselines, and some reforestation methodologies, as CCP-eligible.

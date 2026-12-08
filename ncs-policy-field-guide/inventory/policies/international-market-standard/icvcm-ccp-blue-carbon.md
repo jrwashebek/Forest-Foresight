@@ -1,6 +1,8 @@
 # ICVCM CCP: blue carbon
 **ICVCM Core Carbon Principles assessments of blue carbon (mangrove) methodologies**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Wetlands, peatlands & coastal carbon |
 | Lands | Private, State, Tribal |
 
-**Status (as of Dec 6, 2026):** In 2026 ICVCM approved Isometric's Mangrove Restoration protocol v1.0 as CCP-eligible (decision document May 2026); Gold Standard's mangrove method is under assessment, and no decision on Verra VM0033 was confirmed.
+**Status (as of December 8, 2026):** In 2026 ICVCM approved Isometric's Mangrove Restoration protocol v1.0 as CCP-eligible (decision document May 2026); Gold Standard's mangrove method is under assessment, and no decision on Verra VM0033 was confirmed.
 
 ## What it is
 ICVCM rates carbon-crediting methods against its Core Carbon Principles; the CCP label has become the main quality signal for buyers. Its first blue carbon approval was a mangrove restoration protocol from Isometric in 2026.

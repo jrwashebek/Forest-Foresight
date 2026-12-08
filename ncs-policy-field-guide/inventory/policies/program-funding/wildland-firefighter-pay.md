@@ -1,6 +1,8 @@
 # Wildland firefighter pay fix
 **Federal wildland firefighter permanent pay tables and Incident Response Premium Pay (Full-Year Continuing Appropriations and Extensions Act, 2025)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity, Fire & fuels |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** In force since H.R. 1968 was signed in March 2025 (special pay tables for all federal wildland firefighters plus incident response premium pay); in Apr 2026 a 25% pay increase was announced for firefighters working prescribed burns.
+**Status (as of December 8, 2026):** In force since H.R. 1968 was signed in March 2025 (special pay tables for all federal wildland firefighters plus incident response premium pay); in Apr 2026 a 25% pay increase was announced for firefighters working prescribed burns.
 
 ## What it is
 The FY2025 full-year CR (H.R. 1968, enacted March 2025) replaced four years of temporary IIJA pay supplements with permanent special salary tables for federal wildland firefighters, created Incident Response Premium Pay, and made permanent BIA funding for tribal firefighter pay supplements.

@@ -1,6 +1,8 @@
 # CEQ NEPA GHG guidance (withdrawn)
 **CEQ National Environmental Policy Act Guidance on Consideration of Greenhouse Gas Emissions and Climate Change (2023) and its withdrawal (2025)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Measurement & inventory, Mature & old-growth carbon |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Withdrawn effective May 28, 2025 (90 FR 22472). The interim guidance had been issued Jan 9, 2023 (88 FR 1196).
+**Status (as of December 8, 2026):** Withdrawn effective May 28, 2025 (90 FR 22472). The interim guidance had been issued Jan 9, 2023 (88 FR 1196).
 
 ## What it is
 The 2023 interim guidance told agencies to quantify reasonably foreseeable GHG emissions (and removals) of proposed actions, compare alternatives, use the social cost of GHGs for context, and consider climate resilience and environmental justice. CEQ withdrew it in May 2025 as inconsistent with EO 14154. CEQ then removed its NEPA regulations entirely (final Jan 8, 2026).

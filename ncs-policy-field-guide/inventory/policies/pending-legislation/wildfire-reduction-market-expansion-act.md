@@ -1,6 +1,8 @@
 # Wildfire Reduction & Market Expansion Act
 **Wildfire Reduction and Market Expansion Act of 2026 (woody biomass in the Renewable Fuel Standard)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Wood products & biomass, Fire & fuels, Improved forest management |
 | Lands | National Forest System, Other federal, Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Introduced in July 2026 as bipartisan, bicameral bills (Sens. Merkley and Hyde-Smith; Reps. Bentz and Thompson); no committee action found as of Dec 2026, and the bills lapse when the 119th Congress ends Jan 3, 2027. Bill numbers not independently verified.
+**Status (as of December 8, 2026):** Introduced in July 2026 as bipartisan, bicameral bills (Sens. Merkley and Hyde-Smith; Reps. Bentz and Thompson); no committee action found as of Dec 2026, and the bills lapse when the 119th Congress ends Jan 3, 2027. Bill numbers not independently verified.
 
 ## What it is
 The bill would broaden the Clean Air Act's Renewable Fuel Standard definition of 'renewable biomass' so that woody material from National Forest System and BLM fuel-reduction, restoration and pre-commercial thinning projects can generate RINs. Today that material is largely excluded. It also adds mill residuals, wildland-urban interface and defensible-space material, and tribal lands, and simplifies eligibility certification.

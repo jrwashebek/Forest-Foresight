@@ -1,6 +1,8 @@
 # USFS Hazardous Fuels program
 **USFS Hazardous Fuels Reduction program (NFS appropriation) and IIJA/IRA fuels funding**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Wood products & biomass, Workforce & capacity |
 | Lands | National Forest System, All lands |
 
-**Status (as of Dec 6, 2026):** Funded through FY2026 in the NFS account; FY2027 request proposes moving hazardous fuels (and Wildland Fire Management) to Interior's US Wildland Fire Service; FY2026 treatments fell to ~3.3M acres.
+**Status (as of December 8, 2026):** Funded through FY2026 in the NFS account; FY2027 request proposes moving hazardous fuels (and Wildland Fire Management) to Interior's US Wildland Fire Service; FY2026 treatments fell to ~3.3M acres.
 
 ## What it is
 The hazardous fuels line funds mechanical thinning, prescribed fire and other treatments to reduce wildfire risk on national forests and adjacent lands; it was moved into the NFS account in recent appropriations restructuring and supplemented by multiyear IIJA and IRA funding.

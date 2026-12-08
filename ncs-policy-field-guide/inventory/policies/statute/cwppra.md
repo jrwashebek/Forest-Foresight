@@ -1,6 +1,8 @@
 # CWPPRA (Breaux Act)
 **Coastal Wetlands Planning, Protection and Restoration Act of 1990 (CWPPRA, 'Breaux Act') and National Coastal Wetlands Conservation Grants**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon |
 | Lands | State, Private, Other federal |
 
-**Status (as of Dec 6, 2026):** Funding authority (via the Sport Fish Restoration and Boating Trust Fund) was last extended through FY2026 by the IIJA; extension is proposed in the House BUILD America 250 Act (Sec. 9001, through 2031) but not enacted as of Dec 2026, with short-term surface transportation extensions to Dec 11, 2026.
+**Status (as of December 8, 2026):** Funding authority (via the Sport Fish Restoration and Boating Trust Fund) was last extended through FY2026 by the IIJA; extension is proposed in the House BUILD America 250 Act (Sec. 9001, through 2031) but not enacted as of Dec 2026, with short-term surface transportation extensions to Dec 11, 2026.
 
 ## What it is
 CWPPRA dedicates part of the Dingell-Johnson Sport Fish Restoration trust fund to Louisiana coastal wetland restoration through a five-agency federal-state task force and to National Coastal Wetlands Conservation Grants for other coastal and Great Lakes states. About $98M is expected for FY2026.

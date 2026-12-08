@@ -1,6 +1,8 @@
 # MN BWCAW school trust land sale
 **Minnesota sale of ~80,000 acres of school trust land in the Boundary Waters Canoe Area Wilderness to the USDA Forest Service**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Mature & old-growth carbon |
 | Lands | State, National Forest System |
 
-**Status (as of Dec 6, 2026):** DNR proposed the sale in July 2024, and the Star Tribune reported in late Nov 2025 that Minnesota was nearing a deal with the Forest Service. Final closing and federal funding were not confirmed as of Dec 2026.
+**Status (as of December 8, 2026):** DNR proposed the sale in July 2024, and the Star Tribune reported in late Nov 2025 that Minnesota was nearing a deal with the Forest Service. Final closing and federal funding were not confirmed as of Dec 2026.
 
 ## What it is
 Minnesota holds about 80,000 acres of school trust land locked inside the BWCAW that cannot be logged or mined to earn revenue for schools. Rather than the long-pursued land exchange for federal timberland, DNR proposed selling the parcels to the Forest Service at appraised value, with proceeds going to the Permanent School Fund.

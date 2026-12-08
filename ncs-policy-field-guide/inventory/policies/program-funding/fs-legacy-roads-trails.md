@@ -1,6 +1,8 @@
 # Legacy Roads & Trails
 **Legacy Road and Trail Remediation Program (16 U.S.C. 538a, codified by IIJA Sec. 40801)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Improved forest management |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Authorized program whose IIJA advance appropriations ($250M over FY2022-2026) ended with FY2026; USDA OIG closed three recommendations on project selection (report 08601-0007-31, May 5, 2025), and no dedicated FY2027 line is assured.
+**Status (as of December 8, 2026):** Authorized program whose IIJA advance appropriations ($250M over FY2022-2026) ended with FY2026; USDA OIG closed three recommendations on project selection (report 08601-0007-31, May 5, 2025), and no dedicated FY2027 line is assured.
 
 ## What it is
 Legacy Roads and Trails, begun as an appropriations line in 2008, was made a permanent program by the IIJA with $250M over five years. It fixes or removes the eroding legacy road network (370,000+ miles of roads, 160,000+ miles of trails) that delivers sediment to streams and blocks fish passage.

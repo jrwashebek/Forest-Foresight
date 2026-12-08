@@ -1,6 +1,8 @@
 # BLM grazing rule rewrite
 **BLM proposed rule: Revision of Regulations for Grazing Administration Exclusive of Alaska (43 CFR part 4100)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands, Planning & environmental review |
 | Lands | Other federal |
 
-**Status (as of Dec 6, 2026):** Proposed May 12, 2026 (FR doc. 2026-09387); comment period closed Jul 13, 2026; no final rule found as of early Dec 2026.
+**Status (as of December 8, 2026):** Proposed May 12, 2026 (FR doc. 2026-09387); comment period closed Jul 13, 2026; no final rule found as of early Dec 2026.
 
 ## What it is
 Interior's proposal rewrites BLM grazing rules first issued under the 1934 Taylor Grazing Act, streamlining definitions and processes so permittees can adjust more quickly. It would also apply BLM's rangeland health standards to all BLM programs, not just grazing.

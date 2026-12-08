@@ -1,6 +1,8 @@
 # RNGR Support Act
 **Reforestation Nurseries and Genetic Resources (RNGR) Support Act of 2026 (H.R. 7712)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Workforce & capacity, Private & family forests |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Introduced Mar 2026 by Reps. Bergman and Schrier (bipartisan); referred to committee with no further action as of Dec 2026.
+**Status (as of December 8, 2026):** Introduced Mar 2026 by Reps. Bergman and Schrier (bipartisan); referred to committee with no further action as of Dec 2026.
 
 ## What it is
 The bill would formally authorize the Forest Service's Reforestation, Nurseries and Genetic Resources program, which provides technical assistance to federal, state, tribal and private nurseries and seed programs.

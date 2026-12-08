@@ -1,6 +1,8 @@
 # ISDEAA / 638 forestry contracting
 **Indian Self-Determination and Education Assistance Act (P.L. 93-638), incl. 2018 farm bill 638 authority for Tribal Forest Protection Act projects (25 U.S.C. 3115b)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Tribal & co-stewardship, Fire & fuels, Improved forest management, Workforce & capacity |
 | Lands | Tribal, National Forest System |
 
-**Status (as of Dec 6, 2026):** ISDEAA is in force. The 2018 farm bill demonstration authority for FS 638 agreements on TFPA projects (§8703) has been extended with the farm bill. The July 2026 Senate farm bill omits House language to make it permanent, which stays unresolved in Dec 2026 lame-duck talks.
+**Status (as of December 8, 2026):** ISDEAA is in force. The 2018 farm bill demonstration authority for FS 638 agreements on TFPA projects (§8703) has been extended with the farm bill. The July 2026 Senate farm bill omits House language to make it permanent, which stays unresolved in Dec 2026 lame-duck talks.
 
 ## What it is
 ISDEAA lets tribes contract or compact to run federal programs, most widely BIA forestry and fire on trust lands (about 18M acres of forest). The 2018 farm bill extended the model to the Forest Service through a demonstration project for TFPA projects on adjacent NFS land. Tribes have pushed for permanent, broader FS self-determination authority.

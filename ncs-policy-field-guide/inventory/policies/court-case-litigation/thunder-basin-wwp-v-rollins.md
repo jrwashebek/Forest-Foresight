@@ -1,6 +1,8 @@
 # Thunder Basin grassland ruling
 **Western Watersheds Project v. Rollins, 179 F.4th 1233 (10th Cir. 2026) – Thunder Basin National Grassland 2020 plan amendment**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands, Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** The 10th Circuit ruled Jun 26, 2026 that the Forest Service's 2020 Thunder Basin National Grassland plan amendment (prairie dog management and black-footed ferret reintroduction) was unlawful, sending it back; a follow-on appeal (No. 26-8037) is docketed.
+**Status (as of December 8, 2026):** The 10th Circuit ruled Jun 26, 2026 that the Forest Service's 2020 Thunder Basin National Grassland plan amendment (prairie dog management and black-footed ferret reintroduction) was unlawful, sending it back; a follow-on appeal (No. 26-8037) is docketed.
 
 ## What it is
 Conservation groups challenged the 2020 amendment, which shrank prairie dog management areas, expanded lethal control and dropped black-footed ferret reintroduction goals on the 553,000-acre Thunder Basin National Grassland in Wyoming. The appeals court found the plan deficient.

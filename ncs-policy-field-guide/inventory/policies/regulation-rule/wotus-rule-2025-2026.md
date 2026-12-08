@@ -1,6 +1,8 @@
 # WOTUS rule 2025-2026
 **Updated Definition of 'Waters of the United States' (EPA/Army proposed rule, Nov 2025, and supplemental proposal, Sept 2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Planning & environmental review |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Proposed rule published Nov 20, 2025 (comments closed Jan 5, 2026). Supplemental proposal published Sept 9, 2026 at 91 FR 57284 (comments closed Oct 9, 2026). No final rule as of Dec 2026.
+**Status (as of December 8, 2026):** Proposed rule published Nov 20, 2025 (comments closed Jan 5, 2026). Supplemental proposal published Sept 9, 2026 at 91 FR 57284 (comments closed Oct 9, 2026). No final rule as of Dec 2026.
 
 ## What it is
 The Nov 2025 proposal would define 'relatively permanent' waters as those with surface water year-round or at least during the wet season, and would require wetlands to physically abut such waters and hold surface water at least in the wet season. The Sept 2026 supplemental proposal goes further: jurisdiction would cover only perennial waters (water every day of the year in ordinary conditions), and it weighs dropping 'adjacent' wetlands altogether.

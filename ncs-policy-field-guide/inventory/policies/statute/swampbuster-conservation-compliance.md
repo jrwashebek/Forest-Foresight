@@ -1,6 +1,8 @@
 # Swampbuster
 **Wetland Conservation Compliance ('Swampbuster'), Food Security Act of 1985 Title XII, and 2026 NRCS interim final rule on certified wetland determinations**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Agricultural soils & practices, Avoided conversion & land protection |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Statute in force; NRCS published an interim final rule in late July 2026 (effective on publication, comments due Sep 28, 2026) treating wetland determinations made since 1990 as certified, which critics call deregulation.
+**Status (as of December 8, 2026):** Statute in force; NRCS published an interim final rule in late July 2026 (effective on publication, comments due Sep 28, 2026) treating wetland determinations made since 1990 as certified, which critics call deregulation.
 
 ## What it is
 Swampbuster makes farmers who drain or fill wetlands for crop production ineligible for most USDA benefits, including commodity payments, conservation programs and crop insurance premium subsidies. NRCS makes wetland determinations that tell producers which areas are protected.

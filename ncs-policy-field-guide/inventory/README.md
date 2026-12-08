@@ -1,51 +1,124 @@
-# NCS Policy Inventory: US policies that intersect natural climate solutions, stratified by Forest Service connection
+# Natural climate solutions policy inventory
 
-Prepared for JR ahead of the Volgenau Climate Initiative retreat (Dec 8-11, 2026). Status as of **December 6, 2026**.
+**Interface · Field guide · December 2026**
+*Where people, land, and tech meet*
 
-## Scope
-Current policies that touch natural climate solutions (NCS) across every ecosystem: forests, agricultural lands and soils, grasslands and rangelands, wetlands and peatlands, coastal and marine (blue carbon) and urban trees. Each policy is tagged by its connection to the Forest Service so the data can be split into FS and non-FS strata. Coverage is deepest for forests and the Forest Service:
-- **Federal:** enacted statutes and authorities, pending bills (119th Congress lame duck), appropriations and budget, executive orders, regulations, USDA/USFS directives and strategies, federal programs across USDA, Interior, EPA, DOE, Treasury and FEMA, partnership instruments (Good Neighbor, stewardship contracting, shared stewardship, tribal co-stewardship), and court cases.
-- **State and tribal:** where they reach national forests, forest carbon finance or the "state-led" management model (California, Washington, Oregon, Idaho, Montana, Utah, Arizona and others).
-- **International and market standards:** Paris/UNFCCC, carbon-market integrity rules (ICVCM, CORSIA, Article 6.4), protocols, disclosure rules and trade measures that shape demand for US forest carbon.
-"Current" includes in force, active, proposed, pending, stayed, lapsing, and things rescinded in 2025-2026, because their absence now shapes the field.
+## Summary
 
-## Forest Service strata (field `fs_nexus`)
-| Value | Meaning | Examples |
+Timber, grazing, budgets and review rules shape natural climate solutions (NCS) more than climate law does. This inventory covers 299 current U.S. policies that touch NCS. NCS means protecting, managing and restoring ecosystems to store carbon or avoid emissions. The policies span forests, farms and soils, grasslands, wetlands, coasts and urban trees.
+
+Each policy is tagged by its tie to the U.S. Department of Agriculture (USDA) Forest Service. So you can split the data into Forest Service and non-Forest Service groups. Status is current as of December 8, 2026. This is a desk inventory, not legal advice. Check the primary text before you rely on a detail.
+
+## Plate 01: Ten things to know cold
+
+1. **Timber output is now the main federal mandate.** Executive Order (EO) 14225, an emergency determination covering about 112 million acres, and the One Big Beautiful Bill Act (OBBBA) all push harvest volume. OBBBA requires Forest Service timber sales to rise by 250 million board feet a year through fiscal year (FY) 2034. No current federal forest policy names carbon as an objective.
+2. **Environmental review and lawsuits are much narrower.** Four changes stack up:
+   - the USDA rule on the National Environmental Policy Act (NEPA), final April 3, 2026;
+   - the Council on Environmental Quality (CEQ) rules, which are gone;
+   - the Supreme Court's *Seven County* ruling (2025) and the new Forest Service objection rule;
+   - the 2026 permitting law's 150-day window to sue.
+
+   Together they change how anyone can raise carbon on a project.
+3. **The proposed rescission of the Roadless Rule is the largest pending change to protected carbon.** It covers about 44.7 million acres. No final rule has been issued.
+4. **The reorganization is stayed, not dead.** A federal court paused it on October 13, 2026, and the appeal is at the Ninth Circuit. The plan would:
+   - move headquarters to Salt Lake City;
+   - replace regions with state directors;
+   - merge research into one organization.
+5. **Money is where the fight is.** Congress gave the Forest Service about $8.6 billion for FY2026. The FY2027 request ends research, State and Private Forestry, and the Collaborative Forest Landscape Restoration Program (CFLRP). It also moves fire to the Department of the Interior. A continuing resolution (CR) runs to December 11, 2026.
+6. **The fire funding fix ends after FY2027.** Without renewal, the agency goes back to borrowing from restoration budgets to fight fire.
+7. **Reforestation has the broadest support.** In FY2025 the Forest Service replanted a record 286,641 acres. The backlog was 3.04 million acres, out of 3.66 million acres of total need. Nurseries and seed supply are the bottleneck.
+8. **Forest Inventory and Analysis (FIA) is the measurement backbone of U.S. forest carbon,** including for voluntary carbon markets. The Environmental Protection Agency (EPA) has not published the national greenhouse gas inventory since 2024. The FY2027 request ends Forest Service research funding.
+9. **The farm bill is unfinished.** The 2018 farm bill's forestry authorities ran through FY2026. The House passed H.R. 7567. The Senate bill, S. 5526, is out of committee but has had no floor vote. Both carry parts of the Fix Our Forests Act, but not its limits on lawsuits.
+10. **National forests can't sell carbon credits, and state-led management is arriving fast.** California's forest offset protocol excludes non-tribal federal land. So do the forest management methods approved by the Integrity Council for the Voluntary Carbon Market (ICVCM). By spring 2026 the Forest Service had signed 20-year shared stewardship agreements with six states and two tribes. Most are framed around timber volume. They are where carbon terms could be written in.
+
+## Plate 02: Scope
+
+The inventory covers policies that are in force, active, proposed, pending, stayed or lapsing. It also covers policies rescinded in 2025 and 2026, because their absence shapes the field now.
+
+- **Federal:** statutes, pending bills, appropriations, executive orders, regulations, agency directives and strategies, programs, partnership authorities and court cases.
+- **State and tribal:** policies that reach national forests, forest carbon finance or state-led management.
+- **International and market standards:** the Paris Agreement and the U.N. climate treaty, carbon market integrity rules, protocols, disclosure rules and trade measures.
+
+Coverage is deepest for forests and the Forest Service.
+
+## Plate 03: Forest Service groups
+
+Each policy carries one of five tags in the field `fs_nexus`. The first three make up the Forest Service group. The last two make up the non-Forest Service group.
+
+| Tag | Meaning | Examples |
 |---|---|---|
-| FS-specific | Written for, or run mainly by, the Forest Service / National Forest System | NFMA, REPLANT, Roadless Rule, CFLRP, FIA, FS grazing rule |
-| FS among several agencies | Applies to the Forest Service and other agencies or programs jointly | HFRA, Good Neighbor Authority, Fix Our Forests, fire funding fix, farm bill |
-| Cross-cutting law that binds FS | Broad national law or rule, not about forests, that the Forest Service must follow and that shapes its projects | NEPA, ESA, Clean Water Act and WOTUS, Clean Air Act, NHPA, FLPMA, the 2026 permitting law |
-| Indirect FS effect | No legal hold on the Forest Service, but shapes its budgets, markets, partners or neighbouring lands | State cap-and-trade, ICVCM rules, NRCS private-forest programs, lumber tariffs, BLM grazing rules |
-| No FS nexus | NCS policy with no realistic path to Forest Service lands or the agency | Cropland soil programs, coastal blue carbon, RGGI |
+| FS-specific | Written for the Forest Service, or run mainly by it | National Forest Management Act, REPLANT Act, Roadless Rule, FIA |
+| FS among several agencies | Applies to the Forest Service and other agencies together | Healthy Forests Restoration Act, Good Neighbor Authority, farm bill |
+| Cross-cutting law that binds FS | A national law that isn't about forests, but that the Forest Service must follow | NEPA, Endangered Species Act, Clean Water Act, Clean Air Act |
+| Indirect FS effect | No legal hold on the Forest Service, but shapes its budgets, markets, partners or neighbors | State cap-and-trade, carbon market rules, Bureau of Land Management (BLM) grazing rules |
+| No FS nexus | No realistic path to Forest Service land or the agency | Cropland soil programs, coastal blue carbon |
 
-"FS" = the first three rows; "non-FS" = the last two. Each record also has `fs_nexus_note`, one sentence on how it reaches the Forest Service, and `ecosystems`.
+Each record also has `fs_nexus_note`, one sentence on how it reaches the Forest Service, and `ecosystems`.
 
-## What is here
+## Plate 04: Field legend
+
+- **Effect on NCS:** supports, mixed, hinders, or neutral and enabling. "Mixed" usually means a policy speeds fuel work that protects carbon, but also loosens protection for mature forests or environmental review.
+- **Salience, 1 to 5:** how central the policy is to NCS right now. 5 means know it cold.
+- **Confidence:** how sure Interface is that the status is current.
+  - **High:** checked against a primary or recent authoritative source.
+  - **Medium:** checked against reputable secondary sources or search results.
+  - **Low:** current status not confirmed. See `GAPS-AND-VERIFICATION.md`.
+
+## Plate 05: What is here
+
 | Path | What it is |
 |---|---|
-| `INDEX.md` | Every policy by type with status, NCS effect, salience and confidence |
-| `policies/<type>/<id>.md` | One brief per policy: status, what it is, why it matters for NCS/USFS, key provisions, numbers, 2025-26 developments, what to watch, related policies, sources, a self-test question |
-| `WATCHLIST-2027.md` | What to watch next for every salience 4-5 policy |
-| `SOURCES.md` | All unique sources, with the policies each supports |
-| `GAPS-AND-VERIFICATION.md` | What is thin, unverified or missing, and known conflicts |
-| `data/NCS_Policy_Inventory.xlsx`, `inventory.csv`, `inventory.json` | The full inventory as data (one row per policy) |
+| `INDEX.md` | Every policy by type, with its Forest Service tag, status, effect, salience and confidence |
+| `policies/<type>/<id>.md` | One brief per policy: status, what it is, why it matters, key provisions and numbers, 2025 to 2026 changes, what to watch, related policies, sources and a self-test question |
+| `WATCHLIST-2027.md` | What to watch next for each salience 4 or 5 policy |
+| `SOURCES.md` | Every source, with the policies it supports |
+| `GAPS-AND-VERIFICATION.md` | What is thin, unconfirmed or missing |
+| `data/` | The inventory as a spreadsheet, CSV and JSON, one row per policy |
 
-## Field legend
-- **NCS effect:** Supports / Mixed / Hinders / Neutral-enabling, judged for forest NCS outcomes (carbon kept on the land, reforestation, measurement, markets). Mixed usually means "speeds fuels work that protects carbon, but also loosens protection of mature stands or review."
-- **Salience 1-5:** how central the policy is to scaling NCS in the Forest Service right now. 5 = know it cold.
-- **Confidence:** how sure we are the status is current as of Dec 6, 2026. High = checked against a primary or recent authoritative source; Medium = checked against reputable secondary sources or search results; Low = could not confirm current status (see the gaps file).
+## Plate 06: Method
 
-## Method
-Five research lanes ran in parallel on Dec 6, 2026, followed by a gap-fill and verification pass the same day. On Dec 8 three more lanes added agricultural soils and grasslands, wetlands and coastal carbon, and broad environmental laws that bind the Forest Service, and every record was tagged by Forest Service connection and ecosystem (statutes; legislation and appropriations; executive and regulatory actions and litigation; federal programs; state, tribal and international), each checking 2025-2026 status with web sources. Records were then merged, de-duplicated and cross-linked. This builds on the project's earlier research synthesis and foresight doc and the VCI prep brief. It is a desk inventory, not legal advice; check primary text before relying on any detail.
+Interface built this inventory from December 6 to 8, 2026, in three passes.
 
-## Ten things to know cold
-1. **Timber output is now the headline federal mandate.** EO 14225, the emergency determination on ~112M acres and OBBBA's +250 MMBF-a-year sale requirement (FY26-34) all push volume. Carbon is not a stated objective anywhere in current federal forest policy.
-2. **Review and litigation are much narrower.** USDA's NEPA rule (final Apr 3, 2026), CEQ regs gone, Seven County (2025), the new objection rule, and the 2026 permitting law's 150-day lawsuit window change how any carbon argument can be made on a project.
-3. **The Roadless rescission (proposed Aug 2026, ~44.7M acres) is the largest pending change to protected carbon stocks.** No final rule yet.
-4. **The reorganization is stayed (Oct 13, 2026), not dead.** It would move HQ to Salt Lake City, replace regions with state directors and consolidate research; the appeal is at the Ninth Circuit.
-5. **Money is the real battlefield.** FY26 enacted ~$8.6B for USFS; the FY27 request zeroes R&D, State & Private Forestry and CFLRP and moves fire to Interior. A CR runs to Dec 11; another CR into spring 2027 is expected.
-6. **The fire funding fix expires after FY2027.** Without renewal, fire borrowing returns and eats restoration budgets.
-7. **Reforestation is the consensus pathway.** REPLANT and the Reforestation Trust Fund paid for a record 286,641 acres in FY2025 against a 3.04M-acre backlog (3.66M acres total need); nurseries and seed are the bottleneck.
-8. **FIA is the measurement backbone of US forest carbon,** including for voluntary markets (Verra VM0045 baselines). EPA has not published the national GHG inventory since 2024, and the FY27 request zeroes USFS research.
-9. **The farm bill is unfinished.** 2018 authorities ran through FY2026; the House passed H.R. 7567, the Senate bill S. 5526 is reported but not passed. Both carry parts of Fix Our Forests (CEs, Cottonwood fix), not its litigation limits.
-10. **Federal forest land is locked out of carbon markets, and the state-led model is arriving fast.** CARB's forest protocol and ICVCM's approved forest management methods exclude non-tribal federal land. Meanwhile the Forest Service signed 20-year shared stewardship agreements with six states and two tribes by spring 2026 (Idaho, Alaska, New Mexico, Wyoming and others), mostly framed around timber volume. Those agreements are where carbon terms could be written in.
+1. **Federal and international policy.** Five research passes covered statutes; bills and appropriations; executive actions, rules and court cases; federal programs; and state, tribal and international policy.
+2. **Gaps and checks.** A second pass checked status and filled gaps.
+3. **The rest of NCS.** A third pass added farm soils and grasslands, wetlands and coasts, and national laws that bind the Forest Service. It also tagged every policy by Forest Service tie and ecosystem.
+
+Each pass checked 2025 and 2026 status against web sources. Every brief lists its sources.
+
+## Plate 07: Abbreviations
+
+| Short form | Full name |
+|---|---|
+| ACEP | Agricultural Conservation Easement Program |
+| BLM | Bureau of Land Management |
+| CE | Categorical exclusion (a class of action exempt from detailed NEPA review) |
+| CEQ | Council on Environmental Quality |
+| CFLRP | Collaborative Forest Landscape Restoration Program |
+| CR | Continuing resolution |
+| CRA | Congressional Review Act |
+| CRP | Conservation Reserve Program |
+| CSP | Conservation Stewardship Program |
+| CWA | Clean Water Act |
+| EO | Executive order |
+| EQIP | Environmental Quality Incentives Program |
+| ESA | Endangered Species Act |
+| FIA | Forest Inventory and Analysis |
+| FLPMA | Federal Land Policy and Management Act |
+| FS | USDA Forest Service |
+| FY | Fiscal year (October 1 to September 30) |
+| GNA | Good Neighbor Authority |
+| HFRA | Healthy Forests Restoration Act |
+| ICVCM | Integrity Council for the Voluntary Carbon Market |
+| IIJA | Infrastructure Investment and Jobs Act (2021) |
+| IRA | Inflation Reduction Act (2022) |
+| LWCF | Land and Water Conservation Fund |
+| NCS | Natural climate solutions |
+| NEPA | National Environmental Policy Act |
+| NFMA | National Forest Management Act |
+| NFS | National Forest System |
+| NHPA | National Historic Preservation Act |
+| NRCS | Natural Resources Conservation Service |
+| OBBBA | One Big Beautiful Bill Act (2025) |
+| RGGI | Regional Greenhouse Gas Initiative |
+| USDA | U.S. Department of Agriculture |
+| WOTUS | Waters of the United States (the reach of the Clean Water Act) |

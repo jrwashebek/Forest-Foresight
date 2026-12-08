@@ -1,6 +1,8 @@
 # USFS Reforestation / RTF & nurseries
 **National Forest Reforestation Program funded by the Reforestation Trust Fund (as expanded by the REPLANT Act) and USFS nursery system**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Workforce & capacity |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Active; FY2025 REPLANT report shows record 286,641 acres reforested and a 3.04M-acre backlog at end of FY2025, funded largely by the uncapped Reforestation Trust Fund (tariff receipts).
+**Status (as of December 8, 2026):** Active; FY2025 REPLANT report shows record 286,641 acres reforested and a 3.04M-acre backlog at end of FY2025, funded largely by the uncapped Reforestation Trust Fund (tariff receipts).
 
 ## What it is
 The Reforestation Trust Fund (1980) channels wood-product tariff receipts to national forest reforestation; the 2021 REPLANT Act (in IIJA) removed the $30M/yr cap, letting the fund reach up to roughly $100M+/yr, and required a backlog plan. The Forest Service uses it with its six nurseries and two seed facilities to replant after fire, insects and disease.

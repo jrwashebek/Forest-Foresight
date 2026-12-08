@@ -1,6 +1,8 @@
 # Fix Our Forests Act (FOFA)
 **Fix Our Forests Act (H.R. 471 / S. 1462, 119th Congress)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Planning & environmental review, Improved forest management, Measurement & inventory, Urban & community forests |
 | Lands | National Forest System, Other federal, All lands |
 
-**Status (as of Dec 6, 2026):** H.R. 471 passed the House 279-141 on Jan 23, 2025; S. 1462 (Curtis-Hickenlooper) was approved 18-5 by Senate Agriculture on Oct 21, 2025 and has sat on the Senate calendar since Oct 27, 2025 with no floor vote; the White House issued a supportive SAP Aug 10, 2026; parts are carried in both farm bills.
+**Status (as of December 8, 2026):** H.R. 471 passed the House 279-141 on Jan 23, 2025; S. 1462 (Curtis-Hickenlooper) was approved 18-5 by Senate Agriculture on Oct 21, 2025 and has sat on the Senate calendar since Oct 27, 2025 with no floor vote; the White House issued a supportive SAP Aug 10, 2026; parts are carried in both farm bills.
 
 ## What it is
 FOFA is the main bipartisan wildfire and forest-management bill of the 119th Congress. It designates high-risk 'fireshed' management areas, creates a Fireshed Center/wildfire intelligence center coordinating federal agencies, expands categorical exclusions, limits litigation, reverses Cottonwood and creates a community wildfire risk reduction program.

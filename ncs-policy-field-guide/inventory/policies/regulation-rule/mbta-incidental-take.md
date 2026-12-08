@@ -1,6 +1,8 @@
 # MBTA incidental take
 **Migratory Bird Treaty Act of 1918 (16 U.S.C. 703-712): incidental take interpretation (Solicitor's Opinion M-37085, 2025)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Fire & fuels, Planning & environmental review |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Since Apr 11, 2025, Solicitor's Opinion M-37085 has reinstated the 2017 view (M-37050) that the MBTA does not prohibit incidental take. FWS withdrew the 2021 incidental-take ANPRM and Biden-era proposal (Apr 21, 2025) and Director's Order 225. No new codifying regulation was found as of Dec 2026.
+**Status (as of December 8, 2026):** Since Apr 11, 2025, Solicitor's Opinion M-37085 has reinstated the 2017 view (M-37050) that the MBTA does not prohibit incidental take. FWS withdrew the 2021 incidental-take ANPRM and Biden-era proposal (Apr 21, 2025) and Director's Order 225. No new codifying regulation was found as of Dec 2026.
 
 ## What it is
 The MBTA makes it unlawful to 'take' or kill migratory birds without authorization. Whether that covers incidental deaths from lawful activity has swung between administrations: the 2017 M-Opinion and 2021 rule said no, Biden restored liability in 2021, and Interior reinstated the narrow reading in April 2025 under Secretary's Order 3418.

@@ -1,6 +1,8 @@
 # Forest Legacy Program
 **Forest Legacy Program**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Private & family forests |
 | Lands | Private, State |
 
-**Status (as of Dec 6, 2026):** Active and funded by mandatory LWCF/Great American Outdoors Act dollars ($88.1M FY2026; $92.3M in FY2027 request, the only S&PF line the request keeps); FY2028 project solicitation issued in 2026.
+**Status (as of December 8, 2026):** Active and funded by mandatory LWCF/Great American Outdoors Act dollars ($88.1M FY2026; $92.3M in FY2027 request, the only S&PF line the request keeps); FY2028 project solicitation issued in 2026.
 
 ## What it is
 Created by the 1990 farm bill, Forest Legacy funds conservation easements and fee acquisitions (up to 75% federal share) to keep environmentally important private forests from being converted to non-forest uses. Projects are nominated by states and ranked nationally.

@@ -1,6 +1,8 @@
 # Congressional limits on USFS reorg
 **Congressional limits on USDA/Forest Service reorganization (FY2026 minibus provisions; FY2027 and farm bill amendments)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,13 +18,13 @@
 | NCS pathways | Workforce & capacity, Measurement & inventory |
 | Lands | National Forest System, All lands |
 
-**Status (as of Dec 6, 2026):** The FY2026 Interior/CJS/Energy-Water minibus (P.L. 119-74, Jan 2026) rejected deep cuts and limited agency reorganizations; House Democrats offered amendments to H.R. 7567 (Apr 2026) and FY2027 bills (May 2026) to block the USFS HQ move to Salt Lake City, which was not adopted; the move is now stayed by court order (Oct 14, 2026).
+**Status (as of December 8, 2026):** The FY2026 Interior/CJS/Energy-Water minibus (P.L. 119-74, Jan 2026) rejected deep cuts and limited agency reorganizations; House Democrats offered amendments to H.R. 7567 (Apr 2026) and FY2027 bills (May 2026) to block the USFS HQ move to Salt Lake City, which was not adopted; the move is now stayed by court order (Oct 14, 2026).
 
 ## What it is
 Congress has used appropriations language (reprogramming and notification limits) rather than standalone bills to constrain the USDA reorganization announced in 2025-2026, which would move USFS HQ to Salt Lake City, cut regional offices and consolidate research at Fort Collins.
 
 ## Why it matters for NCS and the Forest Service
-The reorganization would disrupt research stations, FIA and the S&PF staff that deliver NCS; whether a CR or omnibus continues or tightens reorganization limits shapes the agency the new Chief inherits.
+The reorganization would break up research stations, FIA and the S&PF staff that deliver NCS; whether a CR or omnibus continues or tightens reorganization limits shapes the agency the new Chief inherits.
 
 ## Key provisions
 - FY2026 minibus: limits on agency reorganizations and reprogramming without notice

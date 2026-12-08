@@ -1,6 +1,8 @@
 # Conservation Reserve Program (CRP)
 **Conservation Reserve Program (incl. tree planting, riparian forest buffer and wildlife habitat practices)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Agricultural soils & practices, Grasslands & rangelands, Wetlands, peatlands & coastal carbon, Private & family forests |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** CRP enrollment authority expired at the end of FY2026 (Sept 30, 2026) after three one-year extensions; no new enrollments or re-enrollments until Congress acts (CRS IF12024, Nov 2026).
+**Status (as of December 8, 2026):** CRP enrollment authority expired at the end of FY2026 (Sept 30, 2026) after three one-year extensions; no new enrollments or re-enrollments until Congress acts (CRS IF12024, Nov 2026).
 
 ## What it is
 CRP pays farmers annual rent to retire environmentally sensitive cropland for 10-15 years, including conversion to trees (hardwood, longleaf pine, riparian buffers) and grasslands. Acreage was capped at 27M acres in FY2026.

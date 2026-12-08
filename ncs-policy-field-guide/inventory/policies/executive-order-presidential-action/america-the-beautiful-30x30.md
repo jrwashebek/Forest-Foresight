@@ -1,6 +1,8 @@
 # 30x30 / America the Beautiful
 **America the Beautiful / 30x30 conservation initiative (EO 14008 Sec. 216)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Private & family forests |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** EO 14008 was revoked on Jan 20, 2025 by Sec. 4(a) of EO 14154, ending the 30x30 goal; replaced in tone by the July 2025 'Make America Beautiful Again' Commission.
+**Status (as of December 8, 2026):** EO 14008 was revoked on Jan 20, 2025 by Sec. 4(a) of EO 14154, ending the 30x30 goal; replaced in tone by the July 2025 'Make America Beautiful Again' Commission.
 
 ## What it is
 The 2021 initiative set a goal to conserve 30% of US lands and waters by 2030, including an American Conservation and Stewardship Atlas. It was abandoned when its source EO was revoked in January 2025.

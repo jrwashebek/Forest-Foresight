@@ -1,6 +1,8 @@
 # Everglades restoration (CERP)
 **Comprehensive Everglades Restoration Plan (CERP, WRDA 2000) and South Florida Ecosystem Restoration**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon |
 | Lands | Other federal, State, Private |
 
-**Status (as of Dec 6, 2026):** Active; 2025 federal-state agreements let Florida accelerate the EAA Reservoir (completion moved from 2034 to 2029) backed by more than $2B in federal funds, and the House FY2026 Energy & Water bill carried $461M for Corps Everglades construction (final FY2026 figure not verified).
+**Status (as of December 8, 2026):** Active; 2025 federal-state agreements let Florida accelerate the EAA Reservoir (completion moved from 2034 to 2029) backed by more than $2B in federal funds, and the House FY2026 Energy & Water bill carried $461M for Corps Everglades construction (final FY2026 figure not verified).
 
 ## What it is
 CERP is a 50/50 federal-state plan with more than 60 projects to restore the quantity, quality, timing and distribution of water across the Everglades. The EAA Reservoir is its centerpiece for sending clean water south.

@@ -1,6 +1,8 @@
 # California SB 901 GGRF forest funding
 **California SB 901 (2018) wildfire and forest resilience funding and forest management provisions**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Reforestation |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** The fixed $200M/yr GGRF forest health allocation became a variable 'up to $200M' tier under SB 840 from 2026-27, estimated at $142M for 2026-27 and sunsetting June 30, 2029; LAO warned it could fall to zero.
+**Status (as of December 8, 2026):** The fixed $200M/yr GGRF forest health allocation became a variable 'up to $200M' tier under SB 840 from 2026-27, estimated at $142M for 2026-27 and sunsetting June 30, 2029; LAO warned it could fall to zero.
 
 ## What it is
 SB 901 committed $200M a year from cap-and-trade proceeds for five years (later extended) to CAL FIRE for healthy forest and fire prevention programs, and streamlined forest management permits. Under the 2025 reauthorization this became a third-tier, revenue-dependent allocation.

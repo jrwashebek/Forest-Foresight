@@ -1,6 +1,8 @@
 # SBTi FLAG & Net-Zero v2
 **Science Based Targets initiative: Forest, Land and Agriculture (FLAG) guidance and Corporate Net-Zero Standard v2**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Wood products & biomass, Agricultural soils & practices, Grasslands & rangelands |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** SBTi published updated FLAG guidance with a planned 2027 shift to the GHG Protocol Land Sector and Removals Standard, has opened a FLAG v2 revision, and published Corporate Net-Zero Standard v2.0; exact 2026 dates were not verified.
+**Status (as of December 8, 2026):** SBTi published updated FLAG guidance with a planned 2027 shift to the GHG Protocol Land Sector and Removals Standard, has opened a FLAG v2 revision, and published Corporate Net-Zero Standard v2.0; exact 2026 dates were not verified.
 
 ## What it is
 FLAG guidance requires land-intensive companies to set separate land-sector targets, counting land-based removals within their value chains and requiring no-deforestation commitments. It largely excludes buying offsets toward targets.

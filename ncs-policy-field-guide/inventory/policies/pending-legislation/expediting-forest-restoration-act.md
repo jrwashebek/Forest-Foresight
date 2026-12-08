@@ -1,6 +1,8 @@
 # Expediting Forest Restoration Act
 **Expediting Forest Restoration and Recovery Act of 2025 (S. 449)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Planning & environmental review, Improved forest management |
 | Lands | National Forest System, State |
 
-**Status (as of Dec 6, 2026):** Introduced Feb 5, 2025 by Majority Leader Thune (cosponsor Risch) and referred to Senate Agriculture; no further action found as of Dec 2026. Related provisions may be carried in farm bill or Fix Our Forests vehicles.
+**Status (as of December 8, 2026):** Introduced Feb 5, 2025 by Majority Leader Thune (cosponsor Risch) and referred to Senate Agriculture; no further action found as of Dec 2026. Related provisions may be carried in farm bill or Fix Our Forests vehicles.
 
 ## What it is
 S. 449 would amend the Healthy Forests Restoration Act of 2003 to speed hazardous-fuel and insect-and-disease risk reduction projects on certain National Forest System lands. It would also change how states keep and use Good Neighbor Authority timber sale revenue.

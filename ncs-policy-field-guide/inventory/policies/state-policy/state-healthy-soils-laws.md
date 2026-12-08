@@ -1,6 +1,8 @@
 # State healthy soils laws
 **State healthy soils statutes and programs (e.g., NY Soil Health and Climate Resiliency Act, Colorado Soil Health Program/STAR, Maryland Healthy Soils Program, Washington Sustainable Farms and Fields, New Mexico Healthy Soil Act)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Grasslands & rangelands |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** These programs remain active as of 2026, funded mainly through annual state appropriations, but no comprehensive 2026 status survey was found and funding levels vary year to year.
+**Status (as of December 8, 2026):** These programs remain active as of 2026, funded mainly through annual state appropriations, but no comprehensive 2026 status survey was found and funding levels vary year to year.
 
 ## What it is
 At least a dozen states have laws or programs to fund or promote soil health. Examples: Maryland Healthy Soils Program (2017), New Mexico Healthy Soil Act (2019), Washington Sustainable Farms and Fields (2020), New York's Soil Health and Climate Resiliency Act (Ag & Markets Law §151-m, 2022), and Colorado's Soil Health Program/STAR (HB21-1181), which grew with a ~$25M USDA PCSC-funded multi-state expansion.

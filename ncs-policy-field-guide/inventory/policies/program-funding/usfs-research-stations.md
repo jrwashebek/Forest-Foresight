@@ -1,6 +1,8 @@
 # USFS R&D stations & closures
 **USFS Research & Development stations and labs (Northern, Rocky Mountain, Pacific Northwest, Southern and other stations; Forest Products Laboratory) and their consolidation**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Fire & fuels, Mature & old-growth carbon, Wood products & biomass, Workforce & capacity |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Funded in FY2026 (~$309M discretionary) but the FY2027 request zeroes Forest & Rangeland Research; Sep 3, 2026 USFS said it would close 23 R&D facilities (41 others spared) as part of a reorganization consolidating research in Fort Collins, which a federal court stayed on Oct 14, 2026.
+**Status (as of December 8, 2026):** Funded in FY2026 (~$309M discretionary) but the FY2027 request zeroes Forest & Rangeland Research; Sep 3, 2026 USFS said it would close 23 R&D facilities (41 others spared) as part of a reorganization consolidating research in Fort Collins, which a federal court stayed on Oct 14, 2026.
 
 ## What it is
 Forest Service R&D (authorized by the McSweeney-McNary Act of 1928 and the Forest and Rangeland Renewable Resources Research Act of 1978) runs regional research stations, the Forest Products Laboratory in Madison, fire labs and ~80 experimental forests. It produces the science for fire behavior, carbon accounting, reforestation and wood products.

@@ -1,6 +1,8 @@
 # Tongass roadless
 **Roadless Rule application to Alaska's Tongass National Forest (2020 Alaska exemption; 2023 restoration; included in 2026 rescission)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Mature & old-growth carbon, Tribal & co-stewardship |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Roadless protections restored to the Tongass in Jan 2023 remain in force, but the Aug 20, 2026 nationwide rescission proposal would remove them; final action pending.
+**Status (as of December 8, 2026):** Roadless protections restored to the Tongass in Jan 2023 remain in force, but the Aug 20, 2026 nationwide rescission proposal would remove them; final action pending.
 
 ## What it is
 The 2020 Alaska Roadless Rule exempted the Tongass's ~9.2M roadless acres; USDA reversed that in January 2023, restoring the 2001 rule there. The 2026 proposal would rescind roadless protection across Alaska as well as nationally.

@@ -1,6 +1,8 @@
 # USDA Soil Carbon Monitoring Network
 **NRCS Soil Carbon Monitoring and Research Network (IRA §21002(a)(2))**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Agricultural soils & practices, Grasslands & rangelands |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Nominally active: sampling began FY2024 with full implementation planned FY2026-2030, but the NRCS page has been 'under review' since May 20, 2025 and no 2026 progress report was found.
+**Status (as of December 8, 2026):** Nominally active: sampling began FY2024 with full implementation planned FY2026-2030, but the NRCS page has been 'under review' since May 20, 2025 and no 2026 progress report was found.
 
 ## What it is
 A national network of permanent soil-sampling sites set up with IRA greenhouse-gas quantification money to measure soil organic carbon over time. Samples go to NRCS soil survey offices and the National Carbon Assessment Laboratory, with resampling every 5-10 years from FY2030.

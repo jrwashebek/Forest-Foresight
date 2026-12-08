@@ -1,6 +1,8 @@
 # Tribal forest offsets (CA program)
 **Tribal forest carbon projects in California's compliance offset program (e.g., Yurok Tribe, Round Valley Indian Tribes) and CARB tribal listing requirements**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Tribal policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Tribal & co-stewardship, Improved forest management, Avoided conversion & land protection |
 | Lands | Tribal |
 
-**Status (as of Dec 6, 2026):** Tribal projects remain active under CARB's US Forest protocol and its tribal listing rules (limited sovereign immunity waiver); the 2025 extension of cap-and-invest to 2045 renewed demand, while tribes weigh tradeoffs.
+**Status (as of December 8, 2026):** Tribal projects remain active under CARB's US Forest protocol and its tribal listing rules (limited sovereign immunity waiver); the 2025 extension of cap-and-invest to 2045 renewed demand, while tribes weigh tradeoffs.
 
 ## What it is
 Tribes such as the Yurok and Round Valley Indian Tribes earn compliance offsets from improved forest management on tribal and trust lands. The Yurok used offset revenue to buy back tens of thousands of acres of ancestral land, and Round Valley's was the first compliance forest project on Native trust land.

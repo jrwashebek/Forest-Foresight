@@ -1,6 +1,8 @@
 # US Climate Alliance NWL
 **U.S. Climate Alliance Natural and Working Lands Initiative and Challenge**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Reforestation, Urban & community forests, Agricultural soils & practices, Grasslands & rangelands, Wetlands, peatlands & coastal carbon, Avoided conversion & land protection |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Active; the Alliance's 2025 annual report (Oct 2025) reports member-state NWL actions, and partners such as American Forests have joined its NWL Challenge; no 2026 change was confirmed.
+**Status (as of December 8, 2026):** Active; the Alliance's 2025 annual report (Oct 2025) reports member-state NWL actions, and partners such as American Forests have joined its NWL Challenge; no 2026 change was confirmed.
 
 ## What it is
 A bipartisan coalition of about two dozen governors committed to Paris-aligned targets, with a Natural and Working Lands initiative that helps states inventory land carbon, set NWL goals, and build programs. The NWL Challenge invites states and partners to commit to sequestration actions.

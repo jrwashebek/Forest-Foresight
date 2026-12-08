@@ -1,6 +1,8 @@
 # ACEP Wetland Reserve Easements
 **Agricultural Conservation Easement Program, Wetland Reserve Easements (ACEP-WRE)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Avoided conversion & land protection, Agricultural soils & practices |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Active; ACEP authority runs through FY2031 and the 2025 reconciliation law (P.L. 119-21) repealed unobligated IRA conservation funds but added increasing mandatory easement funding (NRCS cites more than $4B for ACEP through FY2031).
+**Status (as of December 8, 2026):** Active; ACEP authority runs through FY2031 and the 2025 reconciliation law (P.L. 119-21) repealed unobligated IRA conservation funds but added increasing mandatory easement funding (NRCS cites more than $4B for ACEP through FY2031).
 
 ## What it is
 WRE buys permanent or 30-year easements (or tribal 30-year contracts) on farmed or converted wetlands and pays to restore hydrology and vegetation, often bottomland hardwood forest. It succeeded the Wetlands Reserve Program and is the largest federal private-land wetland restoration program.

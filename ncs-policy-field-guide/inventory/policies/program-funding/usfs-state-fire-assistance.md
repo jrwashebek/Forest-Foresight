@@ -1,6 +1,8 @@
 # State & Volunteer Fire Assistance
 **State Fire Assistance and Volunteer Fire Assistance (USFS State & Private Forestry)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Workforce & capacity |
 | Lands | State, Private |
 
-**Status (as of Dec 6, 2026):** Funded in FY2026 ($76M SFA, $21M VFA); the FY2027 request zeroes them in USFS and transfers legacy activities to Interior's US Wildland Fire Service.
+**Status (as of December 8, 2026):** Funded in FY2026 ($76M SFA, $21M VFA); the FY2027 request zeroes them in USFS and transfers legacy activities to Interior's US Wildland Fire Service.
 
 ## What it is
 SFA provides cost-shared grants to state forestry agencies for wildfire preparedness, mitigation and hazardous fuels on non-federal land; VFA equips and trains rural volunteer fire departments.

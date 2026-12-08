@@ -1,6 +1,8 @@
 # EO 14154 Unleashing Energy
 **Executive Order 14154, Unleashing American Energy (incl. revocation of Biden climate EOs and social cost of carbon guidance)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Measurement & inventory, Mature & old-growth carbon, Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Signed Jan 20, 2025 (FR doc 2025-01956, Jan 29, 2025); in force: Sec. 4(a) revoked 12 Biden EOs including EO 14008 and EO 14072, and its NEPA directive underpins CEQ's 2025-2026 rescission of NEPA regulations.
+**Status (as of December 8, 2026):** Signed Jan 20, 2025 (FR doc 2025-01956, Jan 29, 2025); in force: Sec. 4(a) revoked 12 Biden EOs including EO 14008 and EO 14072, and its NEPA directive underpins CEQ's 2025-2026 rescission of NEPA regulations.
 
 ## What it is
 Declares a policy of maximizing domestic energy and land-resource production; Sec. 4(a) revokes 12 Biden climate/conservation orders including EO 14008 (Tackling the Climate Crisis, which created 30x30) and EO 14072 (Strengthening the Nation's Forests); disbands the Interagency Working Group on the Social Cost of Greenhouse Gases and withdraws its estimates; directs CEQ to rescind its NEPA regulations; and Sec. 7 pauses disbursement of IRA and IIJA funds pending review.

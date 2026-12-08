@@ -1,6 +1,8 @@
 # Emergency-logging suits
 **Challenges to emergency-authority logging projects: Mountaintrue v. U.S. Forest Service (W.D.N.C.) and Klamath Forest Alliance v. Jones (E.D. Cal.)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Fire & fuels, Mature & old-growth carbon |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Pending: both filed November 2025 (Nov 6 and Nov 25) challenging projects approved under the April 2025 emergency determination; outcomes not verified as of Dec 2026.
+**Status (as of December 8, 2026):** Pending: both filed November 2025 (Nov 6 and Nov 25) challenging projects approved under the April 2025 emergency determination; outcomes not verified as of Dec 2026.
 
 ## What it is
 Mountaintrue and CBD challenge the Poplar salvage sale on the Pisgah NF (post-Helene) for extending into healthy forest; Klamath Forest Alliance and others challenge emergency logging outside burn areas in Shasta-Trinity NF spotted owl habitat based on prospective fire risk.

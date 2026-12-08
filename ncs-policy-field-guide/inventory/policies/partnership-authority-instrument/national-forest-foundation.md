@@ -1,6 +1,8 @@
 # National Forest Foundation
 **National Forest Foundation (congressionally chartered; National Forest Foundation Act, P.L. 101-593) and NFF-USFS Master Stewardship Agreement**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Fire & fuels, Carbon markets & finance, Workforce & capacity, Improved forest management |
 | Lands | National Forest System, All lands |
 
-**Status (as of Dec 6, 2026):** Active: NFF is the Forest Service's congressionally chartered nonprofit partner and runs a 20-year Master Stewardship Agreement supporting Wildfire Crisis Strategy landscapes (page updated Jan 29, 2026). The agreement's signing date was not confirmed.
+**Status (as of December 8, 2026):** Active: NFF is the Forest Service's congressionally chartered nonprofit partner and runs a 20-year Master Stewardship Agreement supporting Wildfire Crisis Strategy landscapes (page updated Jan 29, 2026). The agreement's signing date was not confirmed.
 
 ## What it is
 Congress chartered the National Forest Foundation in 1990 to raise private funds and work with the Forest Service on conservation and restoration of national forests. NFF runs tree-planting and reforestation campaigns, collaborative-group support, and on-the-ground restoration contracts. Its 20-year Master Stewardship Agreement with USFS lets it plan and deliver fuels and restoration work in priority Wildfire Crisis Strategy landscapes, starting with a roughly $30M project agreement.

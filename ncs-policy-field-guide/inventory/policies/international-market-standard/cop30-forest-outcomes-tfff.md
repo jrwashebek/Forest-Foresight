@@ -1,6 +1,8 @@
 # COP30 forests & TFFF
 **COP30 (Belém, Nov 2025) forest outcomes: Tropical Forest Forever Facility, land tenure pledges, and Glasgow-era forest commitments**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Carbon markets & finance, Tribal & co-stewardship |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** TFFF launched at COP30 (ended Nov 22, 2025) with $6.7B pledged by Brazil, Indonesia, France, Germany and Norway against a $25B initial target; the US did not pledge.
+**Status (as of December 8, 2026):** TFFF launched at COP30 (ended Nov 22, 2025) with $6.7B pledged by Brazil, Indonesia, France, Germany and Norway against a $25B initial target; the US did not pledge.
 
 ## What it is
 COP30 launched the Tropical Forest Forever Facility to pay countries per hectare of standing tropical forest, renewed the Forest and Land Tenure pledge ($1.8B through 2030), and saw a call to action on wildfires. It did not adopt a global roadmap to end deforestation, which Brazil plans to develop outside formal talks.

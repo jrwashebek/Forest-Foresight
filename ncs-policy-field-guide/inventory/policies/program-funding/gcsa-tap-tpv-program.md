@@ -1,6 +1,8 @@
 # USDA GHG TAP/TPV program
 **Greenhouse Gas Technical Assistance Provider and Third-Party Verifier Program (Growing Climate Solutions Act)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Measurement & inventory, Private & family forests, Agricultural soils & practices, Grasslands & rangelands |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** Stood up in January 2025 (initial TAP/TPV appointments announced Jan 7, 2025), but AMS's program page shows no update or protocol list since 2024-early 2025 and no visible 2025-2026 activity; status uncertain.
+**Status (as of December 8, 2026):** Stood up in January 2025 (initial TAP/TPV appointments announced Jan 7, 2025), but AMS's program page shows no update or protocol list since 2024-early 2025 and no visible 2025-2026 activity; status uncertain.
 
 ## What it is
 Authorized by the Growing Climate Solutions Act (enacted in the FY2023 omnibus), the program lets USDA recognize technical assistance providers and third-party verifiers and list widely accepted protocols for agricultural and forestry carbon credits, with an advisory council.

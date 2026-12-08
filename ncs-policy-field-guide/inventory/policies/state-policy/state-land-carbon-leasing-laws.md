@@ -1,6 +1,8 @@
 # State-land carbon lease laws
 **State laws enabling or restricting carbon projects and carbon leases on state lands (e.g., New Hampshire 2026 prohibition; Colorado State Land Board biological carbon program; Washington DNR authority)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Avoided conversion & land protection |
 | Lands | State |
 
-**Status (as of Dec 6, 2026):** Mixed trend: New Hampshire enacted a law in May 2026 barring carbon sequestration projects on state and county lands, while Colorado's State Land Board has launched a biological carbon program and Washington DNR runs a carbon project.
+**Status (as of December 8, 2026):** Mixed trend: New Hampshire enacted a law in May 2026 barring carbon sequestration projects on state and county lands, while Colorado's State Land Board has launched a biological carbon program and Washington DNR runs a carbon project.
 
 ## What it is
 States are split on whether public lands may sell carbon credits or lease carbon rights. Some, like New Hampshire, now prohibit carbon sequestration projects on state and county land; others, like Colorado's State Land Board and Washington DNR, have created programs to earn carbon revenue for trust beneficiaries.

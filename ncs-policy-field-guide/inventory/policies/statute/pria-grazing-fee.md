@@ -1,6 +1,8 @@
 # PRIA / Taylor Grazing fee
 **Public Rangelands Improvement Act of 1978 (PRIA) grazing fee formula and Taylor Grazing Act of 1934 (federal grazing fee, EO 12548)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** In force; the 2026 fee of $1.69 per AUM/head month took effect Mar 1, 2026 for BLM and Forest Service lands, and the Forest Service's Nov 2026 proposal would consolidate western fee-setting.
+**Status (as of December 8, 2026):** In force; the 2026 fee of $1.69 per AUM/head month took effect Mar 1, 2026 for BLM and Forest Service lands, and the Forest Service's Nov 2026 proposal would consolidate western fee-setting.
 
 ## What it is
 The Taylor Grazing Act set up federal permitting of public-land grazing, and PRIA set the fee formula and policy to improve rangeland condition. The fee uses a 1966 base of $1.23 adjusted for lease rates, beef prices and costs, with a $1.35 floor and a 25% annual change limit.

@@ -1,6 +1,8 @@
 # Forest Inventory & Analysis (FIA)
 **Forest Inventory and Analysis (FIA) Program**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Carbon markets & finance, Improved forest management |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Operating with a reduced workforce and delayed field season after FY2026 appropriations ($32.2M FIA line in Forest & Rangeland Research); the FY2027 request zeroes the R&D account and moves FIA into the National Forest System account.
+**Status (as of December 8, 2026):** Operating with a reduced workforce and delayed field season after FY2026 appropriations ($32.2M FIA line in Forest & Rangeland Research); the FY2027 request zeroes the R&D account and moves FIA into the National Forest System account.
 
 ## What it is
 FIA is the national forest census: a permanent plot network across all ownerships that measures forest area, growth, mortality, removals and carbon. Its data underpin the forest carbon estimates in the US GHG Inventory, state forest action plans, timber supply analyses and many carbon-market baselines.

@@ -1,6 +1,8 @@
 # EU Carbon Removal Certification (CRCF)
 **EU Carbon Removals and Carbon Farming Certification Regulation (CRCF, Regulation (EU) 2024/3012) and delegated methodologies**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Agricultural soils & practices, Wetlands, peatlands & coastal carbon, Measurement & inventory |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** In force since Dec 2024; the Commission adopted permanent-removal methodologies (announced Feb 3, 2026) and carbon farming methodologies (July 10, 2026).
+**Status (as of December 8, 2026):** In force since Dec 2024; the Commission adopted permanent-removal methodologies (announced Feb 3, 2026) and carbon farming methodologies (July 10, 2026).
 
 ## What it is
 The CRCF creates a voluntary EU certification framework for permanent removals, carbon farming (temporary storage in soils and forests) and carbon storage in products, with QU.A.L.ITY criteria for quantification, additionality, long-term storage and sustainability.

@@ -1,6 +1,8 @@
 # Social cost of carbon withdrawn
 **Withdrawal of the Social Cost of Greenhouse Gases and reversion to 2003 OMB Circular A-4 (EO 14154 §6; OMB/OIRA M-25-27)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Planning & environmental review, Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** The IWG SC-GHG estimates were withdrawn and the IWG disbanded on Jan 20, 2025 (EO 14154 §6). OIRA memo M-25-27 (May 5, 2025) directs agencies to use the 2003 Circular A-4, limit GHG analysis to what statutes plainly require, and not monetize GHG effects. Still in effect Dec 2026.
+**Status (as of December 8, 2026):** The IWG SC-GHG estimates were withdrawn and the IWG disbanded on Jan 20, 2025 (EO 14154 §6). OIRA memo M-25-27 (May 5, 2025) directs agencies to use the 2003 Circular A-4, limit GHG analysis to what statutes plainly require, and not monetize GHG effects. Still in effect Dec 2026.
 
 ## What it is
 The Biden IWG's social cost of carbon (about $190/ton CO2 in EPA's 2023 estimate) let agencies count avoided emissions and stored carbon as monetized benefits. EO 14154 withdrew those estimates, and OIRA's M-25-27 tells agencies monetized GHG analysis should be 'few to none', limited to domestic effects, and done under the 2003 Circular A-4 (EO 14192 revoked EO 14094, the basis of the 2023 A-4 revision).

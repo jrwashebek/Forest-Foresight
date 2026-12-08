@@ -1,6 +1,8 @@
 # Michigan state-forest carbon project
 **Michigan DNR state forest carbon offset projects (Big Wild Forest Carbon Project with DTE Energy)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Improved forest management |
 | Lands | State |
 
-**Status (as of Dec 6, 2026):** Active; Michigan DNR and DTE Energy finalized the first carbon project on state forest land, and DNR continues to market state forest carbon credits, but the 2026 status could not be independently checked.
+**Status (as of December 8, 2026):** Active; Michigan DNR and DTE Energy finalized the first carbon project on state forest land, and DNR continues to market state forest carbon credits, but the 2026 status could not be independently checked.
 
 ## What it is
 Michigan's DNR enrolled about 100,000 acres of state forest in northern Lower Michigan in an improved forest management carbon project, selling credits to DTE Energy and committing to manage for higher carbon stocks while still harvesting. It was billed as the first such project on state forest land.

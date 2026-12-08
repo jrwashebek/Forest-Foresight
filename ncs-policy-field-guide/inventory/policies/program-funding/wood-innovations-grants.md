@@ -1,6 +1,8 @@
 # Wood Innovations & Community Wood
 **Wood Innovations Grant Program, Community Wood Energy and Wood Innovation Grant Program, and Wood Products Infrastructure Assistance**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Wood products & biomass, Fire & fuels, Workforce & capacity |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Active: Feb 18, 2026 USFS solicited up to $95M across Wood Innovations, Community Wood, and Wood Products Infrastructure Assistance (applications due Apr 22, 2026), aligned with the administration's timber-production push.
+**Status (as of December 8, 2026):** Active: Feb 18, 2026 USFS solicited up to $95M across Wood Innovations, Community Wood, and Wood Products Infrastructure Assistance (applications due Apr 22, 2026), aligned with the administration's timber-production push.
 
 ## What it is
 Competitive grants that expand markets for wood, especially low-value material from restoration and fuels work: Wood Innovations (mass timber, wood energy, market development), Community Wood (2018 farm bill Sec. 8643; capital for thermal/CHP wood energy and wood product facilities) and IIJA-funded Wood Products Infrastructure Assistance.

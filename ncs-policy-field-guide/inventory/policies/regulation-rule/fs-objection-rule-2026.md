@@ -1,6 +1,8 @@
 # USFS objection rule 2026
 **Project-Level Predecisional Administrative Review Process, final rule (36 CFR part 218)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Improved forest management, Fire & fuels |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Final rule published Oct 13, 2026 (91 FR 64760; RIN 0596-AD69) and effective Nov 12, 2026.
+**Status (as of December 8, 2026):** Final rule published Oct 13, 2026 (91 FR 64760; RIN 0596-AD69) and effective Nov 12, 2026.
 
 ## What it is
 Consolidates HFRA and non-HFRA project objection procedures, shortens comment periods to 15 days (EA) and 30 days (EIS), removes the independent reviewing officer, caps objection length and drops mandatory resolution meetings. CE'd projects, projects with no timely substantive comments and some emergency actions are exempt.

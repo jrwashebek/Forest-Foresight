@@ -1,6 +1,8 @@
 # Barrasso wildfire bill + roadless repeal
 **Wildfire Prevention Act (S. 140, Barrasso), as amended in Senate ENR to repeal the 2001 Roadless Rule**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Mature & old-growth carbon, Planning & environmental review, Improved forest management |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** On Jun 10-11, 2026, Senate ENR adopted a Sen. Mike Lee amendment to Sen. Barrasso's wildfire bill that would statutorily rescind the 2001 Roadless Rule, and advanced it along party lines; no floor vote as of Dec 2026. The identification of the vehicle as S. 140 is inferred from Barrasso's 'Wildfire Prevention Act' and is not confirmed.
+**Status (as of December 8, 2026):** On Jun 10-11, 2026, Senate ENR adopted a Sen. Mike Lee amendment to Sen. Barrasso's wildfire bill that would statutorily rescind the 2001 Roadless Rule, and advanced it along party lines; no floor vote as of Dec 2026. The identification of the vehicle as S. 140 is inferred from Barrasso's 'Wildfire Prevention Act' and is not confirmed.
 
 ## What it is
 Barrasso's Wildfire Prevention Act targets wildfire risk reduction and forest health; at the June 2026 ENR markup, Republicans attached Lee's amendment to eliminate the Roadless Rule by statute, which would remove protections on about 45 million acres.

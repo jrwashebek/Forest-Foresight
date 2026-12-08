@@ -1,6 +1,8 @@
 # USDA entity-scale GHG methods
 **Quantifying Greenhouse Gas Fluxes in Agriculture and Forestry: Methods for Entity-Scale Inventory (USDA Technical Bulletin 1939, 2nd ed., 2024)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Carbon markets & finance, Private & family forests, Agricultural soils & practices, Grasslands & rangelands, Wetlands, peatlands & coastal carbon |
 | Lands | Private, Tribal, All lands |
 
-**Status (as of Dec 6, 2026):** The 2024 second edition remains posted, but since May 20, 2025 USDA has labeled the site 'under review and content may change'; no revision or withdrawal had been published as of Nov 2026.
+**Status (as of December 8, 2026):** The 2024 second edition remains posted, but since May 20, 2025 USDA has labeled the site 'under review and content may change'; no revision or withdrawal had been published as of Nov 2026.
 
 ## What it is
 USDA's entity-scale methods report gives science-based methods for farms, ranches and forest owners to estimate greenhouse gas emissions and removals at the scale of a single operation or landholding. The 2024 update (Hanson, Itle and Edquist, TB-1939) revises the original 2014 guidelines and includes a chapter on managed forest systems (Ch. 5). It underpins USDA tools such as COMET and is a reference for the Growing Climate Solutions Act protocol work.

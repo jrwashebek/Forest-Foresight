@@ -1,6 +1,8 @@
 # 2018 Farm Bill (forestry title)
 **Agriculture Improvement Act of 2018 (P.L. 115-334), Title VIII Forestry, as extended**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Wood products & biomass, Tribal & co-stewardship, Private & family forests, Measurement & inventory, Agricultural soils & practices, Grasslands & rangelands, Wetlands, peatlands & coastal carbon |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Authorities extended three times by one-year extensions, most recently through FY2026 (Sept 30, 2026) by P.L. 119-37 Div. E §5002 (Nov 2025); a new farm bill (House H.R. 7567; Senate S. 5526) was pending in the lame duck as of Dec 6, 2026.
+**Status (as of December 8, 2026):** Authorities extended three times by one-year extensions, most recently through FY2026 (Sept 30, 2026) by P.L. 119-37 Div. E §5002 (Nov 2025); a new farm bill (House H.R. 7567; Senate S. 5526) was pending in the lame duck as of Dec 6, 2026.
 
 ## What it is
 The 2018 farm bill's forestry title reauthorized and modified most Forest Service cooperative and restoration programs. It codified Landscape Scale Restoration, reauthorized CFLRP at $80M/yr, extended GNA to counties and tribes, created wood innovation and Community Wood grant authorities, added an HFRA categorical exclusion and a tribal 638 demonstration. Its conservation title funds working-lands programs (EQIP, CSP, ACEP, RCPP) used for agricultural and private-forest NCS.

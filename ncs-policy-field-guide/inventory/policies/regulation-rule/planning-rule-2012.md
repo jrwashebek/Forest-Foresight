@@ -1,6 +1,8 @@
 # 2012 Planning Rule
 **National Forest System Land Management Planning Rule (36 CFR part 219, 2012) and planning directives (FSM 1920 / FSH 1909.12)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review, Measurement & inventory, Mature & old-growth carbon |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** The 2012 rule remains in force (no rescission proposed as of Dec 2026, as far as verified); USFS released a proposed modernization of the planning directives (FSM 1920/FSH 1909.12) in April 2026 to cut internal process while keeping the rule's minimum requirements.
+**Status (as of December 8, 2026):** The 2012 rule remains in force (no rescission proposed as of Dec 2026, as far as verified); USFS released a proposed modernization of the planning directives (FSM 1920/FSH 1909.12) in April 2026 to cut internal process while keeping the rule's minimum requirements.
 
 ## What it is
 Implements NFMA for forest plan revisions and amendments, requiring assessments of ecological integrity, climate change and stressors, plan components for ecosystem sustainability, and monitoring including climate-related measures. The planning handbook directed baseline carbon and disturbance assessments used in plan revisions.

@@ -1,6 +1,8 @@
 # Forest Products Lab & mass timber
 **Forest Products Laboratory and federal mass timber / wood products research and promotion**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,17 +18,17 @@
 | NCS pathways | Wood products & biomass, Measurement & inventory |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Operating within Forest & Rangeland Research, which the FY2027 request zeroes; its fate under the 2026 research consolidation (stayed by court Oct 14, 2026) was not confirmed in sources reviewed.
+**Status (as of December 8, 2026):** Operating within Forest & Rangeland Research, which the FY2027 request zeroes; its fate under the 2026 research consolidation (stayed by court Oct 14, 2026) was not confirmed in sources reviewed.
 
 ## What it is
-The Forest Products Laboratory is the federal wood science lab, supporting building code acceptance of mass timber, wood durability, cellulose nanomaterials and biomass utilization; it works with the Wood Innovations grants and private partners.
+The Forest Products Laboratory is the federal wood science lab, supporting building code acceptance of mass timber, wood durability, cellulose nanomaterials and biomass use; it works with the Wood Innovations grants and private partners.
 
 ## Why it matters for NCS and the Forest Service
 Long-lived wood products can store carbon and give value to restoration byproducts, and FPL science underpins life-cycle carbon claims for mass timber. Whether wood-product carbon storage offsets forest carbon loss is debated, so FPL's carbon accounting role matters for policy credibility.
 
 ## Key provisions
 - Founded 1910 in Madison, WI
-- Research on mass timber, small-diameter utilization, wood energy
+- Research on mass timber, small-diameter wood use, wood energy
 - Funded within Forest & Rangeland Research ($0 in FY2027 request)
 
 ## Recent developments (2025-2026)

@@ -1,6 +1,8 @@
 # FY2027 House Interior bill (H.R. 9171)
 **Department of the Interior, Environment, and Related Agencies Appropriations Act, 2027 (H.R. 9171, H.Rept. 119-687)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Measurement & inventory, Planning & environmental review, Private & family forests |
 | Lands | National Forest System, Other federal, All lands |
 
-**Status (as of Dec 6, 2026):** Subcommittee markup May 21, 2026; reported by the full House Appropriations Committee Jun 5, 2026 (H.Rept. 119-687); not among the three FY2027 bills the House had passed as of Oct 2026, and it will die Jan 3, 2027 unless folded into a final package.
+**Status (as of December 8, 2026):** Subcommittee markup May 21, 2026; reported by the full House Appropriations Committee Jun 5, 2026 (H.Rept. 119-687); not among the three FY2027 bills the House had passed as of Oct 2026, and it will die Jan 3, 2027 unless folded into a final package.
 
 ## What it is
 The House Republican bill gives USFS $8.79B (+2% versus FY2026), keeps research ($295M) and State, Private & Tribal Forestry ($283.5M), and provides $5.2B for USFS wildland fire, including a $2.57B cap adjustment. It also gives $1.54B to a US Wildland Fire Service at Interior, consolidating DOI (not USFS) fire.

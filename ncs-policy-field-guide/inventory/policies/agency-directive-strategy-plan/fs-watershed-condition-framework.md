@@ -1,6 +1,8 @@
 # FS Watershed Condition Framework
 **Forest Service Watershed Condition Framework (WCF) and Priority Watershed Restoration Action Plans**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Measurement & inventory, Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Still the agency's framework for classifying NFS watersheds and selecting priority watersheds (data layers maintained on data.gov/FS GIS), but no national reassessment or new strategy was found for 2025-26 and the FY2027 request consolidates NFS budget lines.
+**Status (as of December 8, 2026):** Still the agency's framework for classifying NFS watersheds and selecting priority watersheds (data layers maintained on data.gov/FS GIS), but no national reassessment or new strategy was found for 2025-26 and the FY2027 request consolidates NFS budget lines.
 
 ## What it is
 The WCF (2011) rates roughly 15,000 HUC12 watersheds on NFS lands as functioning properly, functioning at risk, or impaired using 12 indicators (water quality, aquatic habitat, riparian/wetland vegetation, roads, soils, fire regime, forest health and others). Forests pick priority watersheds and write Watershed Restoration Action Plans, and progress is tracked as watersheds improve condition class.

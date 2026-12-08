@@ -1,6 +1,8 @@
 # DOI-USDA grazing MOU
 **Interior-USDA Memorandum of Understanding to Support American Ranchers (federal grazing MOU)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands, Fire & fuels |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Signed and announced Mar 31, 2026 by Secretaries Burgum and Rollins; being carried out through both agencies' 2026 grazing rule proposals and the Forest Service vacant-allotment push.
+**Status (as of December 8, 2026):** Signed and announced Mar 31, 2026 by Secretaries Burgum and Rollins; being carried out through both agencies' 2026 grazing rule proposals and the Forest Service vacant-allotment push.
 
 ## What it is
 An MOU committing Interior and USDA to streamline grazing permits, reopen vacant allotments, promote targeted grazing against wildfire, and encourage virtual fencing. It sets a goal of 'no net loss of Animal Unit Months within allotments'.

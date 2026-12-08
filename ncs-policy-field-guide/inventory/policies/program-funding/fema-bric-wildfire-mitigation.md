@@ -1,6 +1,8 @@
 # FEMA BRIC (wildfire mitigation)
 **FEMA Building Resilient Infrastructure and Communities (BRIC) program and wildfire hazard mitigation grants**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels |
 | Lands | State, Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Cancelled by FEMA in April 2025, then restored by court order (Dec 2025 ruling for states); FEMA announced on Mar 25-26, 2026 that it would resume BRIC after a yearlong hiatus.
+**Status (as of December 8, 2026):** Cancelled by FEMA in April 2025, then restored by court order (Dec 2025 ruling for states); FEMA announced on Mar 25-26, 2026 that it would resume BRIC after a yearlong hiatus.
 
 ## What it is
 BRIC (from the 2018 Disaster Recovery Reform Act) funds pre-disaster mitigation projects, including wildfire fuel breaks, defensible space and community wildfire planning. FEMA terminated it in April 2025; a federal judge ordered it restored.

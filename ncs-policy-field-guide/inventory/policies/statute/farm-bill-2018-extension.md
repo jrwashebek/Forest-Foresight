@@ -1,6 +1,8 @@
 # 2018 farm bill extensions
 **Extensions of the Agriculture Improvement Act of 2018 (P.L. 118-22, P.L. 118-158, P.L. 119-37)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Fire & fuels, Planning & environmental review, Private & family forests, Agricultural soils & practices, Grasslands & rangelands, Wetlands, peatlands & coastal carbon |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** The latest one-year extension (P.L. 119-37) ran 2018 farm bill authorities through FY2026 (Sept 30, 2026); the Sept 2, 2026 CR funds USDA through Dec 11, 2026 but does not broadly extend the remaining authorities, and another extension is under discussion for the year-end package.
+**Status (as of December 8, 2026):** The latest one-year extension (P.L. 119-37) ran 2018 farm bill authorities through FY2026 (Sept 30, 2026); the Sept 2, 2026 CR funds USDA through Dec 11, 2026 but does not broadly extend the remaining authorities, and another extension is under discussion for the year-end package.
 
 ## What it is
 The 2018 farm bill expired in 2023 and has been kept alive by one-year extensions: through FY2024 (P.L. 118-22), FY2025 (P.L. 118-158) and FY2026 (P.L. 119-37). The 2025 reconciliation law separately extended commodity and conservation programs through 2031.

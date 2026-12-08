@@ -1,6 +1,8 @@
 # JSO 3403 tribal co-stewardship
 **Joint Secretarial Order 3403: Fulfilling the Trust Responsibility to Indian Tribes in the Stewardship of Federal Lands and Waters, and USFS tribal co-stewardship agreements**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Tribal policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Tribal & co-stewardship, Fire & fuels, Workforce & capacity |
 | Lands | National Forest System, Other federal, Tribal |
 
-**Status (as of Dec 6, 2026):** No formal rescission was found as of Dec 2026, but GAO-26-106626 (Jan 28, 2026) found agencies had not assessed capacity after 2025 workforce cuts (about 5,000 of 35,000 USFS staff departed), and implementation has slowed.
+**Status (as of December 8, 2026):** No formal rescission was found as of Dec 2026, but GAO-26-106626 (Jan 28, 2026) found agencies had not assessed capacity after 2025 workforce cuts (about 5,000 of 35,000 USFS staff departed), and implementation has slowed.
 
 ## What it is
 Signed in November 2021, JSO 3403 commits USDA and Interior to collaborative and co-stewardship arrangements with tribes on federal lands, including integrating Indigenous knowledge. By the end of 2024 nearly 300 co-stewardship agreements existed across the Forest Service and Interior. GAO's 2026 review found gaps in authority and capacity.

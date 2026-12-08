@@ -1,6 +1,8 @@
 # Tribal Forest Protection Act
 **Tribal Forest Protection Act of 2004 (P.L. 108-278, 25 U.S.C. 3115a), with 2018 farm bill §8703 '638' demonstration authority**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Tribal & co-stewardship, Fire & fuels, Improved forest management |
 | Lands | National Forest System, Other federal, Tribal |
 
-**Status (as of Dec 6, 2026):** In force as of Dec 6, 2026; TFPA agreements and 638 demonstration projects continue, and the pending farm bill would expand tribal authorities.
+**Status (as of December 8, 2026):** In force as of Dec 6, 2026; TFPA agreements and 638 demonstration projects continue, and the pending farm bill would expand tribal authorities.
 
 ## What it is
 TFPA lets tribes propose projects on Forest Service or BLM land bordering or next to Indian trust land to protect tribal land and resources from fire, disease and other threats. The agencies must respond within 120 days. The 2018 farm bill (§8703) authorized demonstration projects that let tribes carry out TFPA projects under Indian Self-Determination Act (638) contracts.

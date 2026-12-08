@@ -1,6 +1,8 @@
 # USDA Climate Hubs
 **USDA Climate Hubs (regional network co-led by ARS, NRCS and Forest Service)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Private & family forests, Agricultural soils & practices, Grasslands & rangelands, Workforce & capacity |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Targeted for elimination: FY2026 House appropriations language (July 2025) and the administration sought to scrap the hubs, and early-2026 reporting described them as at risk with staff losses; exact operating status as of Dec 2026 not verified.
+**Status (as of December 8, 2026):** Targeted for elimination: FY2026 House appropriations language (July 2025) and the administration sought to scrap the hubs, and early-2026 reporting described them as at risk with staff losses; exact operating status as of Dec 2026 not verified.
 
 ## What it is
 Created in 2014, ten regional Climate Hubs (several hosted at Forest Service research stations) translate climate science into tools for farmers, ranchers and forest managers, including adaptation and carbon guidance.

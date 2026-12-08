@@ -1,6 +1,8 @@
 # USFS climate adaptation plan
 **USDA/Forest Service Climate Adaptation Plans (2021-2022), Climate Risk Viewer and climate webpages**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Planning & environmental review |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Climate pages and tools were removed from USDA/USFS websites in Jan-Feb 2025; USDA agreed in May 2025 to restore purged climate webpages after a farmers' lawsuit, but the adaptation plans are not being implemented (status of Climate Risk Viewer not verified).
+**Status (as of December 8, 2026):** Climate pages and tools were removed from USDA/USFS websites in Jan-Feb 2025; USDA agreed in May 2025 to restore purged climate webpages after a farmers' lawsuit, but the adaptation plans are not being implemented (status of Climate Risk Viewer not verified).
 
 ## What it is
 Biden-era USDA Climate Adaptation and Resilience Plan (2021) and USFS Climate Adaptation Plan (2022), plus tools like the Climate Risk Viewer, integrated climate risk into USFS operations. In early 2025, USDA ordered climate content removed from websites.

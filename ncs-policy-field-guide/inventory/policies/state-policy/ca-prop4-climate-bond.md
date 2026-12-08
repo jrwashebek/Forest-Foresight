@@ -1,6 +1,8 @@
 # California Prop 4 climate bond
 **Proposition 4 (2024): Safe Drinking Water, Wildfire Prevention, Drought Preparedness, and Clean Air Bond Act of 2024**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Reforestation, Improved forest management, Workforce & capacity |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Voter-approved Nov 2024 $10B bond; about $598M of the $1.5B wildfire and forest chapter was allocated in 2025-26 and $314M proposed for 2026-27 (LAO, May 2026).
+**Status (as of December 8, 2026):** Voter-approved Nov 2024 $10B bond; about $598M of the $1.5B wildfire and forest chapter was allocated in 2025-26 and $314M proposed for 2026-27 (LAO, May 2026).
 
 ## What it is
 California's $10 billion climate bond includes $1.5 billion for wildfire and forest resilience, appropriated in tranches through the state budget. Funds support fuels reduction, forest health, prescribed fire and related grants, including work on federal lands through partners.

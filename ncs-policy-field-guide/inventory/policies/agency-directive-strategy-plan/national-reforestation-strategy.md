@@ -1,6 +1,8 @@
 # National Reforestation Strategy
 **National Forest System Reforestation Strategy: Growing and Nurturing Resilient Forests (2022)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Workforce & capacity |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** 2022 strategy remains the operative NFS reforestation framework, funded by the REPLANT Act trust fund (FY2025 REPLANT report published); not formally rescinded as of Dec 2026 to our knowledge.
+**Status (as of December 8, 2026):** 2022 strategy remains the operative NFS reforestation framework, funded by the REPLANT Act trust fund (FY2025 REPLANT report published); not formally rescinded as of December 2026, as far as Interface could find.
 
 ## What it is
 Released July 2022 to address a reforestation need of roughly 4 million acres on NFS lands (mostly from wildfire), aiming to plant ~400,000 acres/yr and expand nursery and seed capacity, using REPLANT Act funding.

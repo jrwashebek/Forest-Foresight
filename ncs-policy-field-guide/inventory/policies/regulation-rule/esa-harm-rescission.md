@@ -1,6 +1,8 @@
 # ESA 'harm' definition rescinded
 **Rescinding the Definition of 'Harm' Under the Endangered Species Act (50 CFR 17.3 / 222.102)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Improved forest management, Mature & old-growth carbon |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Final rule published July 14, 2026 (FR doc 2026-14195), rescinding the regulatory definition of 'harm' that included significant habitat modification.
+**Status (as of December 8, 2026):** Final rule published July 14, 2026 (FR doc 2026-14195), rescinding the regulatory definition of 'harm' that included significant habitat modification.
 
 ## What it is
 Removes the 1975/1981 regulatory definition of 'harm' that counted significant habitat modification or degradation that kills or injures wildlife as a prohibited 'take.' Proposed April 2025 following Loper Bright, finalized July 2026.

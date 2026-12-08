@@ -1,6 +1,8 @@
 # BLM salvage & thinning CEs (2026)
 **BLM Categorical Exclusions for Timber Salvage and Forest Thinning (finalized Aug 2026; BLM IB 2026-009)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Planning & environmental review, Wood products & biomass |
 | Lands | Other federal |
 
-**Status (as of Dec 6, 2026):** Interior announced two final BLM categorical exclusions on Aug 20, 2026, for salvage and thinning projects up to 5,000 acres, after an April 6, 2026 Federal Register proposal; BLM Instruction Bulletin 2026-009 directs their use. No court challenge was confirmed as of Dec 2026.
+**Status (as of December 8, 2026):** Interior announced two final BLM categorical exclusions on Aug 20, 2026, for salvage and thinning projects up to 5,000 acres, after an April 6, 2026 Federal Register proposal; BLM Instruction Bulletin 2026-009 directs their use. No court challenge was confirmed as of Dec 2026.
 
 ## What it is
 BLM created two NEPA categorical exclusions that let it approve timber salvage and forest thinning projects of up to 5,000 acres without an environmental assessment or EIS. Interior framed them as a response to severe 2026 fire seasons and to restore timber authorities it says were stripped in late 2024. California and other states filed critical comments on the proposed salvage CE.

@@ -1,6 +1,8 @@
 # CA Delta Carbon Program
 **California Delta Carbon Program and Sacramento-San Joaquin Delta subsidence reversal (Delta Conservancy Nature-Based Solutions: Wetland Restoration)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Agricultural soils & practices, Carbon markets & finance |
 | Lands | Private, State |
 
-**Status (as of Dec 6, 2026):** Active: as of Mar 2026, the $36M NBS Wetland Restoration allocation (AB 179, 2022) was fully committed to Webb Tract, Staten Island and the Delta Rice Incentive Program (4,869 acres in its third year), with continuation planned; the Delta Independent Science Board reviewed subsidence policy in Aug 2026.
+**Status (as of December 8, 2026):** Active: as of Mar 2026, the $36M NBS Wetland Restoration allocation (AB 179, 2022) was fully committed to Webb Tract, Staten Island and the Delta Rice Incentive Program (4,869 acres in its third year), with continuation planned; the Delta Independent Science Board reviewed subsidence policy in Aug 2026.
 
 ## What it is
 Drained Delta peat islands have subsided up to ~25 feet and emit large amounts of CO2; the Delta Conservancy pays landowners to convert corn and other crops to flooded rice and managed wetlands that stop oxidation and rebuild soil. The program also supports carbon-credit readiness under ACR methods.

@@ -1,6 +1,8 @@
 # FY2027 USFS budget request
 **President's FY2027 Budget Request for the USDA Forest Service**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Measurement & inventory, Improved forest management, Wood products & biomass, Private & family forests, Urban & community forests, Workforce & capacity, Avoided conversion & land protection |
 | Lands | National Forest System, State, Private, Tribal, All lands |
 
-**Status (as of Dec 6, 2026):** Released spring 2026 (analyzed Apr 3, 2026; Chief Schultz testified in April-May 2026); neither the House (H.R. 9171) nor the Senate Interior bill adopted its eliminations, and it remains the Administration's position.
+**Status (as of December 8, 2026):** Released spring 2026 (analyzed Apr 3, 2026; Chief Schultz testified in April-May 2026); neither the House (H.R. 9171) nor the Senate Interior bill adopted its eliminations, and it remains the Administration's position.
 
 ## What it is
 The request seeks only about $2.14B in USFS discretionary funding, versus $8.61B enacted in FY2026, because it moves the entire Wildland Fire Management account and the Suppression Reserve Fund to a new US Wildland Fire Service at Interior. It requests no new money for Forest & Rangeland Research or State & Private Forestry, eliminates CFLRP, cuts NFS 24% (about 17% excluding the fuels shift) and raises Forest Products from $39M to $175M.

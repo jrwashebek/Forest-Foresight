@@ -1,6 +1,8 @@
 # Northwest Forest Plan amendment
 **Northwest Forest Plan (1994) and Northwest Forest Plan Amendment (USFS Region 5/6)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Mature & old-growth carbon, Fire & fuels, Improved forest management, Planning & environmental review, Tribal & co-stewardship |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Amendment pending: the Nov 15, 2024 draft EIS was set aside when USFS restarted the effort (Oct 27, 2025); a Mar 30, 2026 timeline promised proposed updates for comment in summer 2026 and a final EIS and record of decision in early 2028; no record of decision exists as of Dec 2026.
+**Status (as of December 8, 2026):** Amendment pending: the Nov 15, 2024 draft EIS was set aside when USFS restarted the effort (Oct 27, 2025); a Mar 30, 2026 timeline promised proposed updates for comment in summer 2026 and a final EIS and record of decision in early 2028; no record of decision exists as of Dec 2026.
 
 ## What it is
 The 1994 Northwest Forest Plan governs about 24.5 million acres across 17 national forests in Washington, Oregon and northern California, with late-successional reserves, riparian reserves and Survey and Manage rules built to protect the northern spotted owl and old forest. USFS started amending it in December 2023, issued a draft EIS in November 2024, then in October 2025 decided to redraft under the Trump administration's timber and wildfire priorities.

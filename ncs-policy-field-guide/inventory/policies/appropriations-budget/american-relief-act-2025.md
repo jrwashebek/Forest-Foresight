@@ -1,6 +1,8 @@
 # American Relief Act 2025 (disaster $)
 **American Relief Act, 2025 (P.L. 118-158) disaster supplemental and farm bill extension**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Fire & fuels, Private & family forests |
 | Lands | National Forest System, Private, State |
 
-**Status (as of Dec 6, 2026):** Enacted Dec 21, 2024; it extended the 2018 farm bill through FY2025 and provided disaster supplemental funding that USFS is still spending under its 2025 disaster operating plans (latest seen Aug 2025); its funds remain available until expended.
+**Status (as of December 8, 2026):** Enacted Dec 21, 2024; it extended the 2018 farm bill through FY2025 and provided disaster supplemental funding that USFS is still spending under its 2025 disaster operating plans (latest seen Aug 2025); its funds remain available until expended.
 
 ## What it is
 The year-end 2024 law funded government into March 2025 and appropriated disaster aid, including Forest Service money for post-disaster recovery, reforestation, hazardous fuels and infrastructure repair, plus USDA emergency conservation programs (EFRP/ECP) for private forests.

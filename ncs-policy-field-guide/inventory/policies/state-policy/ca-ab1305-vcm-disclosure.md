@@ -1,6 +1,8 @@
 # California AB 1305 VCM disclosure
 **California Voluntary Carbon Market Disclosures Act (AB 1305, 2023)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** In force since Jan 1, 2024, with Jan 1, 2025 treated as the key compliance date; no court challenge or amendment changing it was confirmed as of Dec 2026.
+**Status (as of December 8, 2026):** In force since Jan 1, 2024, with Jan 1, 2025 treated as the key compliance date; no court challenge or amendment changing it was confirmed as of Dec 2026.
 
 ## What it is
 AB 1305 requires entities that market or sell voluntary carbon offsets in California, and companies making net-zero or carbon-neutral claims there, to post details on their websites. Required details include project type, protocol, registry, durability, and whether emissions reductions were verified.

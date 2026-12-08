@@ -1,6 +1,8 @@
 # USFS timber targets
 **Forest Service timber sale targets and output (FY2024-FY2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Wood products & biomass, Improved forest management |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** FY2025: ~2.95 BBF sold (GAO) and 2.52 BBF harvested (E&E); FY2026 target and results not verified; the administration sought big increases in timber funding for FY2027.
+**Status (as of December 8, 2026):** FY2025: ~2.95 BBF sold (GAO) and 2.52 BBF harvested (E&E); FY2026 target and results not verified; the administration sought big increases in timber funding for FY2027.
 
 ## What it is
 Annual timber volume sold targets set through budget/appropriations and agency direction. GAO found USFS missed targets every year FY2014-2024 (avg ~10% short); FY2024 met 92% of a 3.15 BBF target.

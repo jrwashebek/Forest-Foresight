@@ -1,6 +1,8 @@
 # ARS soil/rangeland research & LTAR
 **USDA Agricultural Research Service soil carbon and grazing-land research (incl. Long-Term Agroecosystem Research network)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Agricultural soils & practices, Grasslands & rangelands |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Active; the FY2027 request cut ARS ~5% to $1.699B (from $1.793B in FY2026), the House FY2027 bill adds $0.5M for LTAR site diversification, and the planned merger of USDA research into a single Fort Collins organization is stayed by court order (Oct 14, 2026).
+**Status (as of December 8, 2026):** Active; the FY2027 request cut ARS ~5% to $1.699B (from $1.793B in FY2026), the House FY2027 bill adds $0.5M for LTAR site diversification, and the planned merger of USDA research into a single Fort Collins organization is stayed by court order (Oct 14, 2026).
 
 ## What it is
 ARS runs USDA's in-house research on soil carbon, grazing management, and agroecosystem greenhouse gas fluxes, including the 18-site LTAR network that tracks long-term outcomes of farming and grazing systems.

@@ -1,6 +1,8 @@
 # Loper Bright (end of Chevron)
 **Loper Bright Enterprises v. Raimondo, 603 U.S. 369 (2024)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Court case & litigation |
@@ -16,7 +18,7 @@
 | NCS pathways | Planning & environmental review |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Binding since June 28, 2024. Through 2025-2026 it is invoked both by the administration (e.g., to justify the ESA 'harm' rescission) and by challengers to Forest Service and other agency rules.
+**Status (as of December 8, 2026):** Binding since June 28, 2024. Through 2025-2026 it is invoked both by the administration (e.g., to justify the ESA 'harm' rescission) and by challengers to Forest Service and other agency rules.
 
 ## What it is
 The Supreme Court overruled Chevron deference: courts must use independent judgment on what a statute means rather than defer to an agency's reasonable interpretation of an ambiguous law. Agencies keep 'Skidmore' respect and discretion where Congress expressly delegated it.

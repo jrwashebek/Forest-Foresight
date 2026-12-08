@@ -1,6 +1,8 @@
 # Clean Air Act: fire smoke
 **Clean Air Act (42 U.S.C. 7401 et seq.) as applied to wildland and prescribed fire smoke, incl. §319(b) exceptional events**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Planning & environmental review |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** In force as of Dec 6, 2026; EPA issued a prescribed-fire policy memo in Oct 2025 easing treatment of prescribed fire smoke, and a Wildfire Emissions Prevention Act bill was introduced in the Senate in 2026 but not enacted.
+**Status (as of December 8, 2026):** In force as of Dec 6, 2026; EPA issued a prescribed-fire policy memo in Oct 2025 easing treatment of prescribed fire smoke, and a Wildfire Emissions Prevention Act bill was introduced in the Senate in 2026 but not enacted.
 
 ## What it is
 The Clean Air Act sets air quality standards (NAAQS) that smoke from prescribed fire can breach. CAA §319(b) and EPA's 2016 Exceptional Events Rule (40 CFR 50.14) let states exclude data affected by wildfire and, under conditions, prescribed fire from regulatory determinations. State smoke management programs govern burn permits.

@@ -1,6 +1,8 @@
 # 1t.org US Chapter
 **1t.org U.S. Chapter (World Economic Forum trillion trees platform)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Urban & community forests, Avoided conversion & land protection |
 | Lands | All lands, Private, National Forest System |
 
-**Status (as of Dec 6, 2026):** Launched Aug 2020; US pledgers have committed to conserve, restore and grow about 855 million trees by 2030 (per WEF and 1t.org). No federal role remains under the current administration, and 2026 status was not independently verified.
+**Status (as of December 8, 2026):** Launched Aug 2020; US pledgers have committed to conserve, restore and grow about 855 million trees by 2030 (per WEF and 1t.org). No federal role remains under the current administration, and 2026 status was not independently verified.
 
 ## What it is
 The US chapter of the WEF's 1t.org platform collects voluntary pledges from companies, states, cities and NGOs to conserve, restore and grow trees by 2030. American Forests coordinates it, and many pledges fund reforestation on national forests through the National Forest Foundation and USFS partners.

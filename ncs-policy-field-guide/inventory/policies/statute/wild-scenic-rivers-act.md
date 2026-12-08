@@ -1,6 +1,8 @@
 # Wild and Scenic Rivers Act
 **Wild and Scenic Rivers Act of 1968 (16 U.S.C. 1271-1287)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Wetlands, peatlands & coastal carbon, Planning & environmental review |
 | Lands | National Forest System, Other federal, Private |
 
-**Status (as of Dec 6, 2026):** In force. The system covers more than 13,000 river miles, and over 15 designation bills were pending in the 119th Congress as of 2026 (e.g., the Greater Gila bill, about 450 miles in NM, mostly on the Gila NF). No 2025-2026 enactments were found.
+**Status (as of December 8, 2026):** In force. The system covers more than 13,000 river miles, and over 15 designation bills were pending in the 119th Congress as of 2026 (e.g., the Greater Gila bill, about 450 miles in NM, mostly on the Gila NF). No 2025-2026 enactments were found.
 
 ## What it is
 The Act protects selected free-flowing rivers with outstandingly remarkable values, bars federally licensed dams on them, and protects corridors classified as wild, scenic or recreational. Designation comes by Congress or by state request with Interior approval. Agencies must also protect eligible and suitable rivers identified in forest planning.

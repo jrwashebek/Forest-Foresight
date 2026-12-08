@@ -1,6 +1,8 @@
 # Paris Agreement (US withdrawn)
 **Paris Agreement (US withdrawal under EO 14162, effective Jan 27, 2026)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Measurement & inventory |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** US withdrawal ordered Jan 20, 2025 took effect Jan 27, 2026, one year after notice; the US is no longer a Party.
+**Status (as of December 8, 2026):** US withdrawal ordered Jan 20, 2025 took effect Jan 27, 2026, one year after notice; the US is no longer a Party.
 
 ## What it is
 The Paris Agreement commits parties to nationally determined contributions, with Article 5 encouraging forest conservation and Article 6 enabling carbon markets. The US exited for the second time, effective Jan 27, 2026.

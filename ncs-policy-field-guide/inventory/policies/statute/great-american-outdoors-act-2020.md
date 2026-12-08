@@ -1,6 +1,8 @@
 # Great American Outdoors Act
 **Great American Outdoors Act (P.L. 116-152), incl. National Parks and Public Land Legacy Restoration Fund**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Workforce & capacity |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** LWCF's permanent $900M/yr funding continues, but the Legacy Restoration Fund deposits ended after FY2025; reauthorization bills (e.g., S. 1547, reported in the Senate) had not been enacted as of Dec 6, 2026 (per CRS IN12729, Aug 2026).
+**Status (as of December 8, 2026):** LWCF's permanent $900M/yr funding continues, but the Legacy Restoration Fund deposits ended after FY2025; reauthorization bills (e.g., S. 1547, reported in the Senate) had not been enacted as of Dec 6, 2026 (per CRS IN12729, Aug 2026).
 
 ## What it is
 Signed Aug 4, 2020, GAOA made LWCF funding permanent and mandatory at $900M/yr. It also created the Legacy Restoration Fund (LRF), up to $1.9B/yr for FY2021-2025 from energy revenues, to fix deferred maintenance at federal land agencies. The Forest Service gets 15% of LRF.

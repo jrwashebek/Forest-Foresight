@@ -1,6 +1,8 @@
 # Anchor Forests
 **Anchor Forests concept (Intertribal Timber Council cross-boundary tribal forest management)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Tribal policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Tribal & co-stewardship, Wood products & biomass, Workforce & capacity, Fire & fuels |
 | Lands | Tribal, National Forest System, All lands |
 
-**Status (as of Dec 6, 2026):** Remains a concept with past pilots in the Pacific Northwest and support in IFMAT reports; no new federal authority for Anchor Forests was confirmed in 2025-2026.
+**Status (as of December 8, 2026):** Remains a concept with past pilots in the Pacific Northwest and support in IFMAT reports; no new federal authority for Anchor Forests was confirmed in 2025-2026.
 
 ## What it is
 Anchor Forests are large, tribally managed forest ownerships with stable management and mill infrastructure that anchor cross-boundary management of neighboring federal, state and private lands. The concept was developed by the Intertribal Timber Council and piloted with tribes in Washington.

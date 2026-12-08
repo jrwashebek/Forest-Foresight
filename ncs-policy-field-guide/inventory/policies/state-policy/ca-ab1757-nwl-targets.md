@@ -1,6 +1,8 @@
 # California AB 1757 NWL targets
 **California AB 1757 (2022) natural and working lands climate targets and 2022 Scoping Plan NWL component**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Fire & fuels, Improved forest management, Reforestation, Agricultural soils & practices, Grasslands & rangelands, Wetlands, peatlands & coastal carbon, Urban & community forests |
 | Lands | All lands, National Forest System |
 
-**Status (as of Dec 6, 2026):** CARB staff released a draft natural and working lands targets resolution in July-Aug 2025 (final Board adoption not independently confirmed) and published an updated NWL carbon inventory in Feb 2026; CNRA's 2025 progress report tracks Nature-Based Solutions targets.
+**Status (as of December 8, 2026):** CARB staff released a draft natural and working lands targets resolution in July-Aug 2025 (final Board adoption not independently confirmed) and published an updated NWL carbon inventory in Feb 2026; CNRA's 2025 progress report tracks Nature-Based Solutions targets.
 
 ## What it is
 AB 1757 required California to set targets for carbon removal and emission reductions on natural and working lands for 2030, 2038 and 2045 and to track progress. The 2022 Scoping Plan modeled NWL scenarios including large increases in forest treatment, and the Nature-Based Solutions Climate Targets set acreage goals by land type.

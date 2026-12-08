@@ -1,6 +1,8 @@
 # NRCS EQIP/CSP/RCPP/ACEP forestry
 **NRCS working lands and easement programs as used for forestry: EQIP, CSP, RCPP, ACEP (post-OBBBA)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Private & family forests, Agricultural soils & practices, Grasslands & rangelands, Wetlands, peatlands & coastal carbon, Fire & fuels, Avoided conversion & land protection, Reforestation |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Active; the 2025 reconciliation law (P.L. 119-21) repealed unobligated IRA conservation funds and folded them into permanent farm bill baseline for EQIP, CSP, ACEP and RCPP, with working-lands funding projected to rise through FY2036 (CRS IF12024, Nov 17, 2026).
+**Status (as of December 8, 2026):** Active; the 2025 reconciliation law (P.L. 119-21) repealed unobligated IRA conservation funds and folded them into permanent farm bill baseline for EQIP, CSP, ACEP and RCPP, with working-lands funding projected to rise through FY2036 (CRS IF12024, Nov 17, 2026).
 
 ## What it is
 EQIP and CSP pay private and tribal landowners for conservation practices including forest stand improvement, tree planting, fuel breaks and prescribed burning; RCPP funds partner-led regional projects; ACEP buys agricultural and wetland easements. The IRA added ~$19.5B for these programs targeted at climate practices, which the 2025 law repealed (unobligated portion) and redistributed into baseline without the climate targeting.

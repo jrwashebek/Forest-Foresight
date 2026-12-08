@@ -1,6 +1,8 @@
 # Duck Stamp & Prairie Pothole easements
 **Migratory Bird Conservation Fund / Federal Duck Stamp and Small Wetlands Acquisition Program (Prairie Pothole Region)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Avoided conversion & land protection, Grasslands & rangelands |
 | Lands | Other federal, Private |
 
-**Status (as of Dec 6, 2026):** Active; May 2026 Commission approved $22.6M for refuge acquisitions (5,254 acres at Moody, Rappahannock River Valley and Emiquon NWRs); Duck Stamp revenue continues to fund wetland and grassland easements in the Prairie Pothole Region.
+**Status (as of December 8, 2026):** Active; May 2026 Commission approved $22.6M for refuge acquisitions (5,254 acres at Moody, Rappahannock River Valley and Emiquon NWRs); Duck Stamp revenue continues to fund wetland and grassland easements in the Prairie Pothole Region.
 
 ## What it is
 Sales of the Federal Migratory Bird Hunting and Conservation Stamp (Duck Stamp) and import duties on arms and ammunition flow into the Migratory Bird Conservation Fund, which buys refuge land and perpetual wetland and grassland easements, mainly in the Prairie Pothole Region of the Dakotas, Montana and Minnesota.

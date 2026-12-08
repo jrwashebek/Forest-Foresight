@@ -1,6 +1,8 @@
 # WA kelp & eelgrass laws
 **Washington kelp and eelgrass conservation law (SB 5619, 2022) and bull kelp state marine forest law (HB 1631, 2025)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon |
 | Lands | State |
 
-**Status (as of Dec 6, 2026):** SB 5619 (2022) directs DNR to conserve and restore at least 10,000 acres of kelp and eelgrass by 2040; HB 1631, signed Apr 16, 2025, designated bull kelp forests the state marine forest. Washington has no blue carbon crediting program.
+**Status (as of December 8, 2026):** SB 5619 (2022) directs DNR to conserve and restore at least 10,000 acres of kelp and eelgrass by 2040; HB 1631, signed Apr 16, 2025, designated bull kelp forests the state marine forest. Washington has no blue carbon crediting program.
 
 ## What it is
 Washington's 2022 law requires a statewide kelp forest and eelgrass meadow health and conservation plan and sets a restoration goal for state aquatic lands. A 2025 law symbolically designated bull kelp the state marine forest. Advocates (e.g., Pew, Aug 2025) urged blue carbon in the state's climate plan.

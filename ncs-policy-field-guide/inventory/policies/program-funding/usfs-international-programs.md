@@ -1,6 +1,8 @@
 # USFS Intl Programs / SilvaCarbon
 **USDA Forest Service International Programs (incl. SilvaCarbon and USAID-funded forest work)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Mature & old-growth carbon, Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Appropriated $19.0M in FY2026 after $9.1M in FY2025, but the FY2027 request is $0; USAID, a main funder of USFS international forestry and SilvaCarbon work, was dismantled in July 2025 (CRS IN12743, Sep 30, 2026).
+**Status (as of December 8, 2026):** Appropriated $19.0M in FY2026 after $9.1M in FY2025, but the FY2027 request is $0; USAID, a main funder of USFS international forestry and SilvaCarbon work, was dismantled in July 2025 (CRS IN12743, Sep 30, 2026).
 
 ## What it is
 USFS International Programs provides technical assistance on forest management, fire, protected areas and forest monitoring abroad, largely with USAID and State funding. SilvaCarbon, a US interagency program (USFS, USGS, NASA, etc.), helped tropical countries build forest carbon MRV for REDD+ and UNFCCC reporting.

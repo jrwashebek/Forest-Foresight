@@ -1,6 +1,8 @@
 # MA Forests as Climate Solutions
 **Massachusetts Forests as Climate Solutions Initiative**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Mature & old-growth carbon, Improved forest management, Avoided conversion & land protection, Private & family forests |
 | Lands | State, Private |
 
-**Status (as of Dec 6, 2026):** Active; launched 2024 with a Climate Forestry Committee report, a $50M investment, a strategy to expand forest reserves on state lands, and implementation steps through Oct 2025 information sessions.
+**Status (as of December 8, 2026):** Active; launched 2024 with a Climate Forestry Committee report, a $50M investment, a strategy to expand forest reserves on state lands, and implementation steps through Oct 2025 information sessions.
 
 ## What it is
 The Healey-Driscoll administration's initiative manages state forests for carbon and climate resilience, expands forest reserves on state lands, adopts climate-oriented forestry guidelines from the Climate Forestry Committee, and funds landowner incentives. It is backed by about $50 million in investment.

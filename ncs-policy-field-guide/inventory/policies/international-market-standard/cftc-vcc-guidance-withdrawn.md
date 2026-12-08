@@ -1,6 +1,8 @@
 # CFTC VCC derivatives guidance
 **CFTC Commission Guidance Regarding the Listing of Voluntary Carbon Credit Derivative Contracts (2024), withdrawn 2025**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,16 +18,16 @@
 | NCS pathways | Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** The CFTC withdrew the 2024 guidance in September 2025, saying existing rules suffice; no replacement was confirmed as of Dec 2026.
+**Status (as of December 8, 2026):** The CFTC withdrew the 2024 guidance in September 2025, saying existing rules suffice; no replacement was confirmed as of Dec 2026.
 
 ## What it is
-The 2024 guidance set out factors exchanges should consider when listing voluntary carbon credit derivatives, such as transparency, additionality, permanence and robust quantification. Its withdrawal removes the only federal statement on carbon credit quality.
+The 2024 guidance set out factors exchanges should consider when listing voluntary carbon credit derivatives, such as transparency, additionality, permanence and sound quantification. Its withdrawal removes the only federal statement on carbon credit quality.
 
 ## Why it matters for NCS and the Forest Service
 Forest carbon credits face integrity scrutiny on additionality and permanence; federal market guidance gave buyers confidence. Its withdrawal leaves integrity to private bodies (ICVCM) and states.
 
 ## Key provisions
-- Listed quality factors: transparency, additionality, permanence, robust quantification, no double counting
+- Listed quality factors: transparency, additionality, permanence, sound quantification, no double counting
 - Applied to designated contract markets listing VCC derivatives
 
 ## Recent developments (2025-2026)

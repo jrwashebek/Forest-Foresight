@@ -1,6 +1,8 @@
 # WA-CA-Quebec market linkage
 **Washington-California-Quebec carbon market linkage agreement**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Linkage agreement signed in 2026; Washington adopted linkage-ready rules effective Oct 24, 2026 and Newsom made required findings Sept 21, 2026, but CARB rulemaking and Quebec ratification remain, with a linked market expected in 2027.
+**Status (as of December 8, 2026):** Linkage agreement signed in 2026; Washington adopted linkage-ready rules effective Oct 24, 2026 and Newsom made required findings Sept 21, 2026, but CARB rulemaking and Quebec ratification remain, with a linked market expected in 2027.
 
 ## What it is
 Washington, California and Quebec signed an agreement to link their cap-and-invest markets so allowances and offsets can trade across jurisdictions. Each party must finish its own rulemaking and approvals before setting an effective date in writing.

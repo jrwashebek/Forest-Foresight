@@ -1,6 +1,8 @@
 # Whitebark pine ESA listing
 **Whitebark pine (Pinus albicaulis) threatened listing with section 4(d) rule (2022)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Mature & old-growth carbon, Fire & fuels |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Listed threatened with a 4(d) rule (87 FR, Dec 15, 2022; effective Jan 17, 2023). Agencies continue programmatic consultation (e.g., a BLM programmatic biological opinion of Aug 26, 2025). No critical habitat designated.
+**Status (as of December 8, 2026):** Listed threatened with a 4(d) rule (87 FR, Dec 15, 2022; effective Jan 17, 2023). Agencies continue programmatic consultation (e.g., a BLM programmatic biological opinion of Aug 26, 2025). No critical habitat designated.
 
 ## What it is
 FWS listed whitebark pine as threatened because of white pine blister rust, mountain pine beetle, altered fire regimes and climate change. It was the first widespread western forest tree listed. The 4(d) rule allows forest restoration, wildfire management and seed collection for restoration, so recovery work is not treated as prohibited take.

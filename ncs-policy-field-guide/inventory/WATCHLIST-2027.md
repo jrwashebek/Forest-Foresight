@@ -1,4 +1,8 @@
-# 2027 watch list (salience 4-5)
+# 2027 watch list
+
+**Interface · Field guide · December 2026**
+
+These policies, rated salience 4 or 5, are the ones to watch in 2027.
 
 - **2018 Farm Bill (forestry title)** (Expired or lapsing): Enactment of a new farm bill or a fourth extension in December 2026 or early 2027 under the new Democratic majorities.
 - **BAAJA permitting law (2026)** (In force): Whether the 150-day limit applies to pending Forest Service cases; Permitting Council guidance (~mid-2027); Forest Service CE and handbook updates; how new Democratic majorities respond.

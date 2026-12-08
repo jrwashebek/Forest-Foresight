@@ -1,6 +1,8 @@
 # EO 14425 ranchers / SO 3454
 **Executive Order 14425, Supporting America's Ranchers (and Interior Secretary's Order 3454, Supporting America's Ranchers through Resilient Rangelands)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands, Fire & fuels |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** EO signed Sep 4, 2026 (published Sep 10, 2026), with 90-day reports due about Dec 3, 2026; Interior carried it out through SO 3454 (Oct 27, 2026), which has 5-180 day deadlines running into Apr 2027.
+**Status (as of December 8, 2026):** EO signed Sep 4, 2026 (published Sep 10, 2026), with 90-day reports due about Dec 3, 2026; Interior carried it out through SO 3454 (Oct 27, 2026), which has 5-180 day deadlines running into Apr 2027.
 
 ## What it is
 The EO orders USDA, Interior and others to report on rules burdening ranchers, review wolf ESA status and depredation rules, and examine beef country-of-origin labeling. Interior's SO 3454 then sets a 'no net loss of AUMs' policy, prioritizes 10-year permit renewals, offers vacant allotments, inventories suspended AUMs, and promotes grazing to reduce fuels and invasive annual grasses.

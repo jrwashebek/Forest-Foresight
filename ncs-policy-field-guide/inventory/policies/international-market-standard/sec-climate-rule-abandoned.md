@@ -1,6 +1,8 @@
 # SEC climate disclosure rule
 **SEC Enhancement and Standardization of Climate-Related Disclosures for Investors (2024 rule)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** The SEC voted Mar 27, 2025 to stop defending the rule in the Eighth Circuit, and in May 2026 it moved to formally rescind it; the rule never took effect.
+**Status (as of December 8, 2026):** The SEC voted Mar 27, 2025 to stop defending the rule in the Eighth Circuit, and in May 2026 it moved to formally rescind it; the rule never took effect.
 
 ## What it is
 The March 2024 rule would have required public companies to disclose material climate risks and Scope 1-2 emissions, plus information on carbon offsets and RECs used in their climate strategies. It was stayed by the SEC during litigation, then abandoned and proposed for rescission.

@@ -1,6 +1,8 @@
 # LIMBER Timber Act
 **Leveraging Investment in Mass Building and Employment with Renewable Timber (LIMBER Timber) Act of 2026 (H.R. 7245)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Wood products & biomass |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Introduced in early 2026 by Rep. Janelle Bynum (D-OR); referred to committee with no further action as of Dec 2026. Provisions were not independently verified.
+**Status (as of December 8, 2026):** Introduced in early 2026 by Rep. Janelle Bynum (D-OR); referred to committee with no further action as of Dec 2026. Provisions were not independently verified.
 
 ## What it is
 A 2026 House bill to spur mass timber manufacturing and building investment and related jobs; details beyond the title were not verified.

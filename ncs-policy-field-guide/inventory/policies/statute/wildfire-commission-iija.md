@@ -1,6 +1,8 @@
 # Wildfire Commission
 **Wildland Fire Mitigation and Management Commission (IIJA §§70201-70205)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Statute |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Workforce & capacity, Planning & environmental review |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** The Commission delivered its final report ('ON FIRE', 148 recommendations) in Sept 2023 and then ended; its recommendations shape 2025-2026 legislation and the Interior US Wildland Fire Service.
+**Status (as of December 8, 2026):** The Commission delivered its final report ('ON FIRE', 148 recommendations) in Sept 2023 and then ended; its recommendations shape 2025-2026 legislation and the Interior US Wildland Fire Service.
 
 ## What it is
 IIJA created a federal and non-federal commission to recommend federal policy on wildfire prevention, mitigation, suppression, management and post-fire rehabilitation, including aerial equipment needs. Its 2023 report called for a shift from suppression to proactive fire and fuels management.

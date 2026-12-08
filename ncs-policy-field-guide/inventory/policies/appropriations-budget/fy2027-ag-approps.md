@@ -1,6 +1,8 @@
 # FY2027 Agriculture approps (NRCS)
 **Agriculture, Rural Development, FDA, and Related Agencies Appropriations Act, 2027 (H.R. 8646)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Appropriations & budget |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Grasslands & rangelands, Private & family forests, Measurement & inventory, Wood products & biomass, Workforce & capacity |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** The House passed H.R. 8646 213-210 on June 4, 2026; per CRS (Sept 2026) the Senate committee had not marked up an FY2027 Agriculture bill, and the agencies run on the CR (P.L. 119-103) through Dec 11, 2026.
+**Status (as of December 8, 2026):** The House passed H.R. 8646 213-210 on June 4, 2026; per CRS (Sept 2026) the Senate committee had not marked up an FY2027 Agriculture bill, and the agencies run on the CR (P.L. 119-103) through Dec 11, 2026.
 
 ## What it is
 The FY2027 Agriculture bill funds NRCS technical assistance (Conservation Operations), NIFA forestry research such as McIntire-Stennis, and Rural Development. The administration asked to cut NRCS Conservation Operations about 87%, from $850M to $111.5M. The House-passed bill largely rejected that, providing $802M.

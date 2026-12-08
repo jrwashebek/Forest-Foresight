@@ -1,6 +1,8 @@
 # Monarch ESA listing (delayed)
 **Monarch butterfly proposed threatened listing with 4(d) rule and critical habitat (proposed Dec 2024)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands, Agricultural soils & practices |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Proposed Dec 12, 2024. FWS missed the Dec 2025 deadline, and a consent decree (N.D. Cal., late Sept 2026, after a Feb 2026 CBD/Center for Food Safety suit) sets a final decision by June 6, 2030.
+**Status (as of December 8, 2026):** Proposed Dec 12, 2024. FWS missed the Dec 2025 deadline, and a consent decree (N.D. Cal., late Sept 2026, after a Feb 2026 CBD/Center for Food Safety suit) sets a final decision by June 6, 2030.
 
 ## What it is
 FWS proposed listing the monarch as threatened, with a 4(d) rule and 4,395 acres of critical habitat at California overwintering sites. The final decision has been pushed back to 2030 under a court-approved schedule.

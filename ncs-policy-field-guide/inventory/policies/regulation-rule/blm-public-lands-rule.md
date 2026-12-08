@@ -1,6 +1,8 @@
 # BLM Public Lands Rule (rescinded)
 **Conservation and Landscape Health Rule (43 CFR 6100) and its rescission**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Grasslands & rangelands, Carbon markets & finance, Planning & environmental review |
 | Lands | Other federal |
 
-**Status (as of Dec 6, 2026):** BLM's final rescission was published May 12, 2026 (91 FR 25787) and took effect June 11, 2026, eliminating the May 2024 rule.
+**Status (as of December 8, 2026):** BLM's final rescission was published May 12, 2026 (91 FR 25787) and took effect June 11, 2026, eliminating the May 2024 rule.
 
 ## What it is
 The 2024 rule made conservation a 'use' on par with others under FLPMA's multiple-use mandate. It created restoration and mitigation 'conservation leases', required landscape-health assessments, and prioritized Areas of Critical Environmental Concern. Interior proposed rescission in 2025 and finalized it in May 2026.

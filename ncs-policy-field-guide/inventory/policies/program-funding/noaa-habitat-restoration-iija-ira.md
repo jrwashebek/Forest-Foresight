@@ -1,6 +1,8 @@
 # NOAA Transformational Habitat grants
 **NOAA Transformational Habitat Restoration and Coastal Resilience Grants (IIJA and IRA coastal habitat funds)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Tribal & co-stewardship |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** IIJA/IRA-funded awards made 2023-2024 are partly cancelled: NOAA terminated grants in 2025 (e.g., Maine's $9M salt marsh award on Apr 9, 2025, now in litigation), unobligated IRA funds were rescinded by P.L. 119-21, and the FY2027 request terminates NMFS habitat restoration.
+**Status (as of December 8, 2026):** IIJA/IRA-funded awards made 2023-2024 are partly cancelled: NOAA terminated grants in 2025 (e.g., Maine's $9M salt marsh award on Apr 9, 2025, now in litigation), unobligated IRA funds were rescinded by P.L. 119-21, and the FY2027 request terminates NMFS habitat restoration.
 
 ## What it is
 Using roughly $3B in IIJA and IRA coastal and habitat money, NOAA funded large tidal marsh, fish passage, and coastal resilience projects, including tribal and underserved-community grants. Since 2025 the administration has terminated some awards, slowed new awards, and proposed ending the programs.

@@ -1,6 +1,8 @@
 # EU Deforestation Regulation (EUDR)
 **EU Deforestation Regulation (Regulation (EU) 2023/1115), as amended Dec 2025**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Wood products & biomass, Avoided conversion & land protection |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** After a second one-year delay (amendment published Dec 23, 2025), the EUDR applies to large and medium operators from Dec 30, 2026 and to micro and small firms from June 30, 2027; the Commission's May 4, 2026 simplification review kept the text unchanged.
+**Status (as of December 8, 2026):** After a second one-year delay (amendment published Dec 23, 2025), the EUDR applies to large and medium operators from Dec 30, 2026 and to micro and small firms from June 30, 2027; the Commission's May 4, 2026 simplification review kept the text unchanged.
 
 ## What it is
 The EUDR bars placing wood, cattle, soy, palm oil, cocoa, coffee, rubber and derived products on the EU market unless they are deforestation-free and legally produced, with geolocation-based due diligence. Low-risk countries get simplified due diligence.

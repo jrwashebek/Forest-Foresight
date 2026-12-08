@@ -1,6 +1,8 @@
 # EO 14162 Paris withdrawal
 **Executive Order 14162, Putting America First in International Environmental Agreements**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Executive order & presidential action |
@@ -16,7 +18,7 @@
 | NCS pathways | Measurement & inventory, Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Signed Jan 20, 2025; US withdrawal from the Paris Agreement took effect one year after notice (Jan 2026), ending US NDC/forest-sink reporting commitments under Paris.
+**Status (as of December 8, 2026):** Signed Jan 20, 2025; US withdrawal from the Paris Agreement took effect one year after notice (Jan 2026), ending US NDC/forest-sink reporting commitments under Paris.
 
 ## What it is
 Directs immediate notice of US withdrawal from the Paris Agreement and revokes the US international climate finance plan. It also directs withdrawal from other UNFCCC-related commitments as reviewed.

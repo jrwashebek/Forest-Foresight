@@ -1,6 +1,8 @@
 # Healthy Forests Reserve Program
 **Healthy Forests Reserve Program (HFRP)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Avoided conversion & land protection, Private & family forests |
 | Lands | Private, Tribal |
 
-**Status (as of Dec 6, 2026):** Small NRCS forest easement program still listed and operating in some states in 2025 (e.g., Mississippi, Alabama); funding/authority status beyond FY2026 depends on the farm bill extension and was not verified.
+**Status (as of December 8, 2026):** Small NRCS forest easement program still listed and operating in some states in 2025 (e.g., Mississippi, Alabama); funding/authority status beyond FY2026 depends on the farm bill extension and was not verified.
 
 ## What it is
 Created by Title V of the Healthy Forests Restoration Act of 2003, HFRP buys 10-year restoration agreements, 30-year or permanent easements on private and tribal forest land to restore habitat for listed and at-risk species.

@@ -1,6 +1,8 @@
 # Wildland fire consolidation bills
 **Legislative proposals to consolidate federal wildland fire into a single service (incl. Sheehy-Padilla bill, Feb 2025; FY2027 request; SAP on S. 1462)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Workforce & capacity, Planning & environmental review |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Interior stood up the US Wildland Fire Service administratively in Jan 2026, but Congress has not authorized moving USFS fire to it: FY2026 appropriations refused funding and ordered a study, and FY2027 House and Senate bills fund a DOI-only USWFS (about $1.5B) while keeping USFS fire. The Sheehy-Padilla authorizing bill (Feb 6, 2025) has not advanced.
+**Status (as of December 8, 2026):** Interior stood up the US Wildland Fire Service administratively in Jan 2026, but Congress has not authorized moving USFS fire to it: FY2026 appropriations refused funding and ordered a study, and FY2027 House and Senate bills fund a DOI-only USWFS (about $1.5B) while keeping USFS fire. The Sheehy-Padilla authorizing bill (Feb 6, 2025) has not advanced.
 
 ## What it is
 The Administration wants all federal wildland fire, including USFS's roughly 10,000+ firefighters and the reserve fund, moved to a new Interior agency. Congress has so far funded only consolidation of Interior bureaus' fire programs, and the bipartisan Sheehy-Padilla bill would create a national wildland firefighting service by statute.

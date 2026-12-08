@@ -1,6 +1,8 @@
 # ICVCM soil carbon CCP approvals
 **ICVCM Core Carbon Principles decision on sustainable agriculture/soil carbon methodologies (Verra VM0042 v2.2; CAR U.S. Soil Enrichment Protocol v1.1)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Agricultural soils & practices, Grasslands & rangelands, Measurement & inventory |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** On Oct 30, 2025 ICVCM approved VM0042 v2.2 and CAR SEP v1.1 with conditions (no Digital Soil Mapping for VM0042; 40-year permanence and no rotational/intensive grazing projects for CAR); CAR's SEP v2.0 revision was still in development in 2026.
+**Status (as of December 8, 2026):** On Oct 30, 2025 ICVCM approved VM0042 v2.2 and CAR SEP v1.1 with conditions (no Digital Soil Mapping for VM0042; 40-year permanence and no rotational/intensive grazing projects for CAR); CAR's SEP v2.0 revision was still in development in 2026.
 
 ## What it is
 The ICVCM gave its high-integrity CCP label to the two leading US soil-carbon crediting methods. VM0042 credits must rely on measured soil carbon, not digital soil mapping. CAR SEP credits need a 40-year permanence commitment and cannot come from rotational or intensive grazing projects.

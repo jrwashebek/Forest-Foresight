@@ -1,6 +1,8 @@
 # Accelerating Forest Mgmt Act (BLM salvage)
 **Accelerating Forest Management Act (H.R. 8682)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Planning & environmental review, Improved forest management, Reforestation |
 | Lands | Other federal |
 
-**Status (as of Dec 6, 2026):** Introduced May 7, 2026 by Rep. Troy Downing (R-MT) and referred to House Natural Resources; on the agenda of the Federal Lands Subcommittee legislative hearing of May 21, 2026; no markup found as of Dec 2026, and it lapses Jan 3, 2027.
+**Status (as of December 8, 2026):** Introduced May 7, 2026 by Rep. Troy Downing (R-MT) and referred to House Natural Resources; on the agenda of the Federal Lands Subcommittee legislative hearing of May 21, 2026; no markup found as of Dec 2026, and it lapses Jan 3, 2027.
 
 ## What it is
 H.R. 8682 would write into law the BLM salvage-harvest categorical exclusion proposed in April 2026, so BLM could approve post-disturbance salvage, slash treatment and replanting without an EA or EIS within set acreage and road limits. It would also extend BLM's Forest Ecosystem Health and Recovery Fund through 2033.

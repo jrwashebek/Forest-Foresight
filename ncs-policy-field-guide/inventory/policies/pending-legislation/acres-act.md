@@ -1,6 +1,8 @@
 # ACRES Act
 **ACRES Act (Accurately Counting Risk Elimination Solutions Act) (H.R. 204, 119th Congress)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Measurement & inventory |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** H.R. 204 (Tiffany) passed the House in Jan 2025 and has been reported in the Senate and placed on the calendar (Calendar No. 490); there has been no Senate floor vote as of Dec 2026.
+**Status (as of December 8, 2026):** H.R. 204 (Tiffany) passed the House in Jan 2025 and has been reported in the Senate and placed on the calendar (Calendar No. 490); there has been no Senate floor vote as of Dec 2026.
 
 ## What it is
 The ACRES Act requires USFS and Interior to report annually on hazardous fuels reduction acres and to count only treatments that actually reduce wildfire risk, rather than inflating totals through overlapping or ineffective treatments.

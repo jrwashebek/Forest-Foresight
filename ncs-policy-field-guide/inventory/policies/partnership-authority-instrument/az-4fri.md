@@ -1,6 +1,8 @@
 # Arizona 4FRI
 **Four Forest Restoration Initiative (4FRI), Arizona**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Wood products & biomass, Improved forest management |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Active; after the Forest Service cancelled the Phase 2 mega-contract in 2021 it shifted to multiple contracts and a state partnership agreement, but the 2026 status was not verified.
+**Status (as of December 8, 2026):** Active; after the Forest Service cancelled the Phase 2 mega-contract in 2021 it shifted to multiple contracts and a state partnership agreement, but the 2026 status was not verified.
 
 ## What it is
 4FRI is a collaborative effort to restore about 2.4 million acres of ponderosa pine forest across four northern Arizona national forests using mechanical thinning and prescribed fire. It is a CFLRP landscape that has struggled to find industry capacity for small-diameter wood.
@@ -37,7 +39,7 @@
 Forest Service renewed efforts to find contractors; Forest Service-Arizona agreement signed (date not verified).
 
 ## What to watch
-CFLRP funding in FY27; wood-utilization contracts.
+CFLRP funding in FY27; wood-use contracts.
 
 ## Related
 - [CFLRP (Forest Landscape Restoration Act)](../statute/cflrp.md)

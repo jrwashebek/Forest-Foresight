@@ -1,6 +1,8 @@
 # Mass Timber Federal Buildings Act
 **Mass Timber Federal Buildings Act of 2025 (S. 1094, 119th Congress)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Wood products & biomass, Improved forest management |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Introduced Mar 24, 2025 by Sens. Merkley, Risch, Wyden and Crapo; no committee action as of Dec 2026; related mass-timber promotion appears in S. 5526's Community Wood Facilities Grant Program.
+**Status (as of December 8, 2026):** Introduced Mar 24, 2025 by Sens. Merkley, Risch, Wyden and Crapo; no committee action as of Dec 2026; related mass-timber promotion appears in S. 5526's Community Wood Facilities Grant Program.
 
 ## What it is
 The bill would encourage or prioritize mass timber in federal and military construction projects, including through GSA procurement, to grow domestic demand for engineered wood.

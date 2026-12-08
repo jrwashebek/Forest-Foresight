@@ -1,6 +1,8 @@
 # Article 6.4 removals & permanence
 **Paris Agreement Crediting Mechanism (Article 6.4) standards on removals and non-permanence/reversals**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Measurement & inventory |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** The Supervisory Body conditionally approved the permanence/reversal standard on Oct 10, 2025, following the 2024 removals standard; the US is no longer a Paris Party.
+**Status (as of December 8, 2026):** The Supervisory Body conditionally approved the permanence/reversal standard on Oct 10, 2025, following the 2024 removals standard; the US is no longer a Paris Party.
 
 ## What it is
 Article 6.4 creates a UN-supervised crediting mechanism. Its removals and permanence standards govern how nature-based removals such as reforestation handle reversal risk, monitoring and buffers. The Oct 2025 standard dropped indefinite post-credit monitoring and allows buffers, insurance or guarantees.

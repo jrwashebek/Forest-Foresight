@@ -1,6 +1,8 @@
 # WA 20-Year Forest Health Plan
 **Washington DNR 20-Year Forest Health Strategic Plan: Central and Eastern Washington (2017-2037)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Improved forest management, Workforce & capacity |
 | Lands | National Forest System, State, Private, Tribal, All lands |
 
-**Status (as of Dec 6, 2026):** Active; DNR reported partners had cleared the halfway point of the 1.25 million-acre treatment goal, with annual treatment and monitoring reports (2024 reports are the latest confirmed).
+**Status (as of December 8, 2026):** Active; DNR reported partners had cleared the halfway point of the 1.25 million-acre treatment goal, with annual treatment and monitoring reports (2024 reports are the latest confirmed).
 
 ## What it is
 Under 2017 forest health law (RCW 76.06.200), DNR set a goal of treating 1.25 million acres of central and eastern Washington forests by 2037, coordinated with the Forest Service, tribes and private owners. A companion western Washington plan was later released.

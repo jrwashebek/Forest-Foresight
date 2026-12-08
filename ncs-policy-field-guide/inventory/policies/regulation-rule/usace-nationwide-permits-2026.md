@@ -1,6 +1,8 @@
 # 2026 Nationwide Permits
 **Reissuance and Modification of Nationwide Permits (2026 NWPs), 91 FR 768**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Planning & environmental review, Fire & fuels |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Final action published Jan 8, 2026 (91 FR 768); 57 NWPs effective Mar 15, 2026 and expiring Mar 15, 2031.
+**Status (as of December 8, 2026):** Final action published Jan 8, 2026 (91 FR 768); 57 NWPs effective Mar 15, 2026 and expiring Mar 15, 2031.
 
 ## What it is
 The Corps' five-year general permits authorize categories of minor discharges into waters of the US with limited paperwork. The 2026 set reissues 56 permits, adds NWP A for activities that improve fish and aquatic organism passage, adds a definition of 'nature-based solutions,' and modifies NWPs 13 and 43 to accommodate them.

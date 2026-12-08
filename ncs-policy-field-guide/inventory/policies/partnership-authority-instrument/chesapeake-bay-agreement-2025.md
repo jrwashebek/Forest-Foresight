@@ -1,6 +1,8 @@
 # Chesapeake Bay Agreement 2025
 **Chesapeake Bay Watershed Agreement (revised 2025) and Chesapeake Bay Program**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon, Urban & community forests, Avoided conversion & land protection, Agricultural soils & practices |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** The Chesapeake Executive Council approved a revised agreement in Dec 2025 (4 goals, 21 outcomes, new 2040 horizon) after most 2025 targets were missed; Maryland reported in Aug 2026 that it met nearly all its 2025 goals.
+**Status (as of December 8, 2026):** The Chesapeake Executive Council approved a revised agreement in Dec 2025 (4 goals, 21 outcomes, new 2040 horizon) after most 2025 targets were missed; Maryland reported in Aug 2026 that it met nearly all its 2025 goals.
 
 ## What it is
 The Chesapeake Bay Program is a federal-state partnership led by EPA under CWA Sec. 117 to restore the Bay. The 2025 revision keeps goals for wetlands, forest buffers, tree canopy and protected lands, streamlines governance and extends the timeline toward 2040.

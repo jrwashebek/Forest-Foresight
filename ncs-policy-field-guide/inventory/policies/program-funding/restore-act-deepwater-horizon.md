@@ -1,6 +1,8 @@
 # RESTORE Act / Deepwater Horizon
 **RESTORE Act (2012) and Deepwater Horizon NRDA restoration (Gulf Coast Ecosystem Restoration Council and Trustee Implementation Groups)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Wetlands, peatlands & coastal carbon |
 | Lands | State, Other federal, Private |
 
-**Status (as of Dec 6, 2026):** Active; on Jun 10, 2026 the RESTORE Council approved the 2026 Funded Priorities List ($403.7M, 19 projects/programs), bringing Council commitments over $1B, while Louisiana and its trustees terminated the $3B Mid-Barataria Sediment Diversion (Jul-Aug 2025).
+**Status (as of December 8, 2026):** Active; on Jun 10, 2026 the RESTORE Council approved the 2026 Funded Priorities List ($403.7M, 19 projects/programs), bringing Council commitments over $1B, while Louisiana and its trustees terminated the $3B Mid-Barataria Sediment Diversion (Jul-Aug 2025).
 
 ## What it is
 The RESTORE Act sends 80% of Clean Water Act penalties from the 2010 Deepwater Horizon spill to a Gulf Coast Restoration Trust Fund, split among five components; separate NRDA settlements (~$8.8B) fund trustee-selected restoration. BP payments run through 2031.

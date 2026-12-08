@@ -1,6 +1,8 @@
 # DOE CDR prize & bioenergy (BETO)
 **DOE carbon removal and bioenergy programs relevant to forests: CDR Purchase Pilot Prize, Bioenergy Technologies Office, biomass carbon removal and storage (BiCRS)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Wood products & biomass, Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** Scaled back: DOE cut DAC hub and other carbon removal awards in 2025 and the CDR Purchase Pilot Prize stalled after 2024 semifinalist selections; BETO continues at reduced levels; precise 2026 status of the CDR prize not verified.
+**Status (as of December 8, 2026):** Scaled back: DOE cut DAC hub and other carbon removal awards in 2025 and the CDR Purchase Pilot Prize stalled after 2024 semifinalist selections; BETO continues at reduced levels; precise 2026 status of the CDR prize not verified.
 
 ## What it is
 DOE launched a $35M Carbon Dioxide Removal Purchase Pilot Prize (2023) for federal purchase of removals, including biomass-based pathways, and funds bioenergy and biomass carbon removal R&D via BETO. Many carbon-removal awards were terminated or reviewed in 2025.

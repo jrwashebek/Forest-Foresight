@@ -1,6 +1,8 @@
 # Sage-grouse plan amendments
 **Greater Sage-Grouse Resource Management Plan Amendments (BLM 2024-25 Records of Decision and 2025 revisions; related Forest Service land management plan amendments)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Grasslands & rangelands, Avoided conversion & land protection, Planning & environmental review |
 | Lands | Other federal, National Forest System |
 
-**Status (as of Dec 6, 2026):** BLM finalized revised sage-grouse plans for ID, MT/Dakotas, NV/CA, UT and WY on Dec 22, 2025 (CO and OR earlier in 2025), opening more acres to development than the 2015 plans; in Sep 2026 a federal judge in Oregon ordered BLM to reopen comment on the Oregon grazing-closure changes.
+**Status (as of December 8, 2026):** BLM finalized revised sage-grouse plans for ID, MT/Dakotas, NV/CA, UT and WY on Dec 22, 2025 (CO and OR earlier in 2025), opening more acres to development than the 2015 plans; in Sep 2026 a federal judge in Oregon ordered BLM to reopen comment on the Oregon grazing-closure changes.
 
 ## What it is
 Land-use plan amendments that set conservation rules (habitat designations, development limits, grazing measures) on about 65 million acres of BLM sagebrush. The Biden-era 2024 amendments (RODs signed Jan 2025) were revised in 2025 to align with state plans and expand energy access.

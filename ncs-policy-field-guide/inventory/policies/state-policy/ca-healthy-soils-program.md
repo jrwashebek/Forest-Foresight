@@ -1,6 +1,8 @@
 # CA Healthy Soils Program
 **California Healthy Soils Program (CDFA Office of Agricultural Resilience and Sustainability), incl. Prop 4 climate bond block grants**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Carbon markets & finance |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** Active; Prop 4 (Nov 2024) gives HSP $65M, and in Nov 2026 CDFA awarded $48M in HSP block grants to 12 recipients (plus $32.8M for SWEEP), with work starting Jan 2027.
+**Status (as of December 8, 2026):** Active; Prop 4 (Nov 2024) gives HSP $65M, and in Nov 2026 CDFA awarded $48M in HSP block grants to 12 recipients (plus $32.8M for SWEEP), with work starting Jan 2027.
 
 ## What it is
 Since 2018 the Healthy Soils Program has given grants for compost, cover crops, no-till, hedgerows, and grazing practices that build soil carbon, estimating benefits with COMET-Planner. Since 2025-26 it delivers money mainly through regional block grants funded by the Prop 4 climate bond.

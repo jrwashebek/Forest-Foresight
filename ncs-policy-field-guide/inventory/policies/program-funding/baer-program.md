@@ -1,6 +1,8 @@
 # Burned Area Emergency Response (BAER)
 **Burned Area Emergency Response (BAER) program**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Reforestation, Fire & fuels |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Active; BAER teams continue to deploy after large fires, funded from Wildland Fire Management suppression accounts; the FY2027 request would move USFS fire accounts to Interior. 2025-2026 staffing impacts not verified.
+**Status (as of December 8, 2026):** Active; BAER teams continue to deploy after large fires, funded from Wildland Fire Management suppression accounts; the FY2027 request would move USFS fire accounts to Interior. 2025-2026 staffing impacts not verified.
 
 ## What it is
 BAER teams of hydrologists, soil scientists and other specialists assess burned areas within days of containment and fund emergency stabilization (erosion control, hazard mitigation) to protect life, property and critical resources. Longer-term rehabilitation and reforestation are funded separately.

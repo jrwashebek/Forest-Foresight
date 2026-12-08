@@ -1,6 +1,8 @@
 # WA DNR state-trust-land carbon project
 **Washington DNR Carbon Project on state trust lands (SB 5688 / HB 1789 authorities)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | State policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Mature & old-growth carbon, Improved forest management |
 | Lands | State |
 
-**Status (as of Dec 6, 2026):** DNR's carbon project, which sets aside about 10,000 acres of state trust forest to generate offset credits, is active; DNR has been seeking input on additional parcels, though the date of the latest expansion step could not be confirmed.
+**Status (as of December 8, 2026):** DNR's carbon project, which sets aside about 10,000 acres of state trust forest to generate offset credits, is active; DNR has been seeking input on additional parcels, though the date of the latest expansion step could not be confirmed.
 
 ## What it is
 The Washington DNR enrolls state trust forestland in carbon projects and sells the offsets instead of logging, generating revenue for trust beneficiaries such as schools. The initial project covered about 10,000 acres of mature western Washington forest and was billed as first-in-the-nation.

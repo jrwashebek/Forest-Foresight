@@ -1,6 +1,8 @@
 # MOG inventory & threats
 **Mature and Old-Growth Forests: Definition, Identification, and Initial Inventory (2023) and Threat Analysis (2024)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Agency directive, strategy & plan |
@@ -16,7 +18,7 @@
 | NCS pathways | Mature & old-growth carbon, Measurement & inventory |
 | Lands | National Forest System, Other federal |
 
-**Status (as of Dec 6, 2026):** Reports remain published but the policy mandate (EO 14072) was revoked in Jan 2025 and the follow-on Old-Growth Amendment withdrawn; no further policy action as of Dec 2026.
+**Status (as of December 8, 2026):** Reports remain published but the policy mandate (EO 14072) was revoked in Jan 2025 and the follow-on Old-Growth Amendment withdrawn; no further policy action as of Dec 2026.
 
 ## What it is
 The April 2023 inventory found roughly 32.7M acres of old-growth and ~80M acres of mature forest on USFS and BLM lands. The 2024 threat analysis found wildfire, insects and disease, and climate stressors are now the leading threats, with tree cutting a minor current threat.

@@ -1,6 +1,8 @@
 # CORSIA eligible units
 **ICAO CORSIA Eligible Emissions Units (first phase 2024-2026 and second phase 2027-2029)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance |
 | Lands | All lands |
 
-**Status (as of Dec 6, 2026):** ICAO published an updated Eligible Emissions Units list and Programme Eligibility table in Nov 2026 after Sept 2026 TAB recommendations; eligibility requires host-country letters of authorization and corresponding adjustments.
+**Status (as of December 8, 2026):** ICAO published an updated Eligible Emissions Units list and Programme Eligibility table in Nov 2026 after Sept 2026 TAB recommendations; eligibility requires host-country letters of authorization and corresponding adjustments.
 
 ## What it is
 CORSIA requires airlines to offset international aviation emissions growth with eligible units from approved programs. Units must carry host-country authorization and corresponding adjustments, which US projects may struggle to get after the US exited Paris.

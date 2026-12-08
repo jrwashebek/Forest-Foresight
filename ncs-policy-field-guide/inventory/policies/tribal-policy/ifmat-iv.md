@@ -1,6 +1,8 @@
 # IFMAT-IV tribal forest assessment
 **Fourth Indian Forest Management Assessment (IFMAT-IV), under the National Indian Forest Resources Management Act (NIFRMA, 25 USC 3111)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Tribal policy |
@@ -16,7 +18,7 @@
 | NCS pathways | Tribal & co-stewardship, Workforce & capacity, Fire & fuels, Improved forest management |
 | Lands | Tribal |
 
-**Status (as of Dec 6, 2026):** IFMAT-IV report and executive summary are published by BIA; BIA briefed the Tribal Interior Budget Council on IFMAT findings on Nov 17, 2026. The exact release date and funding gap figures were not verified.
+**Status (as of December 8, 2026):** IFMAT-IV report and executive summary are published by BIA; BIA briefed the Tribal Interior Budget Council on IFMAT findings on Nov 17, 2026. The exact release date and funding gap figures were not verified.
 
 ## What it is
 NIFRMA requires an independent assessment of Indian forest management every ten years. IFMAT-IV, led by the Intertribal Timber Council, documents chronic underfunding and understaffing of tribal forestry relative to national forests and recommends greater funding, tribal self-governance and cross-boundary work such as Anchor Forests.

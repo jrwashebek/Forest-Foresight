@@ -1,6 +1,8 @@
 # Tribal co-stewardship / TFPA-638
 **Tribal co-stewardship agreements, Tribal Forest Protection Act projects and '638' authority on national forests (as operated)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Partnership & authority instrument |
@@ -16,7 +18,7 @@
 | NCS pathways | Tribal & co-stewardship, Fire & fuels, Improved forest management |
 | Lands | National Forest System, Tribal |
 
-**Status (as of Dec 6, 2026):** Active but capacity-strained: GAO-26-106626 (Jan 28, 2026) reviewed ~40 federal-tribal shared decision-making agreements, found policies cover only some of 11 strengthening features, and noted USFS lacks the ISDEAA Title IV self-governance authority BLM has.
+**Status (as of December 8, 2026):** Active but capacity-strained: GAO-26-106626 (Jan 28, 2026) reviewed ~40 federal-tribal shared decision-making agreements, found policies cover only some of 11 strengthening features, and noted USFS lacks the ISDEAA Title IV self-governance authority BLM has.
 
 ## What it is
 The Tribal Forest Protection Act (2004) lets tribes propose projects on adjacent Forest Service/BLM land to protect trust resources; the 2018 farm bill added '638' self-determination contracting for TFPA projects. Under Joint Secretarial Order 3403 (2021) USFS signed dozens of co-stewardship agreements giving tribes roles in planning and management.

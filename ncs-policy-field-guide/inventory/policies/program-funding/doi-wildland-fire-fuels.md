@@ -1,6 +1,8 @@
 # DOI fire & fuels programs (USWFS)
 **Interior wildland fire and fuels management programs under the US Wildland Fire Service (incl. Reserved Treaty Rights Lands)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Program & funding |
@@ -16,7 +18,7 @@
 | NCS pathways | Fire & fuels, Tribal & co-stewardship, Workforce & capacity |
 | Lands | Other federal, Tribal, National Forest System |
 
-**Status (as of Dec 6, 2026):** USWFS was established Jan 12, 2026 within the Office of the Secretary without new appropriations; the FY2027 request seeks $6.91B ($3.96B operations incl. $834.5M fuels, plus $2.95B suppression reserve) by absorbing USFS fire resources, versus $1.78B enacted for DOI fire in FY2026.
+**Status (as of December 8, 2026):** USWFS was established Jan 12, 2026 within the Office of the Secretary without new appropriations; the FY2027 request seeks $6.91B ($3.96B operations incl. $834.5M fuels, plus $2.95B suppression reserve) by absorbing USFS fire resources, versus $1.78B enacted for DOI fire in FY2026.
 
 ## What it is
 Interior's wildland fire program (preparedness, suppression, fuels management, burned area rehabilitation and the Reserved Treaty Rights Lands fuels program for tribes) has been consolidated into the new US Wildland Fire Service. The FY2027 budget proposes moving Forest Service fire and hazardous fuels funding into it.

@@ -1,6 +1,8 @@
 # USDA 45Z regenerative feedstock rule
 **USDA Technical Guidelines for the Production of Regenerative Agricultural Biofuel Feedstocks (7 CFR part 2100), final rule (formerly Climate-Smart Agriculture Crops Used as Biofuel Feedstocks interim rule)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Regulation & rule |
@@ -16,7 +18,7 @@
 | NCS pathways | Agricultural soils & practices, Carbon markets & finance, Wood products & biomass |
 | Lands | Private |
 
-**Status (as of Dec 6, 2026):** Final rule published Jun 29, 2026 (91 FR 39334), effective Jul 29, 2026, replacing the Jan 17, 2025 interim rule; IRS Notice 2026-53 (Sep 2026) lets 45Z claimants use it with the 2026 FD-CIC calculator.
+**Status (as of December 8, 2026):** Final rule published Jun 29, 2026 (91 FR 39334), effective Jul 29, 2026, replacing the Jan 17, 2025 interim rule; IRS Notice 2026-53 (Sep 2026) lets 45Z claimants use it with the 2026 FD-CIC calculator.
 
 ## What it is
 USDA's rule sets how farmers document no-till, reduced till, cover crops and nutrient management so biofuel producers can claim a lower carbon intensity, and so a bigger 45Z clean fuel credit. The 2026 final rule renamed it from 'climate-smart' to 'regenerative', moved to field-level carbon-intensity scoring, and requires third-party verification and five-year records.

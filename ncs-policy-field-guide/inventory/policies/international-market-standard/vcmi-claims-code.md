@@ -1,6 +1,8 @@
 # VCMI Claims Code
 **Voluntary Carbon Markets Integrity Initiative (VCMI) Claims Code of Practice and Scope 3 Action Code**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | International & market standard |
@@ -16,7 +18,7 @@
 | NCS pathways | Carbon markets & finance, Improved forest management, Reforestation |
 | Lands | Private, All lands |
 
-**Status (as of Dec 6, 2026):** The Claims Code (launched June 2023) was updated in Aug 2025 (Claims Code 2025 Update, with an updated Monitoring, Reporting & Assurance framework). The Scope 3 Action Code of Practice was launched in April 2025.
+**Status (as of December 8, 2026):** The Claims Code (launched June 2023) was updated in Aug 2025 (Claims Code 2025 Update, with an updated Monitoring, Reporting & Assurance framework). The Scope 3 Action Code of Practice was launched in April 2025.
 
 ## What it is
 Sets rules for how companies may make claims using carbon credits: Silver, Gold and Platinum 'Carbon Integrity' claims require science-based targets and progress first, then high-quality credits (tied to ICVCM Core Carbon Principles). The 2025 Scope 3 Action Code lets companies use credits temporarily to cover a Scope 3 shortfall under conditions.

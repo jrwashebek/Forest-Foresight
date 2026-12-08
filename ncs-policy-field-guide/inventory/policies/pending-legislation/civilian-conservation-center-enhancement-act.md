@@ -1,6 +1,8 @@
 # Civilian Conservation Center Enhancement
 **Civilian Conservation Center Enhancement Act (119th Congress; Merkley, Daines, Hickenlooper; Reps. Salinas, Guthrie, Hoyle)**
 
+*Interface · Policy brief · December 2026*
+
 | | |
 |---|---|
 | Type | Pending legislation |
@@ -16,7 +18,7 @@
 | NCS pathways | Workforce & capacity, Fire & fuels |
 | Lands | National Forest System |
 
-**Status (as of Dec 6, 2026):** Reintroduced bicamerally in 2025 (Hickenlooper one-pager Jun 2025) to train Job Corps Civilian Conservation Center students as wildland firefighters; House Democrats also sought to add CCC protections to the 2025 reconciliation bill (amendments rejected); not enacted as of Dec 2026.
+**Status (as of December 8, 2026):** Reintroduced bicamerally in 2025 (Hickenlooper one-pager Jun 2025) to train Job Corps Civilian Conservation Center students as wildland firefighters; House Democrats also sought to add CCC protections to the 2025 reconciliation bill (amendments rejected); not enacted as of Dec 2026.
 
 ## What it is
 The bill would strengthen the 24 Forest Service-run Job Corps Civilian Conservation Centers as a wildland firefighting and conservation workforce pipeline, including fire training and certifications.
